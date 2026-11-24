@@ -1,0 +1,71 @@
+name: choir-attendance
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 20s
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:18610}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      DATA_DIR: /data
+      BACKUP_DIR: /backups
+      TELEGRAM_REQUIRED: ${TELEGRAM_REQUIRED:-false}
+      PORT: "18610"
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-18610}:18610"
+    volumes:
+      - choir-data:/data
+      - choir-backups:/backups
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+  import-worker:
+    profiles: ["import"]
+    build:
+      context: .
+      dockerfile: standalone/Dockerfile.import-worker
+    restart: unless-stopped
+    init: true
+    depends_on: [app]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      IMPORT_APP_URL: http://app:18610
+      IMPORT_CODEX_HOME: /codex-auth
+      IMPORT_CODEX_MODEL: ${IMPORT_CODEX_MODEL:-gpt-6-astra}
+    volumes:
+      - ${IMPORT_CODEX_AUTH_DIR:-./codex-auth}:/codex-auth:rw
+    read_only: true
+    tmpfs: ["/tmp:rw,nosuid,nodev,size=128m,mode=1777"]
+    mem_limit: 1g
+    pids_limit: 128
+    cpus: 1.0
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+  watchdog:
+    profiles: ["watchdog"]
+    build: .
+    restart: unless-stopped
+    init: true
+    command: ["node", "standalone/watchdog.mjs"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      WATCHDOG_STATE_DIR: /monitor
+    volumes: ["choir-monitor:/monitor"]
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+volumes:
+  choir-data:
+  choir-backups:
+  choir-monitor:

@@ -1,0 +1,75 @@
+import {useEffect,useRef,useState} from 'react';
+import {singingSong} from '@/lib/common-singing.mjs';
+
+export type SingingItem={id:string;value:string;regent:string;pianist:string};
+export type SingingDay={id:string;date:string;regent:string;pianist:string;items:SingingItem[];version?:number};
+type Command=(type:string,payload:any)=>Promise<boolean>;
+
+// One request at a time. Edits made during a request remain in the draft and
+// use the acknowledged version in the next request, without replacing inputs.
+export function useSingingAutosave(command:Command,busy:boolean,onDirtyChange:(value:boolean)=>void){
+ const [draft,setDraft]=useState<SingingDay|null>(null),[dirty,setDirty]=useState(false),[saving,setSaving]=useState(false),[failed,setFailed]=useState(false);
+ const current=useRef(draft),changed=useRef(false),generation=useRef(0),pending=useRef<Promise<boolean>|null>(null);
+ const [deleting,setDeleting]=useState(false),[deleteFailed,setDeleteFailed]=useState(false),removing=useRef(false),deleteFailure=useRef(false);
+ const context=useRef({command,busy,onDirtyChange});context.current={command,busy,onDirtyChange};
+ function mark(value:boolean){changed.current=value;setDirty(value);context.current.onDirtyChange(value)}
+ function replace(next:SingingDay|null){current.current=next;setDraft(next);generation.current++;mark(false);setFailed(false);deleteFailure.current=false;setDeleteFailed(false)}
+ function edit(next:SingingDay){current.current=next;setDraft(next);generation.current++;mark(true);setFailed(false);deleteFailure.current=false;setDeleteFailed(false)}
+ async function flush():Promise<boolean>{
+  if(removing.current||deleteFailure.current)return false;
+  if(pending.current){if(!await pending.current)return false;return flush()}
+  if(!changed.current||!current.current)return true;
+  // The parent releases its mutation lock before React paints busy=false.
+  if(context.current.busy){
+   await new Promise<void>(resolve=>requestAnimationFrame(()=>resolve()));
+   if(context.current.busy)return false;
+   // Another blur may have started a request while we waited for the paint.
+   return flush();
+  }
+  const snapshot=current.current,revision=generation.current;
+  if(snapshot.items.some(i=>{const song=singingSong(i.value);return i.value.trim()&&song.number&&!song.title}))return false;
+  const next={...snapshot,items:snapshot.items.filter(i=>i.value.trim()).map(i=>({...i,value:singingSong(i.value).value}))};
+  setSaving(true);setFailed(false);
+  const request=(async()=>{
+   try{
+    const ok=await context.current.command('singingSave',{day:next,beforeVersion:snapshot.version??null});
+    if(!ok){setFailed(true);return false}
+    if(current.current?.id===snapshot.id){
+     current.current={...current.current,version:(snapshot.version||0)+1};setDraft(current.current);
+     if(generation.current===revision)mark(false);
+    }
+    return true;
+   }catch{setFailed(true);return false}
+  })();
+  pending.current=request;
+  try{return await request}finally{pending.current=null;setSaving(false)}
+ }
+ async function remove():Promise<boolean>{
+  if(removing.current)return false;
+  removing.current=true;setDeleting(true);
+  const reject=()=>{deleteFailure.current=true;setDeleteFailed(true);setFailed(true);return false};
+  try{
+   // Let an already sent save settle, but cancel unsent edits (including invalid input).
+   if(pending.current&&!await pending.current)return false;
+   if(context.current.busy)await new Promise<void>(resolve=>requestAnimationFrame(()=>resolve()));
+   if(context.current.busy)return reject();
+   const service=current.current;if(!service)return true;
+   if(service.version!==undefined&&!await context.current.command('singingDelete',{serviceId:service.id,beforeVersion:service.version}))return reject();
+   replace(null);return true;
+  }catch{return reject()}finally{removing.current=false;setDeleting(false)}
+ }
+ const flushRef=useRef(flush);flushRef.current=flush;
+ useEffect(()=>{
+  if(!dirty||saving||failed||busy)return;
+  const timer=setTimeout(()=>void flushRef.current(),450);
+  return()=>clearTimeout(timer);
+ },[draft,dirty,saving,failed,busy]);
+ useEffect(()=>{
+  const online=()=>{if(!deleteFailure.current){setFailed(false);void flushRef.current()}};
+  const hidden=()=>{if(document.visibilityState==='hidden')void flushRef.current()};
+  const warn=(e:BeforeUnloadEvent)=>{if(changed.current){void flushRef.current();e.preventDefault();e.returnValue=''}};
+  window.addEventListener('online',online);window.addEventListener('beforeunload',warn);document.addEventListener('visibilitychange',hidden);
+  return()=>{window.removeEventListener('online',online);window.removeEventListener('beforeunload',warn);document.removeEventListener('visibilitychange',hidden)};
+ },[]);
+ return {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit,flush,remove};
+}

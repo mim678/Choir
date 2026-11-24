@@ -1,0 +1,66 @@
+{
+  "Язык приложения": {
+    "en": "App language",
+    "de": "Sprache der App"
+  },
+  "Язык сохраняется только для вашего аккаунта и применяется на всех ваших устройствах.": {
+    "en": "The language is saved for your account only and applies on all your devices.",
+    "de": "Die Sprache wird nur für Ihr Konto gespeichert und gilt auf allen Ihren Geräten."
+  },
+  "Язык сохранён": {
+    "en": "Language saved",
+    "de": "Sprache gespeichert"
+  },
+  "Не удалось сохранить язык. Повторите попытку.": {
+    "en": "Could not save the language. Please try again.",
+    "de": "Die Sprache konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
+  },
+  "Недопустимый язык": {
+    "en": "Unsupported language",
+    "de": "Nicht unterstützte Sprache"
+  },
+  "Служение {0}": {
+    "en": "Service {0}",
+    "de": "Gottesdienst {0}"
+  },
+  "Созвучие — учёт хора": {
+    "en": "Sozvuchie — choir management",
+    "de": "Sozvuchie — Chorverwaltung"
+  },
+  "Созвучие": {
+    "en": "Sozvuchie",
+    "de": "Sozvuchie"
+  },
+  "Вход — Созвучие": {
+    "en": "Sign in — Sozvuchie",
+    "de": "Anmelden — Sozvuchie"
+  },
+  "Электронная почта": {
+    "en": "Email",
+    "de": "E-Mail-Adresse"
+  },
+  "Пароль": {
+    "en": "Password",
+    "de": "Passwort"
+  },
+  "Создать аккаунт": {
+    "en": "Create account",
+    "de": "Konto erstellen"
+  },
+  "Для нового аккаунта придумайте пароль от 10 символов. Каждый дирижёр видит только свои коллективы. Восстановление доступа — через заранее привязанный Telegram или администратора.": {
+    "en": "For a new account, choose a password of at least 10 characters. Each conductor sees only their own choirs. Recover access through Telegram if previously linked, or contact the administrator.",
+    "de": "Wählen Sie für ein neues Konto ein Passwort mit mindestens 10 Zeichen. Jeder Chorleiter sieht nur seine eigenen Chöre. Der Zugang kann über ein zuvor verknüpftes Telegram-Konto oder den Administrator wiederhergestellt werden."
+  },
+  "Войти по коду из Telegram": {
+    "en": "Sign in with a Telegram code",
+    "de": "Mit Telegram-Code anmelden"
+  },
+  "Забыли пароль?": {
+    "en": "Forgot password?",
+    "de": "Passwort vergessen?"
+  },
+  "На главную": {
+    "en": "Home",
+    "de": "Zur Startseite"
+  }
+}

@@ -1,0 +1,1458 @@
+{
+  "Общее пение": {
+    "en": "Congregational singing",
+    "de": "Gemeindegesang"
+  },
+  "Начало работы": {
+    "en": "Getting started",
+    "de": "Erste Schritte"
+  },
+  "Аккаунт, коллективы и установка приложения": {
+    "en": "Account, choirs and installing the app",
+    "de": "Konto, Chöre und App-Installation"
+  },
+  "С чего начать работу в «Созвучии»?": {
+    "en": "How do I get started with Sozvuchie?",
+    "de": "Wie fange ich mit Sozvuchie an?"
+  },
+  "На главной нажмите «Войти / зарегистрироваться». Укажите электронную почту и придумайте пароль от 10 символов, затем нажмите «Создать аккаунт». Для существующего аккаунта используйте «Войти».": {
+    "en": "On the home page, select “Sign in / sign up”. Enter your email address and choose a password of at least 10 characters, then select “Create account”. For an existing account, use “Sign in”.",
+    "de": "Wählen Sie auf der Startseite „Anmelden / Registrieren“. Geben Sie Ihre E-Mail-Adresse ein und wählen Sie ein Passwort mit mindestens 10 Zeichen. Tippen Sie dann auf „Konto erstellen“. Für ein bestehendes Konto wählen Sie „Anmelden“."
+  },
+  "Нажмите «Создать коллектив» или «Новый коллектив» в боковой панели. Введите название хора и сохраните.": {
+    "en": "Select “Create a group” or “New ensemble” in the sidebar. Enter the choir’s name and save.",
+    "de": "Wählen Sie „Gruppe erstellen“ oder „Neues Ensemble“ in der Seitenleiste. Geben Sie den Namen des Chors ein und speichern Sie ihn."
+  },
+  "В «Составе» добавьте хористов, а в «Настройках» задайте дни и время регулярных спевок. После этого можно вести посещаемость и репертуар.": {
+    "en": "Add singers under “Members” and set the days and times of regular rehearsals in “Settings”. You can then manage attendance and repertoire.",
+    "de": "Fügen Sie unter „Mitglieder“ die Chorsänger hinzu und legen Sie in den „Einstellungen“ die Wochentage und Uhrzeiten der regelmäßigen Proben fest. Danach können Sie Anwesenheit und Repertoire verwalten."
+  },
+  "Для таблиц Excel или Google откройте «Импортировать таблицы»: загрузите XLSX/CSV/TSV, выберите разделы и отправьте агенту. Однозначные записи добавятся, по остальным появятся вопросы.": {
+    "en": "For Excel or Google spreadsheets, open “Import spreadsheets”: upload XLSX/CSV/TSV files, choose the sections and send them to the agent. Unambiguous records will be added; questions will appear for the rest.",
+    "de": "Öffnen Sie für Excel- oder Google-Tabellen „Tabellen importieren“: Laden Sie XLSX/CSV/TSV-Dateien hoch, wählen Sie die Bereiche und senden Sie sie an den Agenten. Eindeutige Einträge werden hinzugefügt; zu den übrigen erscheinen Rückfragen."
+  },
+  "Если переносите подготовленный архив, сначала загрузите его в пустой коллектив через «Настройки» → «История и перенос», а затем добавляйте расписание.": {
+    "en": "If you are transferring a prepared archive, first upload it into an empty choir through “Settings” → “History and transfer”, then add the schedule.",
+    "de": "Wenn Sie ein vorbereitetes Archiv übertragen, laden Sie es zunächst über „Einstellungen“ → „Verlauf und Datenübernahme“ in einen leeren Chor und fügen Sie erst danach den Probenplan hinzu."
+  },
+  "Как работать с несколькими коллективами?": {
+    "en": "How do I work with several choirs?",
+    "de": "Wie arbeite ich mit mehreren Chören?"
+  },
+  "Нажмите «Новый коллектив» и сохраните его название. Для перехода между хорами используйте список «Коллектив» над основным меню.": {
+    "en": "Select “New ensemble” and save its name. To switch between choirs, use the “Ensemble” list above the main menu.",
+    "de": "Wählen Sie „Neues Ensemble“ und speichern Sie seinen Namen. Zum Wechseln zwischen Chören verwenden Sie die Liste „Ensemble“ über dem Hauptmenü."
+  },
+  "Проверяйте название коллектива в верхней полосе перед вводом. Состав, встречи, песни и отчёты относятся к выбранному хору.": {
+    "en": "Check the choir’s name in the top bar before entering data. Members, events, songs and reports belong to the selected choir.",
+    "de": "Prüfen Sie vor der Eingabe den Chornamen in der oberen Leiste. Mitglieder, Termine, Lieder und Berichte gehören zum ausgewählten Chor."
+  },
+  "Перед сменой хора дождитесь автоматического сохранения репертуара и общего пения. Если появится предупреждение о несохранённом вводе, вернитесь в редактор.": {
+    "en": "Before switching choirs, wait for the repertoire and congregational singing to save automatically. If an unsaved-input warning appears, return to the editor.",
+    "de": "Warten Sie vor dem Chorwechsel, bis Repertoire und Gemeindegesang automatisch gespeichert wurden. Falls eine Warnung vor ungespeicherten Eingaben erscheint, kehren Sie zum Editor zurück."
+  },
+  "Личные подсказки названий доступны в ваших коллективах, но календарные записи между ними не копируются.": {
+    "en": "Your personal title suggestions are available in your choirs, but calendar entries are not copied between them.",
+    "de": "Ihre persönlichen Titelvorschläge sind in Ihren Chören verfügbar; Kalendereinträge werden jedoch nicht zwischen ihnen kopiert."
+  },
+  "Для чего нужны разделы боковой панели?": {
+    "en": "What are the sidebar sections for?",
+    "de": "Wozu dienen die Bereiche der Seitenleiste?"
+  },
+  "«Посещаемость» — расписание встреч и отметки «Был / Не был». «Состав» — хористы, партии, периоды участия и список дирижёров.": {
+    "en": "“Attendance” contains the event schedule and “Present / Absent” marks. “Members” contains singers, voice parts, membership periods and the list of conductors.",
+    "de": "„Anwesenheit“ enthält die Termine und die Markierungen „Anwesend / Abwesend“. Unter „Mitglieder“ finden Sie Chorsänger, Stimmlagen, Mitgliedschaftszeiträume und die Liste der Chorleiter."
+  },
+  "«Исполняемый репертуар» — произведения хора на спевках и собраниях, дирижёры, общий список произведений и их статистика.": {
+    "en": "“Performed repertoire” contains the choir’s pieces at rehearsals and services, conductors, the complete list of pieces and their statistics.",
+    "de": "„Aufgeführtes Repertoire“ enthält die Chorwerke aus Proben und Gottesdiensten, die Chorleiter, das gesamte Werkverzeichnis und die zugehörigen Statistiken."
+  },
+  "«Общее пение» — отдельный календарь песен общины, регенты, пианисты и отчёт «Что пели».": {
+    "en": "“Congregational singing” contains a separate calendar of congregational songs, song leaders, pianists and the “Songs sung” report.",
+    "de": "„Gemeindegesang“ enthält einen eigenen Kalender der Gemeindelieder, Vorsänger, Pianisten und den Bericht „Gesungene Lieder“."
+  },
+  "«Статистика» в боковой панели показывает посещаемость, опоздания и графики. «Настройки» управляют коллективом, расписанием и доступом; там же находится «Выгрузка и печать». «Инструкции» открывают этот справочник.": {
+    "en": "“Statistics” in the sidebar shows attendance, lateness and charts. “Settings” manages the choir, schedule and access; it also contains “Export and print”. “Instructions” opens this guide.",
+    "de": "„Statistik“ in der Seitenleiste zeigt Anwesenheit, Verspätungen und Diagramme. In den „Einstellungen“ verwalten Sie den Chor, den Probenplan und die Zugriffsrechte; dort finden Sie auch „Exportieren und drucken“. „Anleitungen“ öffnet dieses Handbuch."
+  },
+  "«Импортировать таблицы» переносит состав, посещаемость, репертуар и общее пение с помощью Codex. Колокольчик в верхней полосе показывает ответы по импорту.": {
+    "en": "“Import spreadsheets” transfers members, attendance, repertoire and congregational singing using Codex. The bell in the top bar shows replies about imports.",
+    "de": "„Tabellen importieren“ überträgt mit Codex Mitglieder, Anwesenheit, Repertoire und Gemeindegesang. Die Glocke in der oberen Leiste zeigt Antworten zu Importen."
+  },
+  "На телефоне боковая панель открывается кнопкой меню в левом верхнем углу. После выбора раздела она закрывается.": {
+    "en": "On a phone, open the sidebar using the menu button in the top-left corner. It closes after you choose a section.",
+    "de": "Auf dem Smartphone öffnen Sie die Seitenleiste mit der Menütaste oben links. Nach der Auswahl eines Bereichs schließt sie sich."
+  },
+  "Как установить приложение на телефон или компьютер?": {
+    "en": "How do I install the app on a phone or computer?",
+    "de": "Wie installiere ich die App auf einem Smartphone oder Computer?"
+  },
+  "Нажмите «Установить» в боковой панели или «Установить приложение» в настройках. Если браузер предлагает установку, подтвердите её.": {
+    "en": "Select “Install” in the sidebar or “Install app” in settings. If the browser offers installation, confirm it.",
+    "de": "Wählen Sie „Installieren“ in der Seitenleiste oder „App installieren“ in den Einstellungen. Bestätigen Sie die Installation, wenn der Browser sie anbietet."
+  },
+  "На iPhone откройте сайт в Safari: «Поделиться» → «На экран Домой» → «Добавить». Если есть переключатель «Открывать как веб-приложение», включите его.": {
+    "en": "On iPhone, open the site in Safari: “Share” → “Add to Home Screen” → “Add”. If an “Open as Web App” switch is available, turn it on.",
+    "de": "Öffnen Sie auf dem iPhone die Website in Safari: „Teilen“ → „Zum Home-Bildschirm“ → „Hinzufügen“. Falls der Schalter „Als Web-App öffnen“ vorhanden ist, aktivieren Sie ihn."
+  },
+  "На Android откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран». Если пункта нет, откройте сайт в Chrome.": {
+    "en": "On Android, open the browser menu and select “Install app” or “Add to Home screen”. If neither option appears, open the site in Chrome.",
+    "de": "Öffnen Sie auf Android das Browsermenü und wählen Sie „App installieren“ oder „Zum Startbildschirm hinzufügen“. Falls der Eintrag fehlt, öffnen Sie die Website in Chrome."
+  },
+  "На компьютере используйте значок установки или меню Chrome / Edge. В Safari на Mac — «Файл» → «Добавить в Dock».": {
+    "en": "On a computer, use the installation icon or the Chrome / Edge menu. In Safari on Mac, choose “File” → “Add to Dock”.",
+    "de": "Verwenden Sie am Computer das Installationssymbol oder das Menü von Chrome / Edge. In Safari auf dem Mac wählen Sie „Ablage“ → „Zum Dock hinzufügen“."
+  },
+  "После установки открывайте «Созвучие» через его значок. В браузере напоминание об установке появляется при новом открытии страницы; его можно закрыть крестиком.": {
+    "en": "After installation, open Sozvuchie using its icon. In a browser, an installation reminder appears whenever you open the page anew; you can dismiss it with the close icon.",
+    "de": "Öffnen Sie Sozvuchie nach der Installation über das App-Symbol. Im Browser erscheint bei jedem erneuten Öffnen der Seite ein Installationshinweis; Sie können ihn mit dem Kreuz schließen."
+  },
+  "Импорт таблиц с ИИ": {
+    "en": "AI spreadsheet import",
+    "de": "Tabellenimport mit KI"
+  },
+  "Google Таблицы, Excel, вопросы агента и уведомления": {
+    "en": "Google Sheets, Excel, agent questions and notifications",
+    "de": "Google Tabellen, Excel, Rückfragen des Agenten und Benachrichtigungen"
+  },
+  "Как перенести Google Таблицу или Excel в кабинет?": {
+    "en": "How do I transfer a Google or Excel spreadsheet into my account?",
+    "de": "Wie übertrage ich eine Google- oder Excel-Tabelle in mein Konto?"
+  },
+  "В Google Таблицах выберите «Файл → Скачать → Microsoft Excel (.xlsx)». В Excel сохраните копию как XLSX. Файл с несколькими листами загружайте целиком.": {
+    "en": "In Google Sheets, choose “File → Download → Microsoft Excel (.xlsx)”. In Excel, save a copy as XLSX. Upload a file containing several sheets in full.",
+    "de": "Wählen Sie in Google Tabellen „Datei → Herunterladen → Microsoft Excel (.xlsx)“. Speichern Sie in Excel eine Kopie als XLSX. Laden Sie eine Datei mit mehreren Tabellenblättern vollständig hoch."
+  },
+  "Выберите хор и откройте «Импортировать таблицы» в левой панели. Нажмите «Загрузить файл таблицы» и выберите файл в «Загрузках» или «Файлах». Подробная инструкция для телефона находится вверху страницы импорта.": {
+    "en": "Choose the choir and open “Import spreadsheets” in the left sidebar. Select “Upload spreadsheet file” and choose the file in “Downloads” or “Files”. Detailed phone instructions are at the top of the import page.",
+    "de": "Wählen Sie den Chor und öffnen Sie „Tabellen importieren“ in der linken Seitenleiste. Tippen Sie auf „Tabellendatei hochladen“ und wählen Sie die Datei unter „Downloads“ oder „Dateien“. Eine ausführliche Anleitung für Smartphones steht oben auf der Importseite."
+  },
+  "Отметьте нужные разделы: посещаемость, исполненный репертуар, общее пение, состав хористов. Для посещаемости новых участников выбирайте и состав.": {
+    "en": "Select the sections you need: attendance, performed repertoire, congregational singing and choir members. To import attendance for new members, select members as well.",
+    "de": "Wählen Sie die gewünschten Bereiche: Anwesenheit, aufgeführtes Repertoire, Gemeindegesang und Chormitglieder. Wählen Sie beim Anwesenheitsimport für neue Mitglieder auch den Mitgliederbereich."
+  },
+  "В пожеланиях объясните условные отметки, год, типы встреч и сборники песен. Нажмите «Отправить». Агент добавляет понятные записи, сохраняет существующие и пропускает совпадения.": {
+    "en": "In your instructions, explain symbols, the year, event types and songbooks. Select “Send”. The agent adds clear records, preserves existing ones and skips duplicates.",
+    "de": "Erklären Sie in Ihren Hinweisen die verwendeten Zeichen, das Jahr, die Terminarten und die Liederbücher. Wählen Sie „Senden“. Der Agent fügt eindeutige Einträge hinzu, behält bestehende Einträge bei und überspringt Duplikate."
+  },
+  "Импорт доступен владельцу хора с интернетом. Форматы XLSX, CSV, TSV. До 5 файлов, до 10 МБ каждый и до 20 МБ вместе; до 20 000 заполненных ячеек и 300 000 символов данных за запрос.": {
+    "en": "Import is available to the choir owner with an internet connection. Supported formats: XLSX, CSV, TSV. Up to 5 files, up to 10 MB each and 20 MB in total; up to 20,000 filled cells and 300,000 characters of data per request.",
+    "de": "Der Import steht dem Chorinhaber mit Internetverbindung zur Verfügung. Formate: XLSX, CSV, TSV. Bis zu 5 Dateien mit jeweils höchstens 10 MB und insgesamt 20 MB; bis zu 20.000 ausgefüllte Zellen und 300.000 Datenzeichen pro Anfrage."
+  },
+  "Где увидеть ответ агента и как ответить на вопросы?": {
+    "en": "Where can I see the agent’s reply and answer its questions?",
+    "de": "Wo sehe ich die Antwort des Agenten und wie beantworte ich seine Fragen?"
+  },
+  "Обработка может занять около получаса. Можно закрыть сайт: запрос остаётся на сервере. Открытая страница обновляет статус автоматически.": {
+    "en": "Processing may take about half an hour. You can close the site: the request remains on the server. If the page is open, its status updates automatically.",
+    "de": "Die Verarbeitung kann etwa eine halbe Stunde dauern. Sie können die Website schließen: Die Anfrage bleibt auf dem Server. Eine geöffnete Seite aktualisiert den Status automatisch."
+  },
+  "После ответа появится уведомление в колокольчике. При привязанном Telegram оно также придёт в бот. Нажмите уведомление или выберите запрос в истории на странице импорта.": {
+    "en": "When a reply arrives, a notification appears under the bell. If Telegram is linked, the bot will also send it there. Select the notification or choose the request in the history on the import page.",
+    "de": "Nach einer Antwort erscheint eine Benachrichtigung bei der Glocke. Bei verknüpftem Telegram sendet der Bot sie auch dorthin. Öffnen Sie die Benachrichtigung oder wählen Sie die Anfrage im Verlauf auf der Importseite."
+  },
+  "Однозначные записи уже будут в кабинете. Прочитайте вопросы и напишите ответ по всем пунктам под перепиской. Нажмите «Отправить ответ». Повторная загрузка файла не нужна.": {
+    "en": "Unambiguous records will already be in your account. Read the questions and answer every point below the conversation. Select “Send reply”. You do not need to upload the file again.",
+    "de": "Eindeutige Einträge sind bereits in Ihrem Konto vorhanden. Lesen Sie die Fragen und beantworten Sie alle Punkte unter dem Gesprächsverlauf. Wählen Sie „Antwort senden“. Die Datei muss nicht erneut hochgeladen werden."
+  },
+  "Если строку пока не нужно переносить, прямо попросите её пропустить. После завершения проверьте даты и статистику. При техническом сбое доступна кнопка «Повторить обработку».": {
+    "en": "If a row should not be transferred yet, explicitly ask the agent to skip it. After completion, check dates and statistics. If a technical error occurs, use “Retry processing”.",
+    "de": "Wenn eine Zeile noch nicht übertragen werden soll, bitten Sie ausdrücklich darum, sie zu überspringen. Prüfen Sie nach Abschluss die Daten und Statistiken. Bei einem technischen Fehler steht „Verarbeitung erneut starten“ zur Verfügung."
+  },
+  "Пустые ячейки не считаются пропусками. Неточную дату, однофамильцев и несколько встреч за день нужно уточнить. Существующие записи исправляются вручную в нужном разделе.": {
+    "en": "Empty cells are not treated as absences. Unclear dates, people with the same surname and multiple events on one day require clarification. Edit existing records manually in the relevant section.",
+    "de": "Leere Zellen gelten nicht als Fehlzeiten. Unklare Daten, Personen mit gleichem Nachnamen und mehrere Termine an einem Tag müssen geklärt werden. Bestehende Einträge werden im jeweiligen Bereich manuell korrigiert."
+  },
+  "Вход и Telegram": {
+    "en": "Sign-in and Telegram",
+    "de": "Anmeldung und Telegram"
+  },
+  "Привязка, одноразовые коды и восстановление доступа": {
+    "en": "Linking, one-time codes and account recovery",
+    "de": "Verknüpfung, Einmalcodes und Kontowiederherstellung"
+  },
+  "Как привязать Telegram к своему аккаунту?": {
+    "en": "How do I link Telegram to my account?",
+    "de": "Wie verknüpfe ich Telegram mit meinem Konto?"
+  },
+  "Откройте «Настройки» в боковой панели, затем блок «Telegram» → «Настроить Telegram».": {
+    "en": "Open “Settings” in the sidebar, then the “Telegram” section → “Set up Telegram”.",
+    "de": "Öffnen Sie „Einstellungen“ in der Seitenleiste und anschließend den Bereich „Telegram“ → „Telegram einrichten“."
+  },
+  "Введите текущий пароль и нажмите «Привязать Telegram». По кнопке «Открыть бота в Telegram» перейдите в личный диалог с ботом.": {
+    "en": "Enter your current password and select “Link Telegram”. Use “Open bot in Telegram” to open a private chat with the bot.",
+    "de": "Geben Sie Ihr aktuelles Passwort ein und wählen Sie „Telegram verknüpfen“. Öffnen Sie über „Bot in Telegram öffnen“ einen privaten Chat mit dem Bot."
+  },
+  "Нажмите «Запустить», затем «Подтвердить привязку». Вернитесь в приложение и нажмите «Проверить привязку». Должно появиться сообщение «Telegram привязан».": {
+    "en": "Select “Start”, then “Confirm linking”. Return to the app and select “Check link”. The message “Telegram linked” should appear.",
+    "de": "Wählen Sie „Starten“ und danach „Verknüpfung bestätigen“. Kehren Sie zur App zurück und wählen Sie „Verknüpfung prüfen“. Die Meldung „Telegram verknüpft“ sollte erscheinen."
+  },
+  "Для отвязки на этой же странице введите текущий пароль и нажмите «Отвязать Telegram».": {
+    "en": "To unlink Telegram, enter your current password on the same page and select “Unlink Telegram”.",
+    "de": "Geben Sie zum Trennen auf derselben Seite Ihr aktuelles Passwort ein und wählen Sie „Telegram-Verknüpfung trennen“."
+  },
+  "Ссылка привязки действует 5 минут. Не пересылайте её: она связывает Telegram с вашим аккаунтом. Один Telegram можно привязать к одному аккаунту.": {
+    "en": "The linking URL is valid for 5 minutes. Do not forward it: it links Telegram to your account. One Telegram account can be linked to one app account.",
+    "de": "Der Verknüpfungslink ist 5 Minuten gültig. Leiten Sie ihn nicht weiter: Er verknüpft Telegram mit Ihrem Konto. Ein Telegram-Konto kann mit einem App-Konto verknüpft werden."
+  },
+  "Как войти по коду из Telegram?": {
+    "en": "How do I sign in using a Telegram code?",
+    "de": "Wie melde ich mich mit einem Telegram-Code an?"
+  },
+  "На экране входа выберите «Войти по коду из Telegram». Введите почту именно того аккаунта, к которому заранее привязан Telegram.": {
+    "en": "On the sign-in screen, choose “Sign in with a Telegram code”. Enter the email address of the account you previously linked to Telegram.",
+    "de": "Wählen Sie auf der Anmeldeseite „Mit Telegram-Code anmelden“. Geben Sie die E-Mail-Adresse genau des Kontos ein, das zuvor mit Telegram verknüpft wurde."
+  },
+  "Нажмите «Получить код в Telegram», откройте личный диалог с ботом и введите шестизначный код в приложении.": {
+    "en": "Select “Get code in Telegram”, open the private chat with the bot and enter the six-digit code in the app.",
+    "de": "Wählen Sie „Code in Telegram erhalten“, öffnen Sie den privaten Chat mit dem Bot und geben Sie den sechsstelligen Code in der App ein."
+  },
+  "Код действует 5 минут. Новый можно запросить через минуту; после этого предыдущий код перестаёт действовать.": {
+    "en": "The code is valid for 5 minutes. You can request a new one after one minute; the previous code then becomes invalid.",
+    "de": "Der Code ist 5 Minuten gültig. Nach einer Minute können Sie einen neuen anfordern; der vorherige Code wird dadurch ungültig."
+  },
+  "Если код не пришёл, проверьте почту и привязку, убедитесь, что бот не заблокирован. Можно войти обычным паролем.": {
+    "en": "If the code does not arrive, check your email address and Telegram link, and make sure the bot is not blocked. You can also sign in with your regular password.",
+    "de": "Wenn der Code nicht ankommt, prüfen Sie die E-Mail-Adresse und die Verknüpfung und stellen Sie sicher, dass der Bot nicht blockiert ist. Sie können sich auch mit Ihrem normalen Passwort anmelden."
+  },
+  "Что делать, если забыл пароль или потерял Telegram?": {
+    "en": "What if I forgot my password or lost access to Telegram?",
+    "de": "Was tun, wenn ich mein Passwort vergessen oder keinen Zugriff mehr auf Telegram habe?"
+  },
+  "Если Telegram привязан, нажмите «Забыли пароль?» на экране входа, укажите почту и запросите код.": {
+    "en": "If Telegram is linked, select “Forgot password?” on the sign-in screen, enter your email address and request a code.",
+    "de": "Wenn Telegram verknüpft ist, wählen Sie auf der Anmeldeseite „Passwort vergessen?“, geben Sie Ihre E-Mail-Adresse ein und fordern Sie einen Code an."
+  },
+  "Введите код из личного диалога с ботом и новый пароль от 10 символов, затем нажмите «Сохранить пароль и войти».": {
+    "en": "Enter the code from the private chat with the bot and a new password of at least 10 characters, then select “Save password and sign in”.",
+    "de": "Geben Sie den Code aus dem privaten Chat mit dem Bot und ein neues Passwort mit mindestens 10 Zeichen ein. Wählen Sie anschließend „Passwort speichern und anmelden“."
+  },
+  "Если Telegram не был привязан или доступ к нему потерян, обратитесь к администратору приложения для восстановления доступа. Автоматической отправки пароля на почту нет.": {
+    "en": "If Telegram was not linked or you have lost access to it, contact the app administrator to restore access. Passwords are not sent automatically by email.",
+    "de": "Wenn Telegram nicht verknüpft war oder Sie keinen Zugriff mehr darauf haben, wenden Sie sich zur Wiederherstellung des Zugangs an den App-Administrator. Passwörter werden nicht automatisch per E-Mail verschickt."
+  },
+  "Состав и дирижёры": {
+    "en": "Members and conductors",
+    "de": "Mitglieder und Chorleiter"
+  },
+  "Хористы, партии, паузы и история участия": {
+    "en": "Singers, voice parts, breaks and membership history",
+    "de": "Chorsänger, Stimmlagen, Pausen und Mitgliedschaftsverlauf"
+  },
+  "Как добавить хориста и указать его партию?": {
+    "en": "How do I add a singer and specify their voice part?",
+    "de": "Wie füge ich einen Chorsänger hinzu und gebe seine Stimmlage an?"
+  },
+  "Откройте «Состав» → «Добавить хориста». Введите имя и фамилию.": {
+    "en": "Open “Members” → “Add singer”. Enter the first name and surname.",
+    "de": "Öffnen Sie „Mitglieder“ → „Chormitglied hinzufügen“. Geben Sie Vor- und Nachnamen ein."
+  },
+  "Укажите партию: «Сопрано», «Альт», «Тенор» или «Бас». Можно ввести свою партию или оставить поле пустым.": {
+    "en": "Choose a voice part: “Soprano”, “Alto”, “Tenor” or “Bass”. You can enter a custom voice part or leave the field empty.",
+    "de": "Wählen Sie eine Stimmlage: „Sopran“, „Alt“, „Tenor“ oder „Bass“. Sie können eine eigene Stimmlage eingeben oder das Feld leer lassen."
+  },
+  "Укажите реальную дату вступления и выберите «Основной состав» либо «Испытательный срок», затем сохраните.": {
+    "en": "Enter the actual joining date and choose “Regular members” or “Probation”, then save.",
+    "de": "Geben Sie das tatsächliche Eintrittsdatum ein und wählen Sie „Feste Mitglieder“ oder „Probezeit“. Speichern Sie anschließend."
+  },
+  "После сохранения участник появится в составе. Счётчики сверху показывают активный состав по партиям и всего, а также число людей на паузе и на испытательном сроке.": {
+    "en": "After saving, the member will appear in the roster. The counters at the top show active members by voice part and in total, as well as the number of people on a break and in a trial period.",
+    "de": "Nach dem Speichern erscheint die Person in der Mitgliederliste. Die Zähler oben zeigen die aktiven Mitglieder nach Stimmlage und insgesamt sowie die Anzahl der Personen in einer Pause oder Probezeit."
+  },
+  "Дата вступления влияет на расчёт: встречи до вступления не считаются пропусками.": {
+    "en": "The joining date affects calculations: events before joining do not count as absences.",
+    "de": "Das Eintrittsdatum beeinflusst die Berechnung: Termine vor dem Eintritt zählen nicht als Fehlzeiten."
+  },
+  "Как найти хориста и отфильтровать состав по партии?": {
+    "en": "How do I find a singer and filter members by voice part?",
+    "de": "Wie finde ich einen Chorsänger und filtere die Mitglieder nach Stimmlage?"
+  },
+  "В «Составе» введите имя или фамилию в поле «Поиск по имени». Рядом нажмите «Сопрано», «Альт», «Тенор» или «Бас». Поиск и фильтр партии работают вместе.": {
+    "en": "In “Members”, enter a first name or surname in “Search by name”. Select “Soprano”, “Alto”, “Tenor” or “Bass” next to it. Search and the voice-part filter work together.",
+    "de": "Geben Sie unter „Mitglieder“ einen Vor- oder Nachnamen in „Nach Namen suchen“ ein. Wählen Sie daneben „Sopran“, „Alt“, „Tenor“ oder „Bass“. Suche und Stimmlagenfilter wirken gemeinsam."
+  },
+  "Повторное нажатие выбранной партии снимает фильтр. Чтобы снова увидеть всех, также очистите поиск и при необходимости включите «Показать выбывших».": {
+    "en": "Selecting the same voice part again removes the filter. To see everyone again, also clear the search and, if needed, enable “Show former members”.",
+    "de": "Erneutes Auswählen der gleichen Stimmlage hebt den Filter auf. Löschen Sie auch die Suche, um wieder alle zu sehen, und aktivieren Sie bei Bedarf „Ausgeschiedene anzeigen“."
+  },
+  "Строка «Показано» сообщает число найденных карточек. Верхние счётчики относятся ко всему составу и не меняются от поиска или фильтра.": {
+    "en": "The “Shown” line gives the number of matching cards. The counters at the top refer to all members and do not change with a search or filter.",
+    "de": "Die Zeile „Angezeigt“ nennt die Anzahl der gefundenen Karten. Die oberen Zähler beziehen sich auf alle Mitglieder und ändern sich durch Suche oder Filter nicht."
+  },
+  "На широком экране карточки расположены в четыре колонки. Участники без партии или с собственной партией видны, когда фильтр партии снят.": {
+    "en": "On a wide screen, cards appear in four columns. Members without a voice part or with a custom one are visible when the voice-part filter is cleared.",
+    "de": "Auf einem breiten Bildschirm stehen die Karten in vier Spalten. Mitglieder ohne Stimmlage oder mit einer eigenen Stimmlage sind sichtbar, wenn kein Stimmlagenfilter aktiv ist."
+  },
+  "Состав хора: поиск, четыре фильтра партий, счётчики и карточки участников": {
+    "en": "Choir members: search, four voice-part filters, counters and member cards",
+    "de": "Chormitglieder: Suche, vier Stimmlagenfilter, Zähler und Mitgliederkarten"
+  },
+  "Поиск и фильтр партии работают вместе. Имена вымышленные.": {
+    "en": "Search and the voice-part filter work together. The names are fictional.",
+    "de": "Suche und Stimmlagenfilter wirken gemeinsam. Die Namen sind erfunden."
+  },
+  "Как исправить имя или партию участника?": {
+    "en": "How do I correct a member’s name or voice part?",
+    "de": "Wie korrigiere ich den Namen oder die Stimmlage eines Mitglieds?"
+  },
+  "В «Составе» найдите участника и нажмите кнопку «⋯» в его карточке.": {
+    "en": "Find the member in “Members” and select “⋯” on their card.",
+    "de": "Suchen Sie die Person unter „Mitglieder“ und wählen Sie „⋯“ auf ihrer Karte."
+  },
+  "Исправьте имя, фамилию или партию и сохраните. Прежние отметки останутся у этого участника.": {
+    "en": "Correct the first name, surname or voice part and save. Previous attendance marks remain with this member.",
+    "de": "Korrigieren Sie Vorname, Nachname oder Stimmlage und speichern Sie. Frühere Anwesenheitsmarkierungen bleiben dieser Person zugeordnet."
+  },
+  "Для смены фамилии редактируйте существующую карточку. Создание второй карточки разделит историю на двух участников.": {
+    "en": "To change a surname, edit the existing card. Creating a second card splits the history between two members.",
+    "de": "Bearbeiten Sie bei einer Namensänderung die bestehende Karte. Eine zweite Karte verteilt den Verlauf auf zwei Mitglieder."
+  },
+  "Самостоятельной кнопки объединения дублей нет. Если уже созданы две карточки одного человека, обратитесь к администратору для проверки истории.": {
+    "en": "There is no button for merging duplicates yourself. If two cards already exist for one person, contact the administrator to review the history.",
+    "de": "Es gibt keine Schaltfläche zum selbstständigen Zusammenführen von Duplikaten. Falls bereits zwei Karten für eine Person angelegt wurden, wenden Sie sich zur Prüfung des Verlaufs an den Administrator."
+  },
+  "Как оформить паузу, выбытие и возвращение в хор?": {
+    "en": "How do I record a break, departure and return to the choir?",
+    "de": "Wie erfasse ich eine Pause, einen Austritt und die Rückkehr in den Chor?"
+  },
+  "В «Составе» нажмите на кнопку текущего статуса участника: «Активный», «Пауза» или «Выбыл».": {
+    "en": "In “Members”, select the member’s current status button: “Active”, “On leave” or “Left the choir”.",
+    "de": "Wählen Sie unter „Mitglieder“ die Schaltfläche mit dem aktuellen Status der Person: „Aktiv“, „Pausiert“ oder „Ausgeschieden“."
+  },
+  "Выберите новый статус, дату начала его действия, состав и при необходимости причину. Сохраните.": {
+    "en": "Choose the new status, its start date, membership type and, if needed, a reason. Save.",
+    "de": "Wählen Sie den neuen Status, sein Startdatum, die Besetzung und bei Bedarf einen Grund. Speichern Sie anschließend."
+  },
+  "Для возвращения выберите «Активный» с датой возвращения. Чтобы найти выбывшего участника, включите «Показать выбывших».": {
+    "en": "For a returning member, choose “Active” with the return date. To find a former member, enable “Show former members”.",
+    "de": "Wählen Sie für eine Rückkehr „Aktiv“ mit dem Rückkehrdatum. Aktivieren Sie „Ausgeschiedene anzeigen“, um ein ehemaliges Mitglied zu finden."
+  },
+  "В этом же окне раскройте «История изменений», чтобы проверить все переходы. Подробная история также доступна в статистике участника.": {
+    "en": "In the same window, expand “Change history” to review all transitions. Detailed history is also available in the member’s statistics.",
+    "de": "Öffnen Sie im selben Fenster „Änderungsverlauf“, um alle Übergänge zu prüfen. Ein ausführlicher Verlauf ist auch in der Statistik der Person verfügbar."
+  },
+  "Пауза и выбытие сохраняют прошлые отметки. Периоды вне активного состава не снижают процент; если в один день внесено несколько изменений, действует последнее.": {
+    "en": "Breaks and departures preserve past attendance marks. Periods outside the active roster do not lower the percentage; if several changes are entered for one day, the last one applies.",
+    "de": "Pausen und Austritte erhalten frühere Anwesenheitsmarkierungen. Zeiten außerhalb der aktiven Besetzung senken den Prozentsatz nicht; bei mehreren Änderungen an einem Tag gilt die letzte."
+  },
+  "Как работает испытательный срок и почему хорист не виден на встрече?": {
+    "en": "How does the trial period work, and why is a singer missing from an event?",
+    "de": "Wie funktioniert die Probezeit und warum fehlt ein Chorsänger bei einem Termin?"
+  },
+  "Участник на испытательном сроке включается в спевки, но не в служения и выступления. Его кнопка «Активный» выделена жёлтым.": {
+    "en": "A member in a trial period is included in rehearsals, but not in services or performances. Their “Active” button is highlighted in yellow.",
+    "de": "Ein Mitglied in der Probezeit wird bei Proben berücksichtigt, jedoch nicht bei Gottesdiensten oder Auftritten. Seine Schaltfläche „Aktiv“ ist gelb hervorgehoben."
+  },
+  "Чтобы перевести его в основной состав, откройте статус, оставьте «Активный», выберите «Основной состав» и нужную дату.": {
+    "en": "To move them to regular membership, open the status, keep “Active”, choose “Regular members” and set the appropriate date.",
+    "de": "Öffnen Sie für den Wechsel in die Stammbesetzung den Status, lassen Sie „Aktiv“ ausgewählt und wählen Sie „Feste Mitglieder“ sowie das passende Datum."
+  },
+  "Если участника нет в посещаемости, проверьте выбранную партию, тип встречи, дату вступления и периоды участия.": {
+    "en": "If a member is missing from attendance, check the selected voice part, event type, joining date and membership periods.",
+    "de": "Wenn eine Person in der Anwesenheit fehlt, prüfen Sie die ausgewählte Stimmlage, die Terminart, das Eintrittsdatum und die Mitgliedschaftszeiträume."
+  },
+  "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре старой спевки; их прежние отметки смотрите в «Статистике».": {
+    "en": "The attendance screen shows people who are active now and were members on the event date. Members currently on a break or who have left are hidden even when viewing an old rehearsal; see their previous marks in “Statistics”.",
+    "de": "Die Anwesenheitsansicht zeigt Personen, die derzeit aktiv sind und am Datum des Termins zur Besetzung gehörten. Personen, die aktuell pausieren oder ausgeschieden sind, bleiben auch bei einer alten Probe ausgeblendet; frühere Markierungen finden Sie unter „Statistik“."
+  },
+  "Как добавить, переименовать или убрать дирижёра?": {
+    "en": "How do I add, rename or remove a conductor?",
+    "de": "Wie füge ich einen Chorleiter hinzu, benenne ihn um oder entferne ihn?"
+  },
+  "Откройте «Состав» и прокрутите до блока «Дирижёры». В новом хоре список пуст. Здесь появляются только добавленные вами имена и дирижёры из репертуара этого хора. Введите одно имя и нажмите «Добавить дирижёра».": {
+    "en": "Open “Members” and scroll to “Conductors”. The list is empty for a new choir. It contains only names you have added and conductors from this choir’s repertoire. Enter one name and select “Add conductor”.",
+    "de": "Öffnen Sie „Mitglieder“ und scrollen Sie zu „Chorleiter“. Bei einem neuen Chor ist die Liste leer. Hier erscheinen nur von Ihnen hinzugefügte Namen und Chorleiter aus dem Repertoire dieses Chors. Geben Sie einen Namen ein und wählen Sie „Chorleiter hinzufügen“."
+  },
+  "Имена появятся в подсказках поля «Дирижер» при заполнении хорового репертуара.": {
+    "en": "The names will appear as suggestions in the “Conductor” field when entering choir repertoire.",
+    "de": "Die Namen erscheinen beim Eintragen des Chorrepertoires als Vorschläge im Feld „Chorleiter“."
+  },
+  "Для исправления нажмите карандаш, измените имя и сохраните. Имя обновится также в ранее внесённом репертуаре.": {
+    "en": "To correct a name, select the pencil, edit the name and save. The name will also update in previously entered repertoire.",
+    "de": "Wählen Sie zum Korrigieren den Stift, ändern Sie den Namen und speichern Sie. Der Name wird auch im bereits eingetragenen Repertoire aktualisiert."
+  },
+  "Корзинка убирает дирижёра из списка выбора после подтверждения. Прошлые исполнения и статистика сохраняются.": {
+    "en": "After confirmation, the bin icon removes the conductor from the selection list. Past performances and statistics are preserved.",
+    "de": "Das Papierkorbsymbol entfernt den Chorleiter nach Bestätigung aus der Auswahlliste. Frühere Aufführungen und Statistiken bleiben erhalten."
+  },
+  "Список дирижёров не даёт доступа к кабинету. Помощников приглашают отдельно в настройках. Чтобы помощник управлял дирижёрами, ему нужны просмотр «Состава» и редактирование «Исполняемого репертуара». Регенты и пианисты общего пения имеют свои списки.": {
+    "en": "The conductor list does not grant account access. Assistants are invited separately in settings. To manage conductors, an assistant needs permission to view “Members” and edit “Performed repertoire”. Song leaders and pianists for congregational singing have separate lists.",
+    "de": "Die Chorleiterliste gewährt keinen Kontozugang. Assistenten werden separat in den Einstellungen eingeladen. Zum Verwalten der Chorleiter benötigt ein Assistent Leserechte für „Mitglieder“ und Bearbeitungsrechte für „Aufgeführtes Repertoire“. Vorsänger und Pianisten des Gemeindegesangs haben eigene Listen."
+  },
+  "Расписание и посещаемость": {
+    "en": "Schedule and attendance",
+    "de": "Probenplan und Anwesenheit"
+  },
+  "Встречи, отметки, опоздания и отмены": {
+    "en": "Events, attendance marks, lateness and cancellations",
+    "de": "Termine, Anwesenheitsmarkierungen, Verspätungen und Absagen"
+  },
+  "Как настроить регулярные спевки один или два раза в неделю?": {
+    "en": "How do I schedule regular rehearsals once or twice a week?",
+    "de": "Wie plane ich regelmäßige Proben einmal oder zweimal pro Woche?"
+  },
+  "Владелец коллектива открывает «Настройки» → «Регулярные спевки» → «Выбрать дни недели» или «Изменить расписание».": {
+    "en": "The choir owner opens “Settings” → “Regular rehearsals” → “Choose weekdays” or “Edit schedule”.",
+    "de": "Der Chorinhaber öffnet „Einstellungen“ → „Regelmäßige Proben“ → „Wochentage auswählen“ oder „Zeitplan ändern“."
+  },
+  "Выберите первый день и, если нужно, второй. Для одной спевки оставьте «Один раз в неделю» во втором поле.": {
+    "en": "Choose the first day and, if needed, a second. For one rehearsal, leave “Once a week” in the second field.",
+    "de": "Wählen Sie den ersten Tag und bei Bedarf einen zweiten. Lassen Sie für eine Probe im zweiten Feld „Einmal pro Woche“ ausgewählt."
+  },
+  "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Спевки появятся автоматически.": {
+    "en": "Set the shared time and a start date of today or later, then save. Rehearsals will appear automatically.",
+    "de": "Legen Sie die gemeinsame Uhrzeit und ein Startdatum ab heute fest und speichern Sie. Die Proben erscheinen automatisch."
+  },
+  "При смене дней задайте новое расписание с нужной даты. Ранее действовавшие правила и внесённые отметки сохраняются.": {
+    "en": "When changing weekdays, set a new schedule starting on the required date. Previous rules and recorded attendance marks are preserved.",
+    "de": "Legen Sie bei einem Wechsel der Wochentage einen neuen Probenplan ab dem gewünschten Datum fest. Frühere Regeln und eingetragene Anwesenheitsmarkierungen bleiben erhalten."
+  },
+  "Для разовых встреч и прошлых дат используйте добавление встречи. Часовой пояс коллектива задаётся в блоке «Коллектив» и определяет, какой день приложение считает сегодняшним.": {
+    "en": "For one-off events and past dates, use Add event. The choir’s time zone is set in the “Ensemble” section and determines which day the app treats as today.",
+    "de": "Verwenden Sie für einmalige Termine und vergangene Daten die Funktion zum Hinzufügen eines Termins. Die Zeitzone des Chors wird im Bereich „Ensemble“ festgelegt und bestimmt, welchen Tag die App als heute betrachtet."
+  },
+  "Как добавить разовую спевку, собрание или выступление?": {
+    "en": "How do I add a one-off rehearsal, service or performance?",
+    "de": "Wie füge ich eine einmalige Probe, einen Gottesdienst oder einen Auftritt hinzu?"
+  },
+  "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Спевка» или «Собрание». Нажатие на число или свободное место календарной ячейки также открывает форму спевки с этой датой.": {
+    "en": "In “Attendance”, select the plus next to the month and choose “Rehearsal” or “Service”. Selecting a day number or an empty area of a calendar cell also opens the rehearsal form with that date.",
+    "de": "Wählen Sie unter „Anwesenheit“ das Plus neben dem Monat und anschließend „Probe“ oder „Gottesdienst“. Ein Tippen auf die Tageszahl oder einen freien Bereich des Kalenderfelds öffnet ebenfalls das Probenformular mit diesem Datum."
+  },
+  "Проверьте название, дату и время. При необходимости раскройте «Тип встречи» и выберите «Выступление». Нажмите «Добавить».": {
+    "en": "Check the name, date and time. If needed, expand “Event type” and choose “Performance”. Select “Add”.",
+    "de": "Prüfen Sie Name, Datum und Uhrzeit. Öffnen Sie bei Bedarf „Terminart“ und wählen Sie „Auftritt“. Tippen Sie auf „Hinzufügen“."
+  },
+  "Новая встреча сразу выбирается, а ниже открываются её отметки. В один день можно добавить несколько встреч. Проверяйте дату, название и время в карточке под календарём.": {
+    "en": "The new event is selected immediately and its attendance marks open below. You can add several events on one day. Check the date, name and time on the card below the calendar.",
+    "de": "Der neue Termin wird sofort ausgewählt und darunter öffnet sich seine Anwesenheitsansicht. Sie können mehrere Termine an einem Tag hinzufügen. Prüfen Sie Datum, Name und Uhrzeit auf der Karte unter dem Kalender."
+  },
+  "Спевку или собрание можно добавить и из «Исполняемого репертуара»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись репертуара, не меняя отметки посещаемости.": {
+    "en": "You can also add a rehearsal or service from “Performed repertoire”, using the buttons above the calendar or the plus beside the selected date. For owners and assistants allowed to edit attendance, this creates a shared event; an assistant without that permission adds a repertoire entry without changing attendance marks.",
+    "de": "Sie können eine Probe oder einen Gottesdienst auch unter „Aufgeführtes Repertoire“ hinzufügen: mit den Schaltflächen über dem Kalender oder dem Plus am ausgewählten Datum. Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit entsteht ein gemeinsamer Termin; Assistenten ohne dieses Recht fügen einen Repertoireeintrag hinzu, ohne Anwesenheitsmarkierungen zu ändern."
+  },
+  "Служения в разделе «Общее пение» ведутся отдельно и не создают встречи посещаемости.": {
+    "en": "Services in “Congregational singing” are managed separately and do not create attendance events.",
+    "de": "Gottesdienste unter „Gemeindegesang“ werden separat geführt und erzeugen keine Anwesenheitstermine."
+  },
+  "Как выбрать встречу и что означают цвета календаря?": {
+    "en": "How do I select an event, and what do the calendar colours mean?",
+    "de": "Wie wähle ich einen Termin aus und was bedeuten die Kalenderfarben?"
+  },
+  "Переключайте месяц стрелками. «Текущий месяц» возвращает к сегодняшнему месяцу.": {
+    "en": "Use the arrows to change months. “Current month” returns to this month.",
+    "de": "Wechseln Sie den Monat mit den Pfeilen. „Aktueller Monat“ führt zum heutigen Monat zurück."
+  },
+  "Нажмите нужную встречу в ячейке дня. Её дата, название и время появятся в карточке под календарём. Если встреч несколько, проверьте карточку после выбора.": {
+    "en": "Select the event in the day’s cell. Its date, name and time appear on the card below the calendar. If there are several events, check the card after selecting one.",
+    "de": "Wählen Sie den gewünschten Termin im Tagesfeld. Datum, Name und Uhrzeit erscheinen auf der Karte unter dem Kalender. Prüfen Sie bei mehreren Terminen nach der Auswahl die Karte."
+  },
+  "Сегодня выделено контуром, воскресные числа красные. Проведённая встреча отмечена зелёной галочкой, отменённая — красным крестом; запланированные встречи отличаются от завершённых.": {
+    "en": "Today has an outline, and Sunday dates are red. A completed event has a green check mark, a cancelled one has a red cross; planned events look different from completed ones.",
+    "de": "Der heutige Tag ist umrandet, Sonntagszahlen sind rot. Ein durchgeführter Termin hat einen grünen Haken, ein abgesagter ein rotes Kreuz; geplante Termine unterscheiden sich von abgeschlossenen."
+  },
+  "По воскресеньям время, в том числе «19:00», в ячейках календаря скрыто. У запланированных воскресных встреч также нет точки и надписи «Запланирована». Галочка проведения и крест отмены остаются; время выбранной встречи видно в карточке под календарём.": {
+    "en": "On Sundays, times, including “19:00”, are hidden in calendar cells. Planned Sunday events also have no dot or “Scheduled” label. The completion check mark and cancellation cross remain; the selected event’s time is visible on the card below the calendar.",
+    "de": "Sonntags werden Uhrzeiten, auch „19:00“, in den Kalenderfeldern ausgeblendet. Geplante Sonntagstermine haben außerdem keinen Punkt und keine Beschriftung „Geplant“. Der Haken für die Durchführung und das Kreuz für die Absage bleiben sichtbar; die Uhrzeit des gewählten Termins steht auf der Karte unter dem Kalender."
+  },
+  "Календарь посещаемости: по четвергам видно время, по воскресеньям оно скрыто": {
+    "en": "Attendance calendar: times are visible on Thursdays and hidden on Sundays",
+    "de": "Anwesenheitskalender: Donnerstags sind Uhrzeiten sichtbar, sonntags ausgeblendet"
+  },
+  "Воскресенья без отметок времени; проведённые и отменённые встречи сохраняют свои значки.": {
+    "en": "Sundays have no time labels; completed and cancelled events keep their icons.",
+    "de": "Sonntage haben keine Uhrzeitangaben; durchgeführte und abgesagte Termine behalten ihre Symbole."
+  },
+  "Как поставить, исправить или снять отметку посещения?": {
+    "en": "How do I add, correct or remove an attendance mark?",
+    "de": "Wie setze, korrigiere oder entferne ich eine Anwesenheitsmarkierung?"
+  },
+  "Откройте «Посещаемость», выберите встречу за сегодня или прошедшую дату и найдите карточку хориста.": {
+    "en": "Open “Attendance”, select an event for today or a past date and find the singer’s card.",
+    "de": "Öffnen Sie „Anwesenheit“, wählen Sie einen heutigen oder vergangenen Termin und suchen Sie die Karte des Chorsängers."
+  },
+  "Нажмите «Был» или «Не был». Изменение сохраняется сразу; повторное нажатие на выбранную отметку снимает её.": {
+    "en": "Select “Present” or “Absent”. The change saves immediately; selecting the same mark again removes it.",
+    "de": "Wählen Sie „Anwesend“ oder „Abwesend“. Die Änderung wird sofort gespeichert; erneutes Auswählen derselben Markierung entfernt sie."
+  },
+  "Кнопки партий показывают только выбранную партию. Повторное нажатие той же партии возвращает всех участников.": {
+    "en": "Voice-part buttons show only the selected part. Selecting the same part again brings back all members.",
+    "de": "Die Stimmlagentasten zeigen nur die gewählte Stimmlage. Erneutes Auswählen derselben Stimmlage zeigt wieder alle Mitglieder."
+  },
+  "Проверьте итоговые числа над карточками и статус сохранения в верхней полосе. За будущие даты отметки откроются в день встречи.": {
+    "en": "Check the totals above the cards and the save status in the top bar. For future dates, attendance marking becomes available on the event day.",
+    "de": "Prüfen Sie die Summen über den Karten und den Speicherstatus in der oberen Leiste. Für zukünftige Termine werden die Markierungen am Tag des Termins freigeschaltet."
+  },
+  "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами партий и завершением спевки": {
+    "en": "Example attendance cards with “Present” and “Absent” buttons, voice-part filters and rehearsal completion",
+    "de": "Beispiel für Anwesenheitskarten mit „Anwesend“ und „Abwesend“, Stimmlagenfiltern und Probenabschluss"
+  },
+  "Пример посещаемости. Все имена на иллюстрации вымышленные.": {
+    "en": "Attendance example. All names in the illustration are fictional.",
+    "de": "Beispiel der Anwesenheit. Alle Namen in der Abbildung sind erfunden."
+  },
+  "Что делает кнопка «Отметить остальных»?": {
+    "en": "What does “Mark the remaining members” do?",
+    "de": "Was bewirkt „Übrige Mitglieder erfassen“?"
+  },
+  "Сначала отметьте отсутствующих и опоздавших по отдельности.": {
+    "en": "First mark absent and late members individually.",
+    "de": "Markieren Sie zunächst Abwesende und Verspätete einzeln."
+  },
+  "Нажмите «Отметить остальных» и проверьте количество в окне подтверждения. После сохранения все участники без отметок станут присутствовавшими.": {
+    "en": "Select “Mark the remaining members” and check the count in the confirmation window. After saving, all members without a mark will be marked present.",
+    "de": "Wählen Sie „Übrige Mitglieder erfassen“ und prüfen Sie die Anzahl im Bestätigungsfenster. Nach dem Speichern gelten alle bisher unmarkierten Mitglieder als anwesend."
+  },
+  "Кнопка относится ко всему ожидаемому составу встречи, даже если сейчас выбран фильтр одной партии. Уже поставленные отметки сохраняются.": {
+    "en": "The button applies to everyone expected at the event, even if a single voice part is currently selected. Existing marks are preserved.",
+    "de": "Die Schaltfläche gilt für die gesamte erwartete Besetzung des Termins, auch wenn gerade nur eine Stimmlage gefiltert ist. Bereits gesetzte Markierungen bleiben erhalten."
+  },
+  "При ошибке можно исправить отдельную карточку. Пустые отметки сами по себе не превращаются в пропуски.": {
+    "en": "If you make a mistake, you can correct individual cards. Empty marks do not automatically become absences.",
+    "de": "Bei einem Fehler können Sie einzelne Karten korrigieren. Fehlende Markierungen werden nicht automatisch zu Fehlzeiten."
+  },
+  "Как отметить опоздание и что значит «Освобождён»?": {
+    "en": "How do I record lateness, and what does “Excused” mean?",
+    "de": "Wie erfasse ich Verspätungen und was bedeutet „Befreit“?"
+  },
+  "Владелец включает «Учитывать опоздания» в «Настройках» → «Коллектив» и сохраняет настройку.": {
+    "en": "The owner enables “Track late arrivals” in “Settings” → “Ensemble” and saves the setting.",
+    "de": "Der Inhaber aktiviert „Verspätungen erfassen“ unter „Einstellungen“ → „Ensemble“ und speichert die Einstellung."
+  },
+  "В карточке хориста на встрече нажмите «⋯» → «Опоздание». Количество минут необязательно. Сохраните.": {
+    "en": "On the singer’s card for the event, select “⋯” → “Lateness”. The number of minutes is optional. Save.",
+    "de": "Wählen Sie auf der Karte des Chorsängers beim Termin „⋯“ → „Verspätung“. Die Minutenangabe ist optional. Speichern Sie anschließend."
+  },
+  "Опоздавший считается присутствовавшим; в статистике опоздание отмечается отдельно. Чтобы убрать опоздание, нажмите выбранную кнопку «Был», снимая отметку, затем нажмите «Был» ещё раз — сохранится обычное присутствие.": {
+    "en": "A late member counts as present; lateness is shown separately in statistics. To remove lateness, select the active “Present” button to clear the mark, then select “Present” again to save ordinary attendance.",
+    "de": "Eine verspätete Person gilt als anwesend; die Verspätung wird in der Statistik separat erfasst. Wählen Sie zum Entfernen der Verspätung die aktive Schaltfläche „Anwesend“, um die Markierung zu löschen, und danach erneut „Anwesend“. So wird normale Anwesenheit gespeichert."
+  },
+  "«Освобождён» может встречаться в старых или импортированных записях и не снижает процент. Новые отметки освобождения в интерфейсе не ставятся.": {
+    "en": "“Excused” may appear in old or imported records and does not lower the percentage. New excused marks cannot be set in the interface.",
+    "de": "„Befreit“ kann in alten oder importierten Einträgen vorkommen und senkt den Prozentsatz nicht. Neue Entschuldigungsmarkierungen lassen sich in der Oberfläche nicht setzen."
+  },
+  "Зачем завершать спевку и можно ли исправлять её позже?": {
+    "en": "Why complete a rehearsal, and can I correct it later?",
+    "de": "Warum sollte ich eine Probe abschließen und kann ich sie später korrigieren?"
+  },
+  "После проверки отметок нажмите «Завершить спевку» в карточке встречи.": {
+    "en": "After checking the marks, select “Finish rehearsal” on the event card.",
+    "de": "Wählen Sie nach Prüfung der Markierungen „Probe abschließen“ auf der Terminkarte."
+  },
+  "Если кто-то не отмечен, приложение покажет количество. Можно вернуться и заполнить пропуски в данных либо подтвердить завершение кнопкой «Сохранить» с неполными отметками.": {
+    "en": "If someone has no mark, the app shows the count. You can go back and fill the gaps or confirm completion with incomplete marks by selecting “Save”.",
+    "de": "Falls Personen noch unmarkiert sind, zeigt die App deren Anzahl. Sie können zurückkehren und die Lücken ergänzen oder mit „Speichern“ den Abschluss mit unvollständigen Markierungen bestätigen."
+  },
+  "После завершения появится «Проведена», а встреча войдёт в статистику посещаемости. Неотмеченные участники останутся без отметки.": {
+    "en": "After completion, “Completed” appears and the event is included in attendance statistics. Unmarked members remain without a mark.",
+    "de": "Nach dem Abschluss erscheint „Durchgeführt“ und der Termin wird in der Anwesenheitsstatistik berücksichtigt. Unmarkierte Mitglieder bleiben ohne Markierung."
+  },
+  "Отметки завершённой встречи можно исправить; статистика пересчитается. Доступность конкретного хориста зависит от его текущего и исторического статуса.": {
+    "en": "You can correct marks for a completed event; statistics will be recalculated. Whether a particular singer is available depends on their current and historical status.",
+    "de": "Sie können Markierungen eines abgeschlossenen Termins korrigieren; die Statistik wird neu berechnet. Ob ein bestimmter Chorsänger verfügbar ist, hängt von seinem aktuellen und früheren Status ab."
+  },
+  "Как отменить встречу и восстановить её?": {
+    "en": "How do I cancel an event and restore it?",
+    "de": "Wie sage ich einen Termin ab und stelle ihn wieder her?"
+  },
+  "Выберите встречу в посещаемости. В меню «⋯» рядом с её заголовком нажмите «Отменить с причиной».": {
+    "en": "Select the event in attendance. In the “⋯” menu beside its title, choose “Cancel with a reason”.",
+    "de": "Wählen Sie den Termin in der Anwesenheit. Wählen Sie im Menü „⋯“ neben dem Titel „Mit Begründung absagen“."
+  },
+  "Введите обязательную причину и подтвердите. Встреча останется в календаре, но не снизит посещаемость; её хоровой репертуар также исключится из статистики исполнений.": {
+    "en": "Enter the required reason and confirm. The event remains in the calendar but does not lower attendance; its choir repertoire is also excluded from performance statistics.",
+    "de": "Geben Sie die erforderliche Begründung ein und bestätigen Sie. Der Termin bleibt im Kalender, senkt aber die Anwesenheitsquote nicht; sein Chorrepertoire wird ebenfalls aus der Aufführungsstatistik ausgeschlossen."
+  },
+  "Для восстановления откройте ту же встречу → «⋯» → «Восстановить спевку». Старые отметки сохранятся.": {
+    "en": "To restore it, open the same event → “⋯” → “Restore rehearsal”. Previous marks are preserved.",
+    "de": "Öffnen Sie zur Wiederherstellung denselben Termin → „⋯“ → „Probe wiederherstellen“. Frühere Markierungen bleiben erhalten."
+  },
+  "Восстановленная встреча снова запланирована. Если она уже состоялась, проверьте отметки и завершите её заново.": {
+    "en": "A restored event is planned again. If it has already taken place, check the marks and complete it again.",
+    "de": "Ein wiederhergestellter Termin ist erneut geplant. Falls er bereits stattgefunden hat, prüfen Sie die Markierungen und schließen Sie ihn erneut ab."
+  },
+  "Исполняемый репертуар хора": {
+    "en": "Performed choir repertoire",
+    "de": "Aufgeführtes Chorrepertoire"
+  },
+  "Произведения, подсказки, исправления и отчёты": {
+    "en": "Pieces, suggestions, corrections and reports",
+    "de": "Werke, Vorschläge, Korrekturen und Berichte"
+  },
+  "Как пользоваться календарём хорового репертуара?": {
+    "en": "How do I use the choir repertoire calendar?",
+    "de": "Wie verwende ich den Kalender des Chorrepertoires?"
+  },
+  "Откройте «Исполняемый репертуар». На телефоне показан один месяц, на компьютере — два последовательных месяца.": {
+    "en": "Open “Performed repertoire”. A phone shows one month; a computer shows two consecutive months.",
+    "de": "Öffnen Sie „Aufgeführtes Repertoire“. Auf dem Smartphone wird ein Monat angezeigt, am Computer zwei aufeinanderfolgende Monate."
+  },
+  "Стрелки сдвигают обзор на месяц. Нажмите название месяца для быстрого выбора месяца и года; «Текущий месяц» возвращает к сегодняшнему.": {
+    "en": "The arrows shift the view by one month. Select the month name to quickly choose a month and year; “Current month” returns to this month.",
+    "de": "Die Pfeile verschieben die Ansicht um einen Monat. Wählen Sie den Monatsnamen für eine schnelle Auswahl von Monat und Jahr; „Aktueller Monat“ führt zum heutigen Monat zurück."
+  },
+  "В календаре показаны воскресенья, дни спевок и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.": {
+    "en": "The calendar shows Sundays, rehearsal days and saved events outside the schedule. Select a date to open the editor below the calendar.",
+    "de": "Der Kalender zeigt Sonntage, Probentage und gespeicherte Termine außerhalb des Probenplans. Wählen Sie ein Datum, um den Editor unter dem Kalender zu öffnen."
+  },
+  "Если в этот день несколько встреч, выберите нужную над списком произведений. Значки проведения и отмены соответствуют посещаемости.": {
+    "en": "If there are several events that day, choose the right one above the list of pieces. Completion and cancellation icons match attendance.",
+    "de": "Falls es an diesem Tag mehrere Termine gibt, wählen Sie den passenden über der Werkliste. Die Symbole für Durchführung und Absage entsprechen der Anwesenheit."
+  },
+  "Как записать произведения, дирижёра и примечание с автосохранением?": {
+    "en": "How do I enter pieces, a conductor and a note with automatic saving?",
+    "de": "Wie trage ich Werke, Chorleiter und eine Notiz mit automatischer Speicherung ein?"
+  },
+  "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить спевку» / «Добавить собрание» над календарём.": {
+    "en": "Choose a date and event. If the event does not exist yet, select the plus beside the date or “Add rehearsal” / “Add service” above the calendar.",
+    "de": "Wählen Sie Datum und Termin. Falls es den Termin noch nicht gibt, wählen Sie das Plus am Datum oder „Probe hinzufügen“ / „Gottesdienst hinzufügen“ über dem Kalender."
+  },
+  "Нажмите «Добавить произведение», введите название или выберите подсказку. В поле «Дирижер» укажите имя для этой строки.": {
+    "en": "Select “Add piece”, enter a title or choose a suggestion. In the “Conductor” field, enter the name for that row.",
+    "de": "Wählen Sie „Stück hinzufügen“, geben Sie einen Titel ein oder wählen Sie einen Vorschlag. Tragen Sie im Feld „Chorleiter“ den Namen für diese Zeile ein."
+  },
+  "Добавьте остальные произведения в нужной последовательности. Общее примечание к встрече можно написать под таблицей.": {
+    "en": "Add the remaining pieces in the desired order. You can write a general note for the event below the table.",
+    "de": "Fügen Sie die übrigen Werke in der gewünschten Reihenfolge hinzu. Unter der Tabelle können Sie eine allgemeine Notiz zum Termin eintragen."
+  },
+  "Изменения сохраняются автоматически после короткой паузы ввода или выхода из поля. Дождитесь надписи «Сохранено автоматически». Чтобы убрать произведение, очистите его название.": {
+    "en": "Changes save automatically after a short pause in typing or when you leave the field. Wait for “Saved automatically”. To remove a piece, clear its title.",
+    "de": "Änderungen werden nach einer kurzen Eingabepause oder beim Verlassen des Felds automatisch gespeichert. Warten Sie auf „Automatisch gespeichert“. Löschen Sie zum Entfernen eines Werks seinen Titel."
+  },
+  "Кнопка «Сохранить репертуар» больше не нужна. Проверяйте статус под примечанием: надпись «Сохранено» в верхней полосе не подтверждает сохранение черновика. Перед переходом к другой дате приложение завершает сохранение. При ошибке ввод остаётся на экране: проверьте связь и нажмите «Повторить».": {
+    "en": "The “Save repertoire” button is no longer needed. Check the status below the note: “Saved” in the top bar does not confirm that the draft has been saved. The app finishes saving before moving to another date. If an error occurs, your input stays on screen: check the connection and select “Retry”.",
+    "de": "Die Schaltfläche „Repertoire speichern“ wird nicht mehr benötigt. Prüfen Sie den Status unter der Notiz: „Gespeichert“ in der oberen Leiste bestätigt nicht die Speicherung des Entwurfs. Vor dem Wechsel zu einem anderen Datum schließt die App das Speichern ab. Bei einem Fehler bleiben die Eingaben sichtbar: Prüfen Sie die Verbindung und wählen Sie „Erneut versuchen“."
+  },
+  "Редактор хорового репертуара с произведениями, дирижёрами, примечанием и статусом «Сохранено автоматически»": {
+    "en": "Choir repertoire editor with pieces, conductors, a note and the “Saved automatically” status",
+    "de": "Editor des Chorrepertoires mit Werken, Chorleitern, Notiz und dem Status „Automatisch gespeichert“"
+  },
+  "Произведения, дирижёры и примечание сохраняются автоматически. Имена вымышленные.": {
+    "en": "Pieces, conductors and the note save automatically. The names are fictional.",
+    "de": "Werke, Chorleiter und Notiz werden automatisch gespeichert. Die Namen sind erfunden."
+  },
+  "Откуда берутся подсказки названий хоровых произведений?": {
+    "en": "Where do choir piece title suggestions come from?",
+    "de": "Woher stammen die Titelvorschläge für Chorwerke?"
+  },
+  "Начните вводить первые слова названия. Подсказки используют общий справочник сборников, личный словарь вашего аккаунта и названия выбранного хора.": {
+    "en": "Start typing the first words of the title. Suggestions use the shared songbook catalogue, your account’s personal dictionary and titles from the selected choir.",
+    "de": "Geben Sie die ersten Wörter des Titels ein. Die Vorschläge stammen aus dem gemeinsamen Liederbuchverzeichnis, dem persönlichen Wörterbuch Ihres Kontos und den Titeln des ausgewählten Chors."
+  },
+  "В справочнике есть тома 1–3 и произведения А. М. Гантовника. При выборе номера сборника сохраняется название с обозначением тома и номера.": {
+    "en": "The catalogue includes volumes 1–3 and works by A. M. Gantovnik. When you select a songbook number, the title is saved with its volume and number.",
+    "de": "Das Verzeichnis enthält die Bände 1–3 und Werke von A. M. Gantovnik. Bei Auswahl einer Liederbuchnummer wird der Titel mit Band und Nummer gespeichert."
+  },
+  "Выберите подсказку касанием или мышью; на клавиатуре используйте стрелки и Enter. Escape закрывает список.": {
+    "en": "Select a suggestion by touch or mouse; on a keyboard, use the arrows and Enter. Escape closes the list.",
+    "de": "Wählen Sie einen Vorschlag per Berührung oder Maus; auf der Tastatur verwenden Sie die Pfeiltasten und Eingabe. Escape schließt die Liste."
+  },
+  "Если подходящего произведения нет, введите своё название и дождитесь автоматического сохранения. Оно будет предлагаться в дальнейшем, в том числе в других ваших коллективах.": {
+    "en": "If the piece is not listed, enter your own title and wait for automatic saving. It will be suggested in future, including in your other choirs.",
+    "de": "Falls das passende Werk fehlt, geben Sie einen eigenen Titel ein und warten Sie auf die automatische Speicherung. Er wird künftig auch in Ihren anderen Chören vorgeschlagen."
+  },
+  "Поиск подсказок идёт по началу названия, без различия регистра и ё/е. Разные тома и номера могут иметь одинаковые названия — проверяйте обозначение сборника. Словарь общего пения ведётся отдельно.": {
+    "en": "Suggestions match the beginning of the title, ignoring case and the distinction between ё and е. Different volumes and numbers may have identical titles, so check the songbook reference. Congregational singing has a separate dictionary.",
+    "de": "Die Vorschlagssuche verwendet den Titelanfang ohne Beachtung der Großschreibung oder des Unterschieds zwischen ё und е. Verschiedene Bände und Nummern können identische Titel haben; prüfen Sie deshalb die Liederbuchangabe. Der Gemeindegesang hat ein eigenes Wörterbuch."
+  },
+  "Как исправить название сразу во всём календаре?": {
+    "en": "How do I correct a title throughout the calendar?",
+    "de": "Wie korrigiere ich einen Titel im gesamten Kalender?"
+  },
+  "В «Исполняемом репертуаре» откройте вкладку «Общий репертуар» и найдите произведение.": {
+    "en": "In “Performed repertoire”, open the “Shared repertoire” tab and find the piece.",
+    "de": "Öffnen Sie unter „Aufgeführtes Repertoire“ den Reiter „Gemeinsames Repertoire“ und suchen Sie das Werk."
+  },
+  "Нажмите его название. Введите правильный вариант либо выберите подсказку; окно покажет количество затронутых встреч.": {
+    "en": "Select its title. Enter the correct version or choose a suggestion; the window shows how many events will be affected.",
+    "de": "Wählen Sie den Titel. Geben Sie die richtige Fassung ein oder wählen Sie einen Vorschlag; das Fenster zeigt die Anzahl der betroffenen Termine."
+  },
+  "Нажмите «Сохранить во всём календаре». Название изменится во всех годах выбранного хора, включая будущие записи; даты, дирижёры и примечания сохранятся.": {
+    "en": "Select “Save throughout calendar”. The title changes in every year for the selected choir, including future entries; dates, conductors and notes are preserved.",
+    "de": "Wählen Sie „Im gesamten Kalender speichern“. Der Titel ändert sich für alle Jahre des ausgewählten Chors, einschließlich zukünftiger Einträge; Daten, Chorleiter und Notizen bleiben erhalten."
+  },
+  "Если выбрано название уже существующего произведения, появится предупреждение и кнопка «Объединить и сохранить». Подтверждайте только если это действительно одно произведение.": {
+    "en": "If you choose the title of an existing piece, a warning and “Merge and save” appear. Confirm only if they really are the same piece.",
+    "de": "Wenn Sie den Titel eines bereits vorhandenen Werks wählen, erscheinen eine Warnung und „Zusammenführen und speichern“. Bestätigen Sie nur, wenn es tatsächlich dasselbe Werk ist."
+  },
+  "После объединения повтор в одной встрече считается один раз. Изменение не переименовывает произведения других хоров или общий справочник сборников.": {
+    "en": "After merging, repeated entries within one event count once. This change does not rename pieces in other choirs or in the shared songbook catalogue.",
+    "de": "Nach dem Zusammenführen zählt eine Wiederholung innerhalb eines Termins nur einmal. Die Änderung benennt keine Werke in anderen Chören oder im gemeinsamen Liederbuchverzeichnis um."
+  },
+  "Чем удаление произведения отличается от удаления встречи?": {
+    "en": "How does removing a piece differ from deleting an event?",
+    "de": "Wie unterscheidet sich das Entfernen eines Werks vom Löschen eines Termins?"
+  },
+  "Чтобы убрать только одну песню, очистите её название в редакторе и дождитесь автоматического сохранения. Остальные произведения и встреча сохранятся.": {
+    "en": "To remove just one song, clear its title in the editor and wait for automatic saving. The other pieces and the event are preserved.",
+    "de": "Löschen Sie zum Entfernen eines einzelnen Lieds seinen Titel im Editor und warten Sie auf die automatische Speicherung. Die übrigen Werke und der Termin bleiben erhalten."
+  },
+  "У владельца и помощника с правом редактировать посещаемость кнопка «Удалить встречу» под редактором удаляет встречу и её репертуар из обоих связанных календарей. Прочитайте предупреждение и подтвердите удаление. Прежние отметки сохраняются в архиве и исключаются из статистики.": {
+    "en": "For owners and assistants allowed to edit attendance, “Delete event” below the editor deletes the event and its repertoire from both linked calendars. Read the warning and confirm deletion. Previous attendance marks are kept in the archive and excluded from statistics.",
+    "de": "Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit löscht „Termin löschen“ unter dem Editor den Termin und sein Repertoire aus beiden verknüpften Kalendern. Lesen Sie die Warnung und bestätigen Sie das Löschen. Frühere Anwesenheitsmarkierungen bleiben im Archiv erhalten und werden aus der Statistik ausgeschlossen."
+  },
+  "У редактора репертуара без права редактировать посещаемость кнопка называется «Удалить запись репертуара». Она удаляет только репертуар; встреча посещаемости и её отметки сохраняются.": {
+    "en": "For a repertoire editor without permission to edit attendance, the button is called “Delete repertoire entry”. It deletes only the repertoire; the attendance event and its marks are preserved.",
+    "de": "Für Repertoirebearbeiter ohne Bearbeitungsrecht für die Anwesenheit heißt die Schaltfläche „Repertoireeintrag löschen“. Sie löscht nur das Repertoire; der Anwesenheitstermin und seine Markierungen bleiben erhalten."
+  },
+  "Если встреча просто не состоялась, используйте «Отменить с причиной» в посещаемости. Для этого нужно право её редактирования.": {
+    "en": "If an event simply did not take place, use “Cancel with a reason” in attendance. You need permission to edit attendance to do this.",
+    "de": "Falls ein Termin einfach nicht stattgefunden hat, verwenden Sie in der Anwesenheit „Mit Begründung absagen“. Dafür benötigen Sie das entsprechende Bearbeitungsrecht."
+  },
+  "В «Общем репертуаре» ранее сохранённое название может остаться даже после удаления из встреч: этот список хранит названия за всю историю.": {
+    "en": "In “Complete repertoire”, a previously saved title may remain even after it has been removed from events: this list keeps titles from the entire history.",
+    "de": "Im „Gesamtrepertoire“ kann ein früher gespeicherter Titel auch nach dem Entfernen aus Terminen bestehen bleiben: Diese Liste enthält Titel aus dem gesamten Verlauf."
+  },
+  "Как смотреть статистику произведений и дирижёров?": {
+    "en": "How do I view statistics for pieces and conductors?",
+    "de": "Wie sehe ich Statistiken zu Werken und Chorleitern?"
+  },
+  "Откройте «Исполняемый репертуар» → «Статистика». Выберите «Произведения» или «Дирижёры», затем год.": {
+    "en": "Open “Performed repertoire” → “Statistics”. Choose “Pieces” or “Conductors”, then the year.",
+    "de": "Öffnen Sie „Aufgeführtes Repertoire“ → „Statistik“. Wählen Sie „Stücke“ oder „Chorleiter“ und danach das Jahr."
+  },
+  "«Произведения» показывает число собраний и спевок по каждой песне. Встречи считаются отдельно, а повтор песни внутри одной встречи — один раз.": {
+    "en": "“Pieces” shows the number of services and rehearsals for each song. Events count separately, while repeated songs within one event count once.",
+    "de": "„Stücke“ zeigt die Anzahl der Gottesdienste und Proben für jedes Lied. Termine werden einzeln gezählt; ein Lied, das innerhalb eines Termins mehrfach vorkommt, zählt einmal."
+  },
+  "«Дирижёры» показывает количество песен и разных произведений на спевках и собраниях. Если в записи указано несколько дирижёров, песня учитывается у каждого.": {
+    "en": "“Conductors” shows the number of songs and distinct pieces at rehearsals and services. If several conductors are listed in an entry, the song counts for each of them.",
+    "de": "„Chorleiter“ zeigt die Anzahl der Lieder und unterschiedlichen Werke bei Proben und Gottesdiensten. Wenn in einem Eintrag mehrere Chorleiter stehen, wird das Lied jedem von ihnen angerechnet."
+  },
+  "Используйте поиск и кнопки «Назад / Далее» под таблицей. В «Как считаем» можно проверить правила отчёта.": {
+    "en": "Use search and the “Previous / Next” buttons below the table. You can review the report’s rules under “How we count”.",
+    "de": "Verwenden Sie die Suche und die Schaltflächen „Zurück / Weiter“ unter der Tabelle. Unter „So wird gezählt“ können Sie die Regeln des Berichts nachlesen."
+  },
+  "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «хор не участвовал» исключаются. Спевки и исполнения на собраниях показаны раздельно.": {
+    "en": "Entries up to and including today are counted. Future and cancelled events, as well as archived “choir did not participate” entries, are excluded. Rehearsals and performances at services are shown separately.",
+    "de": "Einträge bis einschließlich heute werden berücksichtigt. Zukünftige und abgesagte Termine sowie Archiveinträge „Chor hat nicht teilgenommen“ sind ausgeschlossen. Proben und Aufführungen in Gottesdiensten werden getrennt angezeigt."
+  },
+  "Как найти давно не исполнявшиеся произведения и всю историю?": {
+    "en": "How do I find pieces not performed recently and see the full history?",
+    "de": "Wie finde ich lange nicht aufgeführte Werke und den gesamten Verlauf?"
+  },
+  "В статистике репертуара выберите «Давно не пели». Здесь показаны произведения, последнее исполнение которых на собрании было больше полугода назад.": {
+    "en": "In repertoire statistics, choose “Not sung recently”. This shows pieces last performed at a service more than six months ago.",
+    "de": "Wählen Sie in der Repertoirestatistik „Lange nicht gesungen“. Hier erscheinen Werke, deren letzte Aufführung in einem Gottesdienst mehr als ein halbes Jahr zurückliegt."
+  },
+  "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее исполнение и последняя спевка.": {
+    "en": "This list uses the entire history, not the selected year. It shows the last performance and last rehearsal side by side.",
+    "de": "Diese Liste verwendet den gesamten Verlauf statt des ausgewählten Jahres. Sie zeigt die letzte Aufführung und die letzte Probe nebeneinander."
+  },
+  "Для полного перечня перейдите в «Общий репертуар»: он показывает все внесённые названия, счётчики спевок и собраний за всю историю и последнее исполнение.": {
+    "en": "For the full list, go to “Shared repertoire”: it shows every entered title, rehearsal and service counts over the entire history, and the last performance.",
+    "de": "Öffnen Sie für die vollständige Liste das „Gemeinsames Repertoire“: Es zeigt alle eingetragenen Titel, die Proben- und Gottesdienstanzahlen über den gesamten Verlauf sowie die letzte Aufführung."
+  },
+  "Названия, оставшиеся только в словаре, могут иметь нулевые счётчики. Для возвращения к датам нажмите «К календарю».": {
+    "en": "Titles that remain only in the dictionary may have zero counts. To return to dates, select “Back to calendar”.",
+    "de": "Titel, die nur noch im Wörterbuch stehen, können Zähler mit null haben. Wählen Sie „Zum Kalender“, um zu den Daten zurückzukehren."
+  },
+  "Служения, номера песен, регенты и пианисты": {
+    "en": "Services, song numbers, song leaders and pianists",
+    "de": "Gottesdienste, Liednummern, Vorsänger und Pianisten"
+  },
+  "Как записать общее пение и добавить второе служение в один день?": {
+    "en": "How do I record congregational singing and add a second service on the same day?",
+    "de": "Wie erfasse ich den Gemeindegesang und füge einen zweiten Gottesdienst am selben Tag hinzu?"
+  },
+  "Откройте «Общее пение» → «Календарь». Выберите месяц стрелками или полем месяца и нажмите дату. «Сегодня» возвращает к текущему месяцу.": {
+    "en": "Open “Congregational singing” → “Calendar”. Choose the month using the arrows or month field and select a date. “Today” returns to the current month.",
+    "de": "Öffnen Sie „Gemeindegesang“ → „Kalender“. Wählen Sie den Monat mit den Pfeilen oder dem Monatsfeld und anschließend ein Datum. „Heute“ führt zum aktuellen Monat zurück."
+  },
+  "В редакторе начните заполнять песни. Изначально доступны пять полей; кнопка «Добавить строку» позволяет добавить ещё, до 100 песен.": {
+    "en": "Start entering songs in the editor. Five fields are available initially; “Add row” lets you add more, up to 100 songs.",
+    "de": "Beginnen Sie im Editor mit der Eingabe der Lieder. Anfangs stehen fünf Felder zur Verfügung; mit „Zeile hinzufügen“ können Sie weitere ergänzen, bis zu 100 Lieder."
+  },
+  "Чтобы записать второе служение той же даты, нажмите «Добавить служение» под всеми строками. Появится отдельная запись, даже если она пока пустая.": {
+    "en": "To record a second service on the same date, select “Add service” below all the rows. A separate entry appears, even if it is still empty.",
+    "de": "Wählen Sie zum Erfassen eines zweiten Gottesdiensts am selben Datum „Gottesdienst hinzufügen“ unter allen Zeilen. Ein eigener Eintrag erscheint, auch wenn er zunächst leer ist."
+  },
+  "Переключайтесь кнопками «1-е служение», «2-е служение» над песнями. Маленькое число у даты календаря показывает количество сохранённых служений.": {
+    "en": "Switch using “1st service”, “2nd service” above the songs. The small number beside a calendar date shows the number of saved services.",
+    "de": "Wechseln Sie mit „1. Gottesdienst“ und „2. Gottesdienst“ über den Liedern. Die kleine Zahl am Kalenderdatum zeigt die Anzahl gespeicherter Gottesdienste."
+  },
+  "Это самостоятельный календарь общего пения. Он не меняет посещаемость и репертуар хора. Воскресные числа выделены красным.": {
+    "en": "This is an independent congregational singing calendar. It does not change choir attendance or repertoire. Sunday dates are highlighted in red.",
+    "de": "Dies ist ein eigenständiger Kalender für den Gemeindegesang. Er verändert weder die Anwesenheit noch das Repertoire des Chors. Sonntagszahlen sind rot hervorgehoben."
+  },
+  "Как вводить номер песни и увидеть её название?": {
+    "en": "How do I enter a song number and see its title?",
+    "de": "Wie gebe ich eine Liednummer ein und sehe den Titel?"
+  },
+  "Выберите служение и режим «Номера». На телефоне откроется цифровая клавиатура.": {
+    "en": "Choose the service and “Numbers” mode. On a phone, the numeric keyboard opens.",
+    "de": "Wählen Sie den Gottesdienst und den Modus „Nummern“. Auf dem Smartphone öffnet sich die Zahlentastatur."
+  },
+  "Введите точный номер из «1 Тома». Под полем появится название песни, чтобы вы могли проверить выбор.": {
+    "en": "Enter the exact number from “Volume 1”. The song title appears below the field so you can check your choice.",
+    "de": "Geben Sie die genaue Nummer aus „Band 1“ ein. Unter dem Feld erscheint der Liedtitel, damit Sie Ihre Auswahl prüfen können."
+  },
+  "В самой записи сохраняется введённый номер. Например, номер 1 подсказывает «Слушайте повесть любви в простоте».": {
+    "en": "The number you enter is saved in the record. For example, number 1 suggests “Слушайте повесть любви в простоте” (“Listen to the story of love in simplicity”).",
+    "de": "Im Eintrag wird die eingegebene Nummer gespeichert. Zum Beispiel schlägt Nummer 1 „Слушайте повесть любви в простоте“ vor („Hört die Geschichte der Liebe in Schlichtheit“)."
+  },
+  "Если вместо сохранения появляется «Проверьте номер песни», проверьте номер по «1 Тому». Для песни из другого сборника переключитесь на «Названия» и введите текст.": {
+    "en": "If “Check the song number” appears instead of saving, verify the number in “Volume 1”. For a song from another songbook, switch to “Titles” and enter the text.",
+    "de": "Wenn statt der Speicherung „Prüfen Sie die Liednummer“ erscheint, prüfen Sie die Nummer in „Band 1“. Wechseln Sie für ein Lied aus einem anderen Liederbuch zu „Titel“ und geben Sie den Text ein."
+  },
+  "Редактор общего пения: выбор служения, регента и пианиста, номера с названиями и статус автоматического сохранения": {
+    "en": "Congregational singing editor: service, song leader and pianist selection, numbers with titles and automatic save status",
+    "de": "Editor für Gemeindegesang: Auswahl von Gottesdienst, Vorsänger und Pianist, Nummern mit Titeln und automatischer Speicherstatus"
+  },
+  "Пример общего пения: название подсказывается под номером. Имена вымышленные.": {
+    "en": "Congregational singing example: the title is suggested below the number. The names are fictional.",
+    "de": "Beispiel für Gemeindegesang: Unter der Nummer wird der Titel vorgeschlagen. Die Namen sind erfunden."
+  },
+  "Как вводить названия и устроен ли отдельный словарь общего пения?": {
+    "en": "How do I enter titles, and is there a separate congregational singing dictionary?",
+    "de": "Wie gebe ich Titel ein und gibt es ein eigenes Wörterbuch für den Gemeindegesang?"
+  },
+  "В редакторе служения переключитесь на «Названия». Теперь на телефоне доступна буквенная клавиатура.": {
+    "en": "Switch to “Titles” in the service editor. The phone now offers a letter keyboard.",
+    "de": "Wechseln Sie im Gottesdiensteditor zu „Titel“. Auf dem Smartphone steht nun die Buchstabentastatur zur Verfügung."
+  },
+  "Начните вводить название. Ранее сохранённые названия общего пения предлагаются по первым буквам; выберите подходящее или допишите своё.": {
+    "en": "Start typing a title. Previously saved congregational singing titles are suggested by their first letters; choose one or finish entering your own.",
+    "de": "Beginnen Sie mit der Eingabe eines Titels. Bereits gespeicherte Titel des Gemeindegesangs werden anhand der Anfangsbuchstaben vorgeschlagen; wählen Sie einen passenden oder vervollständigen Sie Ihren eigenen."
+  },
+  "Дождитесь «Сохранено автоматически». Сохранённое свободное название запомнится в личном словаре общего пения и будет доступно после перезагрузки и в других ваших коллективах.": {
+    "en": "Wait for “Saved automatically”. A saved custom title is remembered in your personal congregational singing dictionary and remains available after reloading and in your other choirs.",
+    "de": "Warten Sie auf „Automatisch gespeichert“. Ein gespeicherter frei eingegebener Titel wird in Ihrem persönlichen Wörterbuch für Gemeindegesang hinterlegt und bleibt nach dem Neuladen sowie in Ihren anderen Chören verfügbar."
+  },
+  "Номера продолжают обращаться к «1 Тому». Подсказки хорового репертуара и других сборников не подмешиваются в список названий общего пения.": {
+    "en": "Numbers still refer to “Volume 1”. Suggestions from choir repertoire and other songbooks are not mixed into the congregational singing title list.",
+    "de": "Nummern beziehen sich weiterhin auf „Band 1“. Vorschläge aus dem Chorrepertoire und anderen Liederbüchern werden nicht in die Titelliste des Gemeindegesangs aufgenommen."
+  },
+  "Переключатель «Номера / Названия» меняет клавиатуру, а не переписывает уже введённые песни.": {
+    "en": "The “Numbers / Titles” switch changes the keyboard; it does not rewrite songs already entered.",
+    "de": "Der Schalter „Nummern / Titel“ ändert die Tastatur, nicht die bereits eingegebenen Lieder."
+  },
+  "Как назначить регента и пианиста?": {
+    "en": "How do I assign a song leader and pianist?",
+    "de": "Wie weise ich einen Vorsänger und einen Pianisten zu?"
+  },
+  "Откройте внутреннюю вкладку «Настройки» именно в «Общем пении». В нужном столбце введите имя и нажмите «Добавить».": {
+    "en": "Open the internal “Settings” tab within “Congregational singing”. Enter a name in the appropriate column and select “Add”.",
+    "de": "Öffnen Sie den internen Reiter „Einstellungen“ innerhalb von „Gemeindegesang“. Geben Sie in der passenden Spalte einen Namen ein und wählen Sie „Hinzufügen“."
+  },
+  "Вернитесь в «Календарь» и откройте служение. В его шапке нажмите имя регента и имя пианиста.": {
+    "en": "Return to “Calendar” and open the service. Select the song leader’s and pianist’s names in its header.",
+    "de": "Kehren Sie zum „Kalender“ zurück und öffnen Sie den Gottesdienst. Wählen Sie in dessen Kopfbereich die Namen des Vorsängers und des Pianisten."
+  },
+  "Выбор действует на всё служение и сохраняется автоматически, даже если песни пока не заполнены. Повторное нажатие на выбранное имя снимает назначение.": {
+    "en": "The selection applies to the entire service and saves automatically, even if no songs have been entered yet. Selecting an already selected name again removes the assignment.",
+    "de": "Die Auswahl gilt für den gesamten Gottesdienst und wird automatisch gespeichert, auch wenn noch keine Lieder eingetragen sind. Erneutes Auswählen eines bereits gewählten Namens hebt die Zuweisung auf."
+  },
+  "Удаление имени крестиком в настройках убирает его из списка выбора, но сохраняет в ранее записанных служениях.": {
+    "en": "Removing a name with the close icon in settings removes it from the selection list, but keeps it in previously recorded services.",
+    "de": "Das Entfernen eines Namens mit dem Kreuz in den Einstellungen entfernt ihn aus der Auswahlliste, erhält ihn jedoch in bereits erfassten Gottesdiensten."
+  },
+  "В старых записях у отдельных песен могли быть разные назначения. Об этом появляется пояснение; новый выбор в шапке применяется ко всему служению.": {
+    "en": "In older entries, individual songs may have different assignments. A note explains this; a new selection in the header applies to the whole service.",
+    "de": "In älteren Einträgen können einzelne Lieder unterschiedlich zugewiesen sein. Darauf weist ein Hinweis hin; eine neue Auswahl im Kopfbereich gilt für den gesamten Gottesdienst."
+  },
+  "Нужно ли нажимать «Сохранить» в общем пении?": {
+    "en": "Do I need to select “Save” for congregational singing?",
+    "de": "Muss ich beim Gemeindegesang auf „Speichern“ tippen?"
+  },
+  "Песни и назначения сохраняются автоматически после короткой паузы ввода или выхода из поля. Отдельной кнопки сохранения нет.": {
+    "en": "Songs and assignments save automatically after a short pause in typing or when you leave a field. There is no separate save button.",
+    "de": "Lieder und Zuweisungen werden nach einer kurzen Eingabepause oder beim Verlassen eines Felds automatisch gespeichert. Eine separate Speichertaste gibt es nicht."
+  },
+  "Смотрите на строку состояния внизу редактора: «Ожидаем сохранения…», затем «Сохраняем…», затем «Сохранено автоматически».": {
+    "en": "Watch the status line at the bottom of the editor: “Waiting to save…”, then “Saving…”, then “Saved automatically”.",
+    "de": "Beachten Sie die Statuszeile unten im Editor: „Warten auf Speicherung…“, dann „Wird gespeichert…“ und anschließend „Automatisch gespeichert“."
+  },
+  "Перед закрытием страницы или сменой коллектива дождитесь «Сохранено автоматически». Переход к другому служению сначала завершает сохранение.": {
+    "en": "Before closing the page or switching choirs, wait for “Saved automatically”. Moving to another service first completes the save.",
+    "de": "Warten Sie vor dem Schließen der Seite oder dem Chorwechsel auf „Automatisch gespeichert“. Beim Wechsel zu einem anderen Gottesdienst wird zunächst das Speichern abgeschlossen."
+  },
+  "При ошибке ввод остаётся на экране. Проверьте связь и нажмите «Повторить». «Загрузить сохранённое» заменяет ваш несохранённый ввод серверной записью после подтверждения.": {
+    "en": "If an error occurs, your input stays on screen. Check the connection and select “Retry”. After confirmation, “Load saved data” replaces your unsaved input with the server record.",
+    "de": "Bei einem Fehler bleiben Ihre Eingaben sichtbar. Prüfen Sie die Verbindung und wählen Sie „Erneut versuchen“. „Gespeicherte Daten laden“ ersetzt nach Bestätigung Ihre ungespeicherten Eingaben durch den Servereintrag."
+  },
+  "Надпись «Сохранено» в верхней полосе сама по себе не подтверждает сохранение ещё ожидающего черновика общего пения. Проверяйте состояние внутри редактора.": {
+    "en": "“Saved” in the top bar does not by itself confirm that a pending congregational singing draft has been saved. Check the status inside the editor.",
+    "de": "„Gespeichert“ in der oberen Leiste bestätigt allein nicht, dass ein noch ausstehender Entwurf des Gemeindegesangs gespeichert wurde. Prüfen Sie den Status im Editor."
+  },
+  "Как удалить одну песню или целое служение?": {
+    "en": "How do I delete one song or an entire service?",
+    "de": "Wie lösche ich ein Lied oder einen ganzen Gottesdienst?"
+  },
+  "Чтобы убрать песню, нажмите крестик у её поля или очистите текст. Дождитесь автоматического сохранения.": {
+    "en": "To remove a song, select the close icon beside its field or clear its text. Wait for automatic saving.",
+    "de": "Wählen Sie zum Entfernen eines Lieds das Kreuz neben dem Feld oder löschen Sie den Text. Warten Sie auf die automatische Speicherung."
+  },
+  "Для удаления всего служения сначала выберите нужную вкладку «1-е служение», «2-е служение» и т. д.": {
+    "en": "To delete an entire service, first select the appropriate tab: “1st service”, “2nd service”, and so on.",
+    "de": "Wählen Sie zum Löschen eines ganzen Gottesdiensts zuerst den passenden Reiter: „1. Gottesdienst“, „2. Gottesdienst“ usw."
+  },
+  "Нажмите корзинку рядом с переключателем «Номера / Названия» и подтвердите удаление. Песни и назначения этого служения исчезнут из календаря и отчёта.": {
+    "en": "Select the bin beside the “Numbers / Titles” switch and confirm deletion. That service’s songs and assignments will disappear from the calendar and report.",
+    "de": "Wählen Sie den Papierkorb neben „Nummern / Titel“ und bestätigen Sie das Löschen. Die Lieder und Zuweisungen dieses Gottesdiensts verschwinden aus Kalender und Bericht."
+  },
+  "Остальные служения того же дня сохранятся. Если удаление не удалось из-за связи, нажмите «Повторить» в сообщении об ошибке.": {
+    "en": "Other services on the same day are preserved. If deletion fails because of the connection, select “Retry” in the error message.",
+    "de": "Andere Gottesdienste desselben Tages bleiben erhalten. Falls das Löschen wegen der Verbindung fehlschlägt, wählen Sie „Erneut versuchen“ in der Fehlermeldung."
+  },
+  "Общее пение: «Что пели»": {
+    "en": "Congregational singing: “Songs sung”",
+    "de": "Gemeindegesang: „Gesungene Lieder“"
+  },
+  "Частота песен, периоды и история служений": {
+    "en": "Song frequency, periods and service history",
+    "de": "Liedhäufigkeit, Zeiträume und Gottesdienstverlauf"
+  },
+  "Как найти песню, которую пели редко или давно?": {
+    "en": "How do I find a song sung rarely or a long time ago?",
+    "de": "Wie finde ich ein selten oder lange nicht gesungenes Lied?"
+  },
+  "Откройте «Общее пение» → «Что пели». Выберите период: всё время, текущий месяц или год с записями.": {
+    "en": "Open “Congregational singing” → “Songs sung”. Choose a period: all time, the current month or a year with records.",
+    "de": "Öffnen Sie „Gemeindegesang“ → „Gesungene Lieder“. Wählen Sie einen Zeitraum: gesamter Zeitraum, aktueller Monat oder ein Jahr mit Einträgen."
+  },
+  "Введите номер или начало названия в строке поиска. Нажмите кнопку «Самые исполняемые», «Редко исполняемые», «Недавние» или «Давно не исполняли». На узком экране ряд кнопок можно прокрутить вбок.": {
+    "en": "Enter a number or the start of a title in the search field. Select “Most performed”, “Rarely performed”, “Recent” or “Not performed recently”. On a narrow screen, you can scroll the button row sideways.",
+    "de": "Geben Sie eine Nummer oder den Titelanfang in die Suche ein. Wählen Sie „Am häufigsten gesungen“, „Selten gesungen“, „Zuletzt gesungen“ oder „Lange nicht gesungen“. Auf schmalen Bildschirmen lässt sich die Schaltflächenreihe seitlich verschieben."
+  },
+  "В карточке видны количество исполнений и последняя дата. Для периода, отличного от всей истории, дополнительно показано общее число исполнений.": {
+    "en": "Each card shows the performance count and most recent date. For periods other than all time, the all-time performance count is also shown.",
+    "de": "Jede Karte zeigt die Anzahl der Aufführungen und das letzte Datum. Bei anderen Zeiträumen als dem gesamten Verlauf wird zusätzlich die Gesamtzahl aller Aufführungen angezeigt."
+  },
+  "Цвет и заполнение индикатора показывают частоту: 0 исполнений — 0%, самое большое число исполнений за выбранный период — 100%. Поиск не меняет эту шкалу.": {
+    "en": "The indicator’s colour and fill show frequency: 0 performances means 0%, and the highest performance count in the selected period means 100%. Searching does not change this scale.",
+    "de": "Farbe und Füllstand des Indikators zeigen die Häufigkeit: 0 Aufführungen entsprechen 0 %, die höchste Aufführungszahl im gewählten Zeitraum entspricht 100 %. Die Suche verändert diese Skala nicht."
+  },
+  "Раскройте «Даты исполнения» и нажмите дату с номером служения — откроется именно эта запись в календаре.": {
+    "en": "Expand “Performance dates” and select a date with its service number to open that exact entry in the calendar.",
+    "de": "Öffnen Sie „Aufführungsdaten“ und wählen Sie ein Datum mit Gottesdienstnummer, um genau diesen Eintrag im Kalender zu öffnen."
+  },
+  "Как считаются итоги общего пения?": {
+    "en": "How are congregational singing totals calculated?",
+    "de": "Wie werden die Summen beim Gemeindegesang berechnet?"
+  },
+  "«Разных песен» — количество различных песен за период. «Исполнений» — сумма их исполнений на служениях.": {
+    "en": "“Distinct songs” is the number of different songs in the period. “Performances” is the sum of their performances at services.",
+    "de": "„Verschiedene Lieder“ ist die Anzahl unterschiedlicher Lieder im Zeitraum. „Darbietungen“ ist die Summe ihrer Aufführungen in Gottesdiensten."
+  },
+  "Повтор одной песни внутри одного служения считается один раз. Та же песня в двух служениях одного дня считается дважды.": {
+    "en": "A song repeated within one service counts once. The same song in two services on one day counts twice.",
+    "de": "Ein Lied, das innerhalb eines Gottesdiensts wiederholt wird, zählt einmal. Dasselbe Lied in zwei Gottesdiensten an einem Tag zählt zweimal."
+  },
+  "«Служений с песнями» не включает пустые служения. Среднее число песен рассчитывается по служениям с песнями.": {
+    "en": "“Services with songs” excludes empty services. The average song count is calculated over services that contain songs.",
+    "de": "„Gottesdienste mit Liedern“ schließt leere Gottesdienste aus. Die durchschnittliche Liedanzahl wird über Gottesdienste mit Liedern berechnet."
+  },
+  "Все внесённые песни считаются исполненными, включая будущие даты. Здесь нет отдельного статуса «план». Поиск сужает список карточек, но сводные итоги остаются за весь выбранный период.": {
+    "en": "All entered songs count as performed, including future dates. There is no separate “planned” status here. Search narrows the card list, but summary totals still cover the entire selected period.",
+    "de": "Alle eingetragenen Lieder gelten als aufgeführt, auch an zukünftigen Daten. Einen eigenen Status „geplant“ gibt es hier nicht. Die Suche grenzt die Kartenliste ein; die Gesamtsummen beziehen sich weiterhin auf den vollständigen gewählten Zeitraum."
+  },
+  "Хоровой репертуар и общее пение имеют разные правила отчётов: будущие встречи хора исключаются из его статистики, а внесённые песни общего пения учитываются сразу.": {
+    "en": "Choir repertoire and congregational singing use different reporting rules: future choir events are excluded from its statistics, while entered congregational songs count immediately.",
+    "de": "Chorrepertoire und Gemeindegesang haben unterschiedliche Berichtsregeln: Zukünftige Chortermine werden aus dessen Statistik ausgeschlossen, während eingetragene Lieder des Gemeindegesangs sofort zählen."
+  },
+  "Где посмотреть статистику регентов, пианистов и месяцев?": {
+    "en": "Where can I see statistics for song leaders, pianists and months?",
+    "de": "Wo sehe ich Statistiken zu Vorsängern, Pianisten und Monaten?"
+  },
+  "В «Что пели» выберите нужный период.": {
+    "en": "In “Songs sung”, choose the period you need.",
+    "de": "Wählen Sie unter „Gesungene Lieder“ den gewünschten Zeitraum."
+  },
+  "Под итоговыми числами раскройте «Регенты», «Пианисты» или «По месяцам». Таблицы покажут число служений и исполнений.": {
+    "en": "Below the totals, expand “Song leaders”, “Pianists” or “By month”. The tables show the number of services and performances.",
+    "de": "Öffnen Sie unter den Summen „Vorsänger“, „Pianisten“ oder „Nach Monat“. Die Tabellen zeigen die Anzahl der Gottesdienste und Aufführungen."
+  },
+  "Если имя не отображается, проверьте, было ли оно указано в служениях этого периода. Пустые служения не входят в эту статистику.": {
+    "en": "If a name is missing, check whether it was assigned to services in that period. Empty services are not included in these statistics.",
+    "de": "Falls ein Name fehlt, prüfen Sie, ob er in Gottesdiensten dieses Zeitraums eingetragen wurde. Leere Gottesdienste werden in dieser Statistik nicht berücksichtigt."
+  },
+  "Архивные назначения у отдельных песен учитываются по соответствующим песням. Поэтому при изучении старых данных сверяйте саму запись служения.": {
+    "en": "Archived assignments for individual songs are counted for those songs. When examining older data, therefore, check the service entry itself.",
+    "de": "Archivierte Zuweisungen einzelner Lieder werden für die jeweiligen Lieder berücksichtigt. Prüfen Sie deshalb bei älteren Daten den Gottesdiensteintrag selbst."
+  },
+  "Статистика посещаемости": {
+    "en": "Attendance statistics",
+    "de": "Anwesenheitsstatistik"
+  },
+  "Проценты, таблица, даты и личная история": {
+    "en": "Percentages, table, dates and personal history",
+    "de": "Prozentsätze, Tabelle, Daten und persönlicher Verlauf"
+  },
+  "Как выбрать год или произвольный период посещаемости?": {
+    "en": "How do I choose a year or custom attendance period?",
+    "de": "Wie wähle ich ein Jahr oder einen eigenen Zeitraum für die Anwesenheit?"
+  },
+  "Откройте «Статистика» в боковой панели. Фильтры периода находятся под отчётом.": {
+    "en": "Open “Statistics” in the sidebar. Period filters are below the report.",
+    "de": "Öffnen Sie „Statistik“ in der Seitenleiste. Die Zeitraumfilter befinden sich unter dem Bericht."
+  },
+  "Выберите «Этот месяц», нужный год или «Вся история». Для своего периода укажите даты «С» и «По».": {
+    "en": "Choose “This month”, the required year or “All time”. For a custom period, enter “From” and “To” dates.",
+    "de": "Wählen Sie „Dieser Monat“, das gewünschte Jahr oder „Gesamter Zeitraum“. Geben Sie für einen eigenen Zeitraum die Daten „Von“ und „Bis“ ein."
+  },
+  "В кабинете отчёт обновляется при изменении периода. В публичном отчёте после ручного изменения дат нажмите «Показать».": {
+    "en": "In your account, the report updates when you change the period. In the public report, select “Show” after changing dates manually.",
+    "de": "In Ihrem Konto aktualisiert sich der Bericht beim Ändern des Zeitraums. Wählen Sie im öffentlichen Bericht nach einer manuellen Datumsänderung „Anzeigen“."
+  },
+  "Если встреч не видно, проверьте период и завершение спевок. Запланированная встреча не войдёт в посещаемость до «Завершить спевку».": {
+    "en": "If events are missing, check the period and whether rehearsals are complete. A planned event is not included in attendance statistics until you select “Finish rehearsal”.",
+    "de": "Falls Termine fehlen, prüfen Sie den Zeitraum und den Abschluss der Proben. Ein geplanter Termin zählt erst nach „Probe abschließen“ zur Anwesenheitsstatistik."
+  },
+  "Как считается процент и почему пустота не равна пропуску?": {
+    "en": "How is the percentage calculated, and why is a blank not an absence?",
+    "de": "Wie wird der Prozentsatz berechnet und warum bedeutet ein leeres Feld keine Abwesenheit?"
+  },
+  "Процент = число отметок «Был», делённое на сумму «Был» и «Не был», умноженное на 100. Например, 8 посещений и 2 пропуска дают 80%.": {
+    "en": "Percentage = the number of “Present” marks divided by the total of “Present” and “Absent”, multiplied by 100. For example, 8 attendances and 2 absences give 80%.",
+    "de": "Prozentsatz = Anzahl der Markierungen „Anwesend“ geteilt durch die Summe aus „Anwesend“ und „Abwesend“, multipliziert mit 100. Zum Beispiel ergeben 8 Anwesenheiten und 2 Fehlzeiten 80 %."
+  },
+  "Расчёт использует завершённые встречи и состав, действовавший на их даты. До вступления, во время паузы и после выбытия пропуски не начисляются.": {
+    "en": "The calculation uses completed events and the roster in effect on their dates. Absences are not counted before joining, during breaks or after leaving.",
+    "de": "Die Berechnung verwendet abgeschlossene Termine und die an ihren Daten gültige Besetzung. Vor dem Eintritt, während Pausen und nach dem Austritt werden keine Fehlzeiten berechnet."
+  },
+  "Отмены, освобождения и незаполненные отметки исключаются из процента. Опоздавший считается присутствовавшим.": {
+    "en": "Cancellations, excused marks and unfilled marks are excluded from the percentage. Late members count as present.",
+    "de": "Absagen, Entschuldigungen und fehlende Markierungen werden vom Prozentsatz ausgeschlossen. Verspätete gelten als anwesend."
+  },
+  "Цвет процента меняется от красного через жёлтый к зелёному. Если данных для расчёта нет, показан прочерк, а не 0%.": {
+    "en": "The percentage colour ranges from red through yellow to green. If there is no data to calculate it, a dash is shown instead of 0%.",
+    "de": "Die Farbe des Prozentsatzes reicht von Rot über Gelb bis Grün. Falls keine Berechnungsdaten vorliegen, erscheint ein Strich statt 0 %."
+  },
+  "Исторические отметки, попавшие в период паузы или вне состава, остаются в архиве, но не увеличивают и не снижают процент.": {
+    "en": "Historical marks during a break or outside membership remain in the archive but neither increase nor decrease the percentage.",
+    "de": "Historische Markierungen während einer Pause oder außerhalb der Mitgliedschaft bleiben im Archiv, erhöhen oder senken den Prozentsatz aber nicht."
+  },
+  "Чем отличаются «Таблица», «По участникам» и «По датам»?": {
+    "en": "What is the difference between “Table”, “By member” and “By date”?",
+    "de": "Was unterscheidet „Tabelle“, „Nach Mitgliedern“ und „Nach Datum“?"
+  },
+  "«Таблица» показывает людей строками, встречи столбцами и процент за период. Даты идут от старых к новым; имена и проценты закреплены при горизонтальной прокрутке.": {
+    "en": "“Table” shows people in rows, events in columns and the percentage for the period. Dates run from oldest to newest; names and percentages remain fixed when scrolling horizontally.",
+    "de": "„Tabelle“ zeigt Personen in Zeilen, Termine in Spalten und den Prozentsatz für den Zeitraum. Daten laufen vom ältesten zum neuesten; Namen und Prozentsätze bleiben beim horizontalen Scrollen fixiert."
+  },
+  "Используйте поиск имени или партии. «На весь экран» разворачивает таблицу; закрыть её можно кнопкой в окне или Escape. Поиск не меняет общие итоги периода.": {
+    "en": "Search by name or voice part. “Full screen” expands the table; close it using the button in the window or Escape. Search does not change overall totals for the period.",
+    "de": "Suchen Sie nach Namen oder Stimmlage. „Vollbild“ vergrößert die Tabelle; schließen können Sie sie mit der Schaltfläche im Fenster oder Escape. Die Suche verändert die Gesamtsummen des Zeitraums nicht."
+  },
+  "«По участникам» показывает карточки. Нажмите участника, чтобы открыть сетку дат посещений и историю состава.": {
+    "en": "“By member” shows cards. Select a member to open a grid of attendance dates and their membership history.",
+    "de": "„Nach Mitgliedern“ zeigt Karten. Wählen Sie ein Mitglied, um ein Raster der Anwesenheitsdaten und seinen Mitgliedschaftsverlauf zu öffnen."
+  },
+  "«По датам» показывает сначала последние встречи, по 12 на страницу. Раскройте «Кто пришёл и кто отсутствовал» для списка людей; кнопки «Новее / Раньше» переключают страницы.": {
+    "en": "“By date” shows the most recent events first, 12 per page. Expand “Who attended and who was absent” for the list of people; “Newer / Earlier” switches pages.",
+    "de": "„Nach Datum“ zeigt die neuesten Termine zuerst, jeweils 12 pro Seite. Öffnen Sie „Wer anwesend war und wer fehlte“ für die Personenliste; mit „Neuer / Früher“ wechseln Sie die Seiten."
+  },
+  "Таблица посещаемости с именами, процентами, отметками по датам и вкладками «Опоздания» и «Графики»": {
+    "en": "Attendance table with names, percentages, marks by date and the “Late arrivals” and “Charts” tabs",
+    "de": "Anwesenheitstabelle mit Namen, Prozentsätzen, Markierungen nach Datum und den Reitern „Verspätungen“ und „Diagramme“"
+  },
+  "Пример таблицы посещаемости на учебных данных.": {
+    "en": "Example attendance table using sample data.",
+    "de": "Beispiel einer Anwesenheitstabelle mit Übungsdaten."
+  },
+  "Как понять, кто стал меньше опаздывать?": {
+    "en": "How do I see who has become less late?",
+    "de": "Wie erkenne ich, wer seltener zu spät kommt?"
+  },
+  "Откройте «Статистика» → «Опоздания». Сверху видны число опозданий, их доля среди посещений, сумма минут и средняя длительность.": {
+    "en": "Open “Statistics” → “Late arrivals”. At the top you can see the number of late arrivals, their share of attendances, total minutes and average duration.",
+    "de": "Öffnen Sie „Statistik“ → „Verspätungen“. Oben sehen Sie die Anzahl der Verspätungen, ihren Anteil an den Anwesenheiten, die Gesamtminuten und die durchschnittliche Dauer."
+  },
+  "Подписи «Было» и «Стало» содержат точные даты. Год и период с января сравниваются с теми же датами прошлого года; месяц с первого числа — с предыдущим месяцем; другие интервалы — с предыдущим периодом такой же длительности.": {
+    "en": "“Before” and “Now” show exact dates. A year or period starting in January is compared with the same dates of the previous year; a month starting on the first is compared with the previous month; other intervals are compared with the preceding period of the same length.",
+    "de": "„Vorher“ und „Jetzt“ enthalten genaue Daten. Ein Jahr und ein im Januar beginnender Zeitraum werden mit denselben Daten des Vorjahrs verglichen; ein am Monatsersten beginnender Monat mit dem Vormonat; andere Intervalle mit dem unmittelbar vorhergehenden gleich langen Zeitraum."
+  },
+  "Список можно искать по имени или партии и сортировать по числу, доле опозданий или улучшению доли. Раскройте «Даты» для подробностей. Исчезновение посещений не считается улучшением: вместо доли будет прочерк.": {
+    "en": "Search the list by name or voice part and sort by count, lateness rate or improvement in that rate. Expand “Dates” for details. No longer attending is not considered an improvement: a dash appears instead of a rate.",
+    "de": "Sie können die Liste nach Namen oder Stimmlage durchsuchen und nach Anzahl, Verspätungsquote oder deren Verbesserung sortieren. Öffnen Sie „Termine“ für Details. Ausbleibende Anwesenheit gilt nicht als Verbesserung: Statt einer Quote erscheint ein Strich."
+  },
+  "Неуказанные минуты не считаются нулём. Средняя длительность рассчитана только по опозданиям с указанным временем. Если учёт выключен, статистика показывает ранее сохранённые отметки.": {
+    "en": "Unspecified minutes do not count as zero. Average duration uses only late arrivals with a stated duration. If lateness tracking is disabled, statistics still show previously saved marks.",
+    "de": "Nicht angegebene Minuten gelten nicht als null. Die durchschnittliche Dauer berücksichtigt nur Verspätungen mit Zeitangabe. Ist die Erfassung ausgeschaltet, zeigt die Statistik weiterhin früher gespeicherte Markierungen."
+  },
+  "Что показывают графики и как сравнить месяцы и годы?": {
+    "en": "What do the charts show, and how do I compare months and years?",
+    "de": "Was zeigen die Diagramme und wie vergleiche ich Monate und Jahre?"
+  },
+  "Откройте «Статистика» → «Графики». Кнопки «По месяцам» и «По годам» меняют группировку выбранного периода. «Вся история» внизу открывает все доступные годы.": {
+    "en": "Open “Statistics” → “Charts”. “By month” and “By year” change how the selected period is grouped. “All time” at the bottom opens all available years.",
+    "de": "Öffnen Sie „Statistik“ → „Diagramme“. „Nach Monat“ und „Nach Jahren“ ändern die Gruppierung des gewählten Zeitraums. „Gesamter Zeitraum“ unten zeigt alle verfügbaren Jahre."
+  },
+  "Доступны динамика посещаемости и опозданий, среднее число пришедших, посещения и пропуски, проведённые и отменённые встречи, сравнения партий и отдельные встречи. Пустые отметки показаны отдельно.": {
+    "en": "Available charts include attendance and lateness trends, average attendees, attendances and absences, completed and cancelled events, voice-part comparisons and individual events. Unfilled marks are shown separately.",
+    "de": "Verfügbar sind Entwicklungen von Anwesenheit und Verspätungen, durchschnittliche Teilnehmerzahlen, Anwesenheiten und Fehlzeiten, durchgeführte und abgesagte Termine, Stimmlagenvergleiche und einzelne Termine. Fehlende Markierungen werden separat gezeigt."
+  },
+  "В «Сравнение лет по месяцам» выберите два года и показатель. На графике учитываются только даты выбранного периода; незавершённый год нельзя считать полным.": {
+    "en": "In “Year comparison by month”, choose two years and a metric. The chart includes only dates in the selected period; an unfinished year must not be treated as a full year.",
+    "de": "Wählen Sie unter „Jahresvergleich nach Monaten“ zwei Jahre und eine Kennzahl. Das Diagramm berücksichtigt nur Daten des gewählten Zeitraums; ein noch nicht abgeschlossenes Jahr darf nicht als vollständiges Jahr betrachtet werden."
+  },
+  "При доступе к соответствующим разделам в кабинете дополнительно видны исполнения на собраниях, произведения на спевках, разнообразие и самые частые произведения, встречи с записанным репертуаром и отдельный график общего пения. Повтор одного хорового произведения в одной встрече считается один раз. Запись на спевке показывает, что произведение разучивали, а не подтверждает, что его уже выучили.": {
+    "en": "If you have access to the relevant sections, your account also shows performances at services, pieces at rehearsals, variety and most frequent pieces, events with recorded repertoire, and a separate congregational singing chart. A choir piece repeated within one event counts once. An entry at a rehearsal means the piece was rehearsed, not that it has already been mastered.",
+    "de": "Mit Zugriff auf die entsprechenden Bereiche sehen Sie im Konto zusätzlich Aufführungen in Gottesdiensten, Werke bei Proben, Vielfalt und häufigste Werke, Termine mit eingetragenem Repertoire sowie ein eigenes Diagramm für Gemeindegesang. Ein mehrfach gesungenes Chorwerk innerhalb eines Termins zählt einmal. Ein Probeneintrag zeigt, dass das Werk geübt wurde, bestätigt jedoch nicht, dass es bereits beherrscht wird."
+  },
+  "Наведите указатель на график для значений или нажмите «Показать значения» для таблицы. Разрывы линии означают отсутствие данных, а не нулевую посещаемость. По публичной ссылке доступна аналитика посещаемости; отдельные архивы репертуара не открываются.": {
+    "en": "Hover over a chart to see values, or select “Show values” for a table. Gaps in a line mean missing data, not zero attendance. The public link provides attendance analytics; separate repertoire archives are not accessible.",
+    "de": "Bewegen Sie den Zeiger über ein Diagramm, um Werte zu sehen, oder wählen Sie „Werte anzeigen“ für eine Tabelle. Linienlücken bedeuten fehlende Daten, nicht null Anwesenheit. Der öffentliche Link bietet Anwesenheitsanalysen; separate Repertoirearchive sind darüber nicht zugänglich."
+  },
+  "Почему исторические итоги и список людей могут отличаться от текущего состава?": {
+    "en": "Why can historical totals and the list of people differ from the current roster?",
+    "de": "Warum können historische Summen und Personenlisten von der aktuellen Besetzung abweichen?"
+  },
+  "Текущий состав показывает сегодняшнее положение. Статистика использует историю участия на даты встреч.": {
+    "en": "The current roster shows today’s situation. Statistics use membership history on the event dates.",
+    "de": "Die aktuelle Besetzung zeigt den heutigen Stand. Die Statistik verwendet den Mitgliedschaftsverlauf zu den jeweiligen Terminen."
+  },
+  "В новых встречах «Всего хористов» — ожидаемый состав, включая освобождённых и неотмеченных. В импортированных встречах итог основан на известных отметках исходной таблицы.": {
+    "en": "For new events, “Total choir members” means the expected roster, including excused and unmarked members. For imported events, the total is based on known marks in the original spreadsheet.",
+    "de": "Bei neuen Terminen bezeichnet „Chormitglieder insgesamt“ die erwartete Besetzung einschließlich entschuldigter und unmarkierter Mitglieder. Bei importierten Terminen beruht die Summe auf den bekannten Markierungen der Ursprungstabelle."
+  },
+  "Пустые ячейки старой таблицы не доказывают отсутствие человека и не становятся пропусками. Поэтому исторический итог может быть меньше сегодняшнего количества участников.": {
+    "en": "Empty cells in an old spreadsheet do not prove that someone was absent and do not become absences. A historical total may therefore be lower than today’s member count.",
+    "de": "Leere Zellen einer alten Tabelle belegen keine Abwesenheit und werden nicht zu Fehlzeiten. Daher kann eine historische Summe kleiner als die heutige Mitgliederzahl sein."
+  },
+  "В полной таблице некоторые выбывшие участники скрыты. Для просмотра прежних посещений и переходов используйте «По участникам» и личную карточку.": {
+    "en": "Some former members are hidden in the full table. To view earlier attendance and status changes, use “By member” and the personal card.",
+    "de": "In der vollständigen Tabelle sind einige ausgeschiedene Mitglieder ausgeblendet. Für frühere Anwesenheiten und Statuswechsel verwenden Sie „Nach Mitgliedern“ und die persönliche Karte."
+  },
+  "«Всего хористов» на конкретной встрече не равно числу уникальных имён за все годы.": {
+    "en": "“Total choir members” for a particular event is not the number of unique names across all years.",
+    "de": "„Chormitglieder insgesamt“ bei einem bestimmten Termin entspricht nicht der Anzahl unterschiedlicher Namen über alle Jahre."
+  },
+  "Доступ, настройки и архив": {
+    "en": "Access, settings and archive",
+    "de": "Zugriff, Einstellungen und Archiv"
+  },
+  "Помощники, публичная статистика и перенос истории": {
+    "en": "Assistants, public statistics and history transfer",
+    "de": "Assistenten, öffentliche Statistik und Verlaufsübertragung"
+  },
+  "Как изменить название коллектива и часовой пояс?": {
+    "en": "How do I change the choir’s name and time zone?",
+    "de": "Wie ändere ich Chornamen und Zeitzone?"
+  },
+  "Владелец открывает «Настройки» → «Коллектив».": {
+    "en": "The owner opens “Settings” → “Ensemble”.",
+    "de": "Der Inhaber öffnet „Einstellungen“ → „Ensemble“."
+  },
+  "При создании коллектива часовой пояс определяется по браузеру или телефону. Его можно изменить в списке.": {
+    "en": "When a choir is created, the time zone is detected from the browser or phone. You can change it in the list.",
+    "de": "Beim Erstellen eines Chors wird die Zeitzone anhand des Browsers oder Smartphones erkannt. Sie können sie in der Liste ändern."
+  },
+  "В настройках выберите часовой пояс вручную или нажмите «Определить по устройству». При необходимости измените название и учёт опозданий.": {
+    "en": "In settings, choose a time zone manually or select “Detect from device”. If needed, change the name and lateness tracking.",
+    "de": "Wählen Sie in den Einstellungen die Zeitzone manuell oder tippen Sie auf „Vom Gerät übernehmen“. Ändern Sie bei Bedarf den Namen und die Verspätungserfassung."
+  },
+  "Нажмите «Сохранить». Часовой пояс определяет текущий день для доступности отметок и расчётов; исторические даты встреч не переименовываются.": {
+    "en": "Select “Save”. The time zone determines the current day for attendance marking and calculations; historical event dates are not changed.",
+    "de": "Wählen Sie „Speichern“. Die Zeitzone bestimmt den aktuellen Tag für Anwesenheitsmarkierungen und Berechnungen; historische Termindaten werden nicht geändert."
+  },
+  "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время спевок остаётся указанным при создании.": {
+    "en": "The time zone is shared by the choir. Once saved, it does not change when people travel or use assistants’ devices; rehearsal times remain as entered when created.",
+    "de": "Die Zeitzone gilt für den gesamten Chor. Nach dem Speichern ändert sie sich weder durch Reisen noch durch Geräte der Assistenten; Probenzeiten bleiben wie bei der Erstellung angegeben."
+  },
+  "Как дать хористам ссылку на статистику без регистрации?": {
+    "en": "How do I give singers a statistics link without registration?",
+    "de": "Wie gebe ich Chorsängern einen Statistiklink ohne Registrierung?"
+  },
+  "В «Статистике» выберите период и нажмите «Поделиться». Те же настройки есть в «Настройках» → «Статистика для хористов».": {
+    "en": "In “Statistics”, choose a period and select “Share”. The same options are in “Settings” → “Statistics for choir members”.",
+    "de": "Wählen Sie unter „Statistik“ einen Zeitraum und anschließend „Teilen“. Dieselben Optionen finden Sie unter „Einstellungen“ → „Statistik für Chormitglieder“."
+  },
+  "Включите «Включить ссылку для просмотра». По умолчанию получатель видит общие итоги без имён.": {
+    "en": "Enable “Enable viewing link”. By default, recipients see overall totals without names.",
+    "de": "Aktivieren Sie „Link zum Ansehen aktivieren“. Standardmäßig sehen Empfänger Gesamtsummen ohne Namen."
+  },
+  "Если нужны личные посещения, отдельно включите «Показывать имена и даты посещений». Любой получатель ссылки сможет видеть эти сведения.": {
+    "en": "If individual attendance is needed, separately enable “Show names and attendance dates”. Anyone with the link will be able to view these details.",
+    "de": "Aktivieren Sie bei Bedarf zusätzlich „Namen und Anwesenheitstermine anzeigen“. Jeder Empfänger des Links kann diese Angaben sehen."
+  },
+  "Нажмите «Скопировать ссылку» или «Отправить», если эта кнопка доступна. «Открыть отчёт» позволяет проверить вид получателя. Получатель может менять период, но не редактировать данные.": {
+    "en": "Select “Copy link” or “Send”, if available. “Open report” lets you check what recipients will see. Recipients can change the period but cannot edit data.",
+    "de": "Wählen Sie „Link kopieren“ oder, falls verfügbar, „Senden“. Mit „Bericht öffnen“ prüfen Sie die Empfängeransicht. Empfänger können den Zeitraum ändern, aber keine Daten bearbeiten."
+  },
+  "Публичная ссылка относится к посещаемости. Она не открывает редакторы, календари песен, контакты и личные примечания.": {
+    "en": "The public link is for attendance. It does not open editors, song calendars, contacts or personal notes.",
+    "de": "Der öffentliche Link bezieht sich auf die Anwesenheit. Er öffnet keine Editoren, Liedkalender, Kontakte oder persönlichen Notizen."
+  },
+  "Как закрыть публичную статистику или заменить ссылку?": {
+    "en": "How do I close public statistics or replace the link?",
+    "de": "Wie sperre ich die öffentliche Statistik oder ersetze den Link?"
+  },
+  "Откройте управление ссылкой через «Поделиться» в статистике или настройки коллектива.": {
+    "en": "Open link management through “Share” in statistics or the choir settings.",
+    "de": "Öffnen Sie die Linkverwaltung über „Teilen“ in der Statistik oder die Choreinstellungen."
+  },
+  "Чтобы прекратить доступ, выключите «Включить ссылку для просмотра».": {
+    "en": "To stop access, disable “Enable viewing link”.",
+    "de": "Deaktivieren Sie „Link zum Ansehen aktivieren“, um den Zugriff zu beenden."
+  },
+  "Чтобы выдать новый адрес, нажмите «Заменить ссылку» и скопируйте новый. Прежняя ссылка перестанет открывать отчёт.": {
+    "en": "To issue a new address, select “Replace link” and copy the new one. The previous link will no longer open the report.",
+    "de": "Wählen Sie für eine neue Adresse „Link ersetzen“ und kopieren Sie den neuen Link. Der bisherige Link öffnet den Bericht anschließend nicht mehr."
+  },
+  "Если нужно скрыть только имена, выключите «Показывать имена и даты посещений». Общие итоги останутся доступны при включённой ссылке.": {
+    "en": "To hide only names, disable “Show names and attendance dates”. Overall totals remain accessible while the link is enabled.",
+    "de": "Deaktivieren Sie „Namen und Anwesenheitstermine anzeigen“, um nur die Namen auszublenden. Die Gesamtsummen bleiben bei aktiviertem Link zugänglich."
+  },
+  "Как пригласить помощника и настроить права?": {
+    "en": "How do I invite an assistant and set permissions?",
+    "de": "Wie lade ich einen Assistenten ein und lege seine Rechte fest?"
+  },
+  "В «Настройках» откройте «Помощники дирижёра» → «Новое приглашение». Укажите имя помощника.": {
+    "en": "In “Settings”, open “Conductor's assistants” → “New invitation”. Enter the assistant’s name.",
+    "de": "Öffnen Sie in den „Einstellungen“ „Assistenten des Chorleiters“ → „Neue Einladung“. Geben Sie den Namen des Assistenten ein."
+  },
+  "Для посещаемости, состава, исполняемого репертуара и общего пения выберите «Нет доступа», «Только просмотр» или «Просмотр и редактирование». Для статистики можно разрешить просмотр или закрыть доступ.": {
+    "en": "For attendance, members, performed repertoire and congregational singing, choose “No access”, “View only” or “View and edit”. For statistics, you can allow viewing or deny access.",
+    "de": "Wählen Sie für Anwesenheit, Mitglieder, aufgeführtes Repertoire und Gemeindegesang „Kein Zugriff“, „Nur ansehen“ oder „Ansehen und bearbeiten“. Für die Statistik können Sie das Ansehen erlauben oder den Zugriff sperren."
+  },
+  "Нажмите «Создать приглашение» и скопируйте ссылку. Помощник открывает её, входит в свой аккаунт и принимает приглашение. Ссылка подключает одного нового помощника.": {
+    "en": "Select “Create invitation” and copy the link. The assistant opens it, signs in to their own account and accepts the invitation. The link connects one new assistant.",
+    "de": "Wählen Sie „Einladung erstellen“ und kopieren Sie den Link. Der Assistent öffnet ihn, meldet sich mit seinem eigenen Konto an und nimmt die Einladung an. Der Link verbindet einen neuen Assistenten."
+  },
+  "Чтобы изменить права действующего помощника, раскройте его имя, выберите новые права и нажмите «Сохранить права». Прежние помощники сохраняют старый доступ, пока вы его не измените.": {
+    "en": "To change an existing assistant’s permissions, expand their name, choose new permissions and select “Save permissions”. Existing assistants keep their previous access until you change it.",
+    "de": "Öffnen Sie zum Ändern der Rechte eines bestehenden Assistenten dessen Namen, wählen Sie neue Rechte und anschließend „Berechtigungen speichern“. Bestehende Assistenten behalten ihren bisherigen Zugriff, bis Sie ihn ändern."
+  },
+  "Настройки хора, публикация статистики и управление помощниками доступны владельцу. Редактор репертуара может добавлять и удалять его записи. Если посещаемость ему не разрешена для редактирования, удаляется только репертуар: встреча посещаемости и отметки сохраняются. Помощнику нужен интернет для проверки прав.": {
+    "en": "Choir settings, publishing statistics and managing assistants are available to the owner. A repertoire editor can add and delete repertoire entries. If they cannot edit attendance, only the repertoire is deleted: the attendance event and its marks are preserved. Assistants need an internet connection to verify permissions.",
+    "de": "Choreinstellungen, Veröffentlichung der Statistik und Verwaltung der Assistenten stehen dem Inhaber zur Verfügung. Repertoirebearbeiter können Repertoireeinträge hinzufügen und löschen. Wenn sie die Anwesenheit nicht bearbeiten dürfen, wird nur das Repertoire gelöscht: Der Anwesenheitstermin und seine Markierungen bleiben erhalten. Assistenten benötigen Internet zur Rechteprüfung."
+  },
+  "Почему помощнику не виден раздел или недоступно редактирование?": {
+    "en": "Why can’t an assistant see a section or edit it?",
+    "de": "Warum sieht ein Assistent einen Bereich nicht oder kann ihn nicht bearbeiten?"
+  },
+  "Владелец задаёт права отдельно для посещаемости, состава, репертуара, общего пения и статистики. «Нет доступа» скрывает раздел, «Только просмотр» позволяет читать и скачивать его данные, «Просмотр и редактирование» разрешает изменения.": {
+    "en": "The owner sets separate permissions for attendance, members, repertoire, congregational singing and statistics. “No access” hides the section, “View only” allows reading and downloading its data, and “View and edit” allows changes.",
+    "de": "Der Inhaber legt die Rechte für Anwesenheit, Mitglieder, Repertoire, Gemeindegesang und Statistik einzeln fest. „Kein Zugriff“ blendet den Bereich aus, „Nur ansehen“ erlaubt das Lesen und Herunterladen seiner Daten, „Ansehen und bearbeiten“ erlaubt Änderungen."
+  },
+  "Если нужного раздела или действия нет, попросите владельца изменить права в «Настройках» → «Помощники дирижёра». После изменения обновите страницу, предварительно дождавшись сохранения ввода.": {
+    "en": "If a section or action is missing, ask the owner to change permissions in “Settings” → “Conductor's assistants”. After the change, wait for your input to save, then reload the page.",
+    "de": "Falls ein benötigter Bereich oder eine Aktion fehlt, bitten Sie den Inhaber, die Rechte unter „Einstellungen“ → „Assistenten des Chorleiters“ zu ändern. Warten Sie nach der Änderung auf die Speicherung Ihrer Eingaben und laden Sie dann die Seite neu."
+  },
+  "«Инструкции» и «Настройки» доступны и помощнику. В настройках он может открыть Telegram и «Выгрузка и печать» для разрешённых разделов. Изменение названия хора, расписания, публичной ссылки, импорт и управление помощниками остаются у владельца.": {
+    "en": "Assistants can also access “Instructions” and “Settings”. In settings, they can open Telegram and “Export and print” for permitted sections. Changing the choir’s name, schedule or public link, importing data and managing assistants remain owner-only actions.",
+    "de": "Assistenten haben ebenfalls Zugriff auf „Anleitungen“ und „Einstellungen“. In den Einstellungen können sie Telegram und „Exportieren und drucken“ für erlaubte Bereiche öffnen. Änderungen am Chornamen, Probenplan und öffentlichen Link sowie Import und Assistentenverwaltung bleiben dem Inhaber vorbehalten."
+  },
+  "Помощнику нужен интернет для проверки прав. Офлайн-очередь посещаемости доступна владельцу на устройстве с заранее загруженными данными.": {
+    "en": "Assistants need internet access to verify permissions. The offline attendance queue is available to the owner on a device with data loaded beforehand.",
+    "de": "Assistenten benötigen Internet zur Rechteprüfung. Die Offline-Warteschlange für Anwesenheit steht dem Inhaber auf einem Gerät mit zuvor geladenen Daten zur Verfügung."
+  },
+  "Как отключить приглашение или убрать помощника?": {
+    "en": "How do I disable an invitation or remove an assistant?",
+    "de": "Wie deaktiviere ich eine Einladung oder entferne einen Assistenten?"
+  },
+  "«Отключить приглашение» отменяет ещё не использованную ссылку. Создание новой ссылки также отменяет прежнюю.": {
+    "en": "“Disable invitation” cancels an unused link. Creating a new link also cancels the previous one.",
+    "de": "„Einladung deaktivieren“ macht einen noch unbenutzten Link ungültig. Das Erstellen eines neuen Links macht ebenfalls den vorherigen ungültig."
+  },
+  "Для действующего помощника раскройте его имя и нажмите «Убрать доступ». Удаление запрещает дальнейшие запросы к хору.": {
+    "en": "For an existing assistant, expand their name and select “Remove access”. Removal blocks further requests to the choir.",
+    "de": "Öffnen Sie bei einem bestehenden Assistenten dessen Namen und wählen Sie „Zugriff entziehen“. Dadurch werden weitere Anfragen an den Chor gesperrt."
+  },
+  "Изменение прав не может удалить файлы, которые помощник ранее скачал. Просмотр разрешает скачивание соответствующего раздела.": {
+    "en": "Changing permissions cannot delete files an assistant has already downloaded. Viewing permission allows downloading the corresponding section.",
+    "de": "Das Ändern der Rechte kann bereits vom Assistenten heruntergeladene Dateien nicht löschen. Leserechte erlauben das Herunterladen des entsprechenden Bereichs."
+  },
+  "Как скачать все данные?": {
+    "en": "How do I download all data?",
+    "de": "Wie lade ich alle Daten herunter?"
+  },
+  "Откройте «Настройки» в боковой панели и нажмите «Выгрузка и печать». Для цифровой копии нажмите «Скачать все данные JSON».": {
+    "en": "Open “Settings” in the sidebar and select “Export and print”. For a digital copy, select “Download all data as JSON”.",
+    "de": "Öffnen Sie „Einstellungen“ in der Seitenleiste und wählen Sie „Exportieren und drucken“. Wählen Sie für eine digitale Kopie „Alle Daten als JSON herunterladen“."
+  },
+  "JSON включает всю сохранённую историю независимо от периода PDF: состав, отметки, встречи, репертуар, общее пение, отдельные личные словари, расписания и настройки. Статистика внутри файла рассчитана за выбранный период.": {
+    "en": "JSON includes the entire saved history regardless of the PDF period: members, attendance marks, events, repertoire, congregational singing, separate personal dictionaries, schedules and settings. Statistics within the file are calculated for the selected period.",
+    "de": "JSON enthält unabhängig vom PDF-Zeitraum den gesamten gespeicherten Verlauf: Mitglieder, Anwesenheitsmarkierungen, Termine, Repertoire, Gemeindegesang, separate persönliche Wörterbücher, Probenpläne und Einstellungen. Die Statistik in der Datei wird für den ausgewählten Zeitraum berechnet."
+  },
+  "У помощника выгружаются только доступные ему разделы. Перед скачиванием дождитесь «Сохранено автоматически» в репертуаре и общем пении, а также отправки очереди отметок. Пока есть несохранённый ввод или очередь, кнопки скачивания недоступны.": {
+    "en": "Assistants can export only the sections they can access. Before downloading, wait for “Saved automatically” in repertoire and congregational singing, and for the attendance queue to be sent. Download buttons are unavailable while there is unsaved input or a pending queue.",
+    "de": "Assistenten können nur die für sie zugänglichen Bereiche exportieren. Warten Sie vor dem Herunterladen auf „Automatisch gespeichert“ im Repertoire und Gemeindegesang sowie auf das Senden der Anwesenheitswarteschlange. Solange ungespeicherte Eingaben oder eine Warteschlange bestehen, sind die Downloadschaltflächen nicht verfügbar."
+  },
+  "Пароли и действующие ссылки доступа не выгружаются. Импорт переносит состав, встречи, отметки, репертуар и общее пение; расписание, права и другие настройки после переноса проверяйте отдельно.": {
+    "en": "Passwords and active access links are not exported. Import transfers members, events, attendance marks, repertoire and congregational singing; check the schedule, permissions and other settings separately after transfer.",
+    "de": "Passwörter und aktive Zugriffslinks werden nicht exportiert. Der Import überträgt Mitglieder, Termine, Anwesenheitsmarkierungen, Repertoire und Gemeindegesang; prüfen Sie Probenplan, Rechte und andere Einstellungen nach der Übertragung separat."
+  },
+  "Как распечатать архив на A4 и подшить в папку?": {
+    "en": "How do I print the archive on A4 and file it in a binder?",
+    "de": "Wie drucke ich das Archiv auf A4 und hefte es in einem Ordner ab?"
+  },
+  "Откройте «Настройки» → «Выгрузка и печать». В блоке «Период PDF» укажите даты «С» и «По» либо нажмите «Этот год», «Прошлый год» или «Вся история». Последняя кнопка выбирает историю по сегодняшний день; для будущих записей измените дату «По».": {
+    "en": "Open “Settings” → “Export and print”. Under “PDF date range”, enter “From” and “To” dates or select “This year”, “Last year” or “All time”. The last option selects history through today; change the “To” date to include future records.",
+    "de": "Öffnen Sie „Einstellungen“ → „Exportieren und drucken“. Geben Sie unter „Zeitraum für das PDF“ die Daten „Von“ und „Bis“ ein oder wählen Sie „Dieses Jahr“, „Letztes Jahr“ oder „Gesamter Zeitraum“. Die letzte Option wählt den Verlauf bis heute; ändern Sie für zukünftige Einträge das Datum „Bis“."
+  },
+  "Нажмите «Скачать PDF» у нужного раздела: посещаемость, исполняемый репертуар, общее пение, состав, статистика или настройки. Каждый раздел скачивается отдельным цветным файлом. Помощнику доступны только разрешённые разделы; PDF настроек — владельцу.": {
+    "en": "Select “Download PDF” for the section you need: attendance, performed repertoire, congregational singing, members, statistics or settings. Each section downloads as a separate colour file. Assistants can access only permitted sections; the settings PDF is owner-only.",
+    "de": "Wählen Sie „PDF herunterladen“ beim gewünschten Bereich: Anwesenheit, aufgeführtes Repertoire, Gemeindegesang, Mitglieder, Statistik oder Einstellungen. Jeder Bereich wird als separate Farbdatei heruntergeladen. Assistenten haben nur Zugriff auf erlaubte Bereiche; das Einstellungs-PDF ist dem Inhaber vorbehalten."
+  },
+  "Посещаемость печатается вертикально. Даты разбиваются на блоки по 10, фамилии и заголовки повторяются. Большой список участников продолжается на следующих страницах.": {
+    "en": "Attendance prints in portrait orientation. Dates are split into blocks of 10, with surnames and headings repeated. Long member lists continue on subsequent pages.",
+    "de": "Die Anwesenheit wird im Hochformat gedruckt. Daten werden in Zehnerblöcke aufgeteilt; Nachnamen und Überschriften werden wiederholt. Lange Mitgliederlisten werden auf Folgeseiten fortgesetzt."
+  },
+  "Репертуар печатается горизонтально по сетке Google-таблицы: три месяца, дни недели, дата рядом с первой песней. Названия, дирижёры и ваши примечания остаются в таблице.": {
+    "en": "Repertoire prints in landscape orientation using a Google Sheets-style grid: three months, weekdays and a date beside the first song. Titles, conductors and your notes remain in the table.",
+    "de": "Das Repertoire wird im Querformat in einem Raster wie in Google Tabellen gedruckt: drei Monate, Wochentage und das Datum neben dem ersten Lied. Titel, Chorleiter und Ihre Notizen bleiben in der Tabelle."
+  },
+  "Откройте PDF и печатайте на бумаге A4, масштаб 100% или «Фактический размер», ориентация из файла. Для папки предусмотрено поле 25 мм слева. Макет рассчитан на одностороннюю печать.": {
+    "en": "Open the PDF and print on A4 paper at 100% scale or “Actual size”, using the file’s orientation. A 25 mm left margin is provided for filing. The layout is designed for single-sided printing.",
+    "de": "Öffnen Sie das PDF und drucken Sie auf A4-Papier mit 100 % Skalierung oder „Tatsächliche Größe“ und der Ausrichtung aus der Datei. Links sind 25 mm Rand zum Abheften vorgesehen. Das Layout ist für einseitigen Druck ausgelegt."
+  },
+  "Для дополнительных итогов, истории и словарей включите «Подробности и справочники». Обычный PDF содержит компактную таблицу без служебных пояснений. Весь исходный архив сохраняется в JSON.": {
+    "en": "Enable “Details and directories” for additional totals, history and dictionaries. A standard PDF contains a compact table without technical notes. The full source archive is preserved in JSON.",
+    "de": "Aktivieren Sie „Details und Verzeichnisse“ für zusätzliche Summen, Verlauf und Wörterbücher. Ein normales PDF enthält eine kompakte Tabelle ohne technische Erläuterungen. Das vollständige Ursprungsarchiv bleibt in JSON erhalten."
+  },
+  "В PDF посещаемости «+» — был, «Н» — не был, «О» — опоздание (число рядом — минуты, если они указаны), «ОСВ» — освобождён, «ОТМ» — отмена, «?» — нет отметки. Прочерк означает, что человек не входил в ожидаемый состав встречи; звёздочка — сохранённую отметку вне состава. Процент учитывает только присутствия и пропуски на завершённых встречах в составе.": {
+    "en": "In the attendance PDF, “+” means present, “A” absent, “L” late (the number beside it is minutes, if specified), “EXC” excused, “CANC” cancelled, and “?” no mark. A dash means the person was not expected at the event; an asterisk means a saved mark outside membership. The percentage counts only attendances and absences at completed events during membership.",
+    "de": "Im Anwesenheits-PDF bedeutet „+“ anwesend, „F“ abwesend, „V“ verspätet (die Zahl daneben sind Minuten, falls angegeben), „ENT“ entschuldigt, „ABG“ abgesagt und „?“ keine Markierung. Ein Strich bedeutet, dass die Person nicht zur erwarteten Besetzung gehörte; ein Sternchen bezeichnet eine gespeicherte Markierung außerhalb der Besetzung. Der Prozentsatz berücksichtigt nur Anwesenheiten und Fehlzeiten bei abgeschlossenen Terminen während der Mitgliedschaft."
+  },
+  "Выгрузка и печать: период PDF, подробности и справочники, отдельные цветные PDF по разделам": {
+    "en": "Export and print: PDF period, details and reference lists, separate colour PDFs by section",
+    "de": "Exportieren und drucken: PDF-Zeitraum, Details und Verzeichnisse, separate Farb-PDFs nach Bereichen"
+  },
+  "Выгрузка находится в настройках. По умолчанию PDF компактный; дополнительные сведения включаются отдельно.": {
+    "en": "Export is in settings. PDFs are compact by default; extra information is enabled separately.",
+    "de": "Der Export befindet sich in den Einstellungen. PDFs sind standardmäßig kompakt; zusätzliche Angaben werden separat aktiviert."
+  },
+  "Как перенести архив или данные из таблицы?": {
+    "en": "How do I transfer an archive or spreadsheet data?",
+    "de": "Wie übertrage ich ein Archiv oder Tabellendaten?"
+  },
+  "Создайте новый пустой коллектив. До импорта не добавляйте участников, расписание, встречи, репертуар или списки общего пения.": {
+    "en": "Create a new empty choir. Before importing, do not add members, a schedule, events, repertoire or congregational singing lists.",
+    "de": "Erstellen Sie einen neuen leeren Chor. Fügen Sie vor dem Import keine Mitglieder, Probenpläne, Termine, Repertoireeinträge oder Gemeindegesangslisten hinzu."
+  },
+  "Откройте «Настройки» → «История и перенос» → «Импорт» и выберите JSON-архив приложения либо подготовленный совместимый файл.": {
+    "en": "Open “Settings” → “History and transfer” → “Import” and choose an app JSON archive or a prepared compatible file.",
+    "de": "Öffnen Sie „Einstellungen“ → „Verlauf und Datenübernahme“ → „Import“ und wählen Sie ein JSON-Archiv der App oder eine vorbereitete kompatible Datei."
+  },
+  "Проверьте предпросмотр: количество участников и событий, первые имена и предупреждения. Нажмите «Перенести данные».": {
+    "en": "Check the preview: member and event counts, the first names listed and warnings. Select “Transfer data”.",
+    "de": "Prüfen Sie die Vorschau: Anzahl der Mitglieder und Termine, die ersten angezeigten Namen und Warnungen. Wählen Sie „Daten übertragen“."
+  },
+  "После загрузки проверьте актуальный состав, даты пауз и выбытия, историю посещений и песен. Затем настройте расписание.": {
+    "en": "After uploading, check the current roster, break and departure dates, attendance history and songs. Then set up the schedule.",
+    "de": "Prüfen Sie nach dem Hochladen die aktuelle Besetzung, Pausen- und Austrittsdaten sowie den Anwesenheits- und Liedverlauf. Richten Sie anschließend den Probenplan ein."
+  },
+  "Ссылка Google Sheets или обычный Excel напрямую через эту кнопку не загружаются. Для них откройте «Импортировать таблицы» в левой панели и загрузите XLSX, CSV или TSV.": {
+    "en": "A Google Sheets link or ordinary Excel file cannot be uploaded directly through this button. For those, open “Import spreadsheets” in the left sidebar and upload XLSX, CSV or TSV.",
+    "de": "Ein Google-Tabellen-Link oder eine normale Excel-Datei kann über diese Schaltfläche nicht direkt geladen werden. Öffnen Sie dafür „Tabellen importieren“ in der linken Seitenleiste und laden Sie XLSX, CSV oder TSV hoch."
+  },
+  "Восстановление JSON-архива доступно только в пустой коллектив. Раздел «Импортировать таблицы» работает и с заполненным хором: он добавляет новые записи, сохраняя существующие.": {
+    "en": "Restoring a JSON archive is available only for an empty choir. “Import spreadsheets” also works with a choir that already contains data: it adds new records while preserving existing ones.",
+    "de": "Ein JSON-Archiv kann nur in einen leeren Chor wiederhergestellt werden. „Tabellen importieren“ funktioniert auch bei einem bereits gefüllten Chor: Neue Einträge werden hinzugefügt und bestehende bleiben erhalten."
+  },
+  "Сохранение и неполадки": {
+    "en": "Saving and troubleshooting",
+    "de": "Speichern und Fehlerbehebung"
+  },
+  "Интернет, очередь отметок и одновременные изменения": {
+    "en": "Internet, attendance queue and simultaneous changes",
+    "de": "Internet, Anwesenheitswarteschlange und gleichzeitige Änderungen"
+  },
+  "Что можно делать без интернета?": {
+    "en": "What can I do without internet?",
+    "de": "Was kann ich ohne Internet tun?"
+  },
+  "Заранее откройте нужный коллектив с интернетом на том устройстве и в том браузере, где будете работать.": {
+    "en": "While online, open the choir in advance on the device and in the browser you will use.",
+    "de": "Öffnen Sie den gewünschten Chor im Voraus mit Internetverbindung auf dem Gerät und in dem Browser, mit denen Sie arbeiten werden."
+  },
+  "Владелец без сети может ставить отметки посещаемости по уже загруженным данным. Они сохраняются на устройстве и попадают в очередь. Помощнику нужен интернет для проверки прав.": {
+    "en": "While offline, the owner can mark attendance using data already loaded. Marks are saved on the device and queued. Assistants need internet access to verify permissions.",
+    "de": "Ohne Netzwerk kann der Inhaber anhand bereits geladener Daten die Anwesenheit markieren. Die Markierungen werden auf dem Gerät gespeichert und in eine Warteschlange gestellt. Assistenten benötigen Internet zur Rechteprüfung."
+  },
+  "При возвращении связи очередь отправляется автоматически. Можно нажать «Синхронизировать» вручную и дождаться исчезновения счётчика очереди.": {
+    "en": "When the connection returns, the queue is sent automatically. You can select “Sync” manually and wait for the queue counter to disappear.",
+    "de": "Sobald die Verbindung wieder besteht, wird die Warteschlange automatisch gesendet. Sie können auch manuell „Synchronisieren“ wählen und warten, bis der Warteschlangenzähler verschwindet."
+  },
+  "Добавление участников и встреч, настройки, импорт, выгрузка, сохранение репертуара и общего пения требуют интернета. При ошибке автосохранения ввод остаётся в открытом редакторе, но отдельной офлайн-очереди песен нет.": {
+    "en": "Adding members and events, changing settings, importing, exporting, and saving repertoire or congregational singing require internet. If automatic saving fails, your input remains in the open editor, but there is no separate offline song queue.",
+    "de": "Das Hinzufügen von Mitgliedern und Terminen, Einstellungen, Import, Export sowie das Speichern von Repertoire und Gemeindegesang erfordern Internet. Bei einem Fehler beim automatischen Speichern bleiben die Eingaben im geöffneten Editor erhalten; eine separate Offline-Warteschlange für Lieder gibt es nicht."
+  },
+  "До отправки очереди не очищайте данные браузера и не меняйте устройство. Несохранённые черновики песен перед закрытием страницы нужно сохранить при восстановленной связи.": {
+    "en": "Do not clear browser data or change devices before the queue is sent. Before closing the page, save unsaved song drafts once the connection is restored.",
+    "de": "Löschen Sie keine Browserdaten und wechseln Sie nicht das Gerät, bevor die Warteschlange gesendet wurde. Speichern Sie ungespeicherte Liedentwürfe nach Wiederherstellung der Verbindung, bevor Sie die Seite schließen."
+  },
+  "Что делать, если офлайн-отметки застряли в очереди?": {
+    "en": "What if offline marks are stuck in the queue?",
+    "de": "Was tun, wenn Offline-Markierungen in der Warteschlange festhängen?"
+  },
+  "Проверьте интернет и нажмите «Синхронизировать». Если отметку уже изменили с другого устройства, приложение сообщит о конфликте.": {
+    "en": "Check the internet connection and select “Sync”. If a mark has already been changed on another device, the app reports a conflict.",
+    "de": "Prüfen Sie die Internetverbindung und wählen Sie „Synchronisieren“. Falls eine Markierung bereits auf einem anderen Gerät geändert wurde, meldet die App einen Konflikt."
+  },
+  "Нажмите «Разобрать очередь». При необходимости сначала используйте «Скачать очередь», чтобы сохранить копию неотправленных операций.": {
+    "en": "Select “Review queue”. If needed, first use “Download queue” to keep a copy of unsent operations.",
+    "de": "Wählen Sie „Warteschlange prüfen“. Verwenden Sie bei Bedarf zunächst „Warteschlange herunterladen“, um eine Kopie der nicht gesendeten Vorgänge zu sichern."
+  },
+  "Сверьте спорную встречу с актуальными данными. «Удалить» убирает только выбранную неотправленную операцию из очереди; серверные отметки от этого не меняются.": {
+    "en": "Compare the disputed event with the current data. “Delete” removes only the selected unsent operation from the queue; it does not change marks on the server.",
+    "de": "Vergleichen Sie den strittigen Termin mit den aktuellen Daten. „Löschen“ entfernt nur den ausgewählten nicht gesendeten Vorgang aus der Warteschlange; die Markierungen auf dem Server werden dadurch nicht geändert."
+  },
+  "После разбора установите нужную отметку заново и дождитесь сохранения. Пока очередь не отправлена или не разобрана, выход из аккаунта блокируется.": {
+    "en": "After resolving the queue, set the required mark again and wait for it to save. Signing out is blocked until the queue is sent or resolved.",
+    "de": "Setzen Sie nach dem Bereinigen die gewünschte Markierung erneut und warten Sie auf die Speicherung. Solange die Warteschlange nicht gesendet oder bereinigt ist, ist die Abmeldung gesperrt."
+  },
+  "Что делать при ошибке сохранения или одновременном редактировании?": {
+    "en": "What should I do after a save error or simultaneous editing?",
+    "de": "Was tun bei einem Speicherfehler oder gleichzeitiger Bearbeitung?"
+  },
+  "Прочитайте сообщение об ошибке и проверьте связь. Если запись изменили на другом устройстве, старый редактор может отказаться сохранять поверх новых данных.": {
+    "en": "Read the error message and check the connection. If a record was changed on another device, an older editor may refuse to save over newer data.",
+    "de": "Lesen Sie die Fehlermeldung und prüfen Sie die Verbindung. Falls ein Eintrag auf einem anderen Gerät geändert wurde, kann ein älterer Editor das Überschreiben der neueren Daten verweigern."
+  },
+  "Сначала сохраните нужный несохранённый текст отдельно. Затем откройте актуальную запись и внесите изменения повторно.": {
+    "en": "First copy any unsaved text you need somewhere safe. Then open the current record and make your changes again.",
+    "de": "Sichern Sie zunächst benötigte ungespeicherte Texte separat. Öffnen Sie danach den aktuellen Eintrag und nehmen Sie die Änderungen erneut vor."
+  },
+  "В общем пении используйте «Повторить» после восстановления связи. Если нужно принять серверный вариант, нажмите «Загрузить сохранённое» и подтвердите потерю локального ввода.": {
+    "en": "In congregational singing, use “Retry” once the connection returns. To accept the server version, select “Load saved data” and confirm discarding local input.",
+    "de": "Verwenden Sie im Gemeindegesang nach Wiederherstellung der Verbindung „Erneut versuchen“. Wählen Sie zum Übernehmen der Serverversion „Gespeicherte Daten laden“ und bestätigen Sie das Verwerfen lokaler Eingaben."
+  },
+  "В хоровом репертуаре также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.": {
+    "en": "Choir repertoire also offers “Retry” and “Load saved data”. On an error, moving to another date is stopped to prevent losing your input.",
+    "de": "Auch im Chorrepertoire gibt es „Erneut versuchen“ und „Gespeicherte Daten laden“. Bei einem Fehler wird der Wechsel zu einem anderen Datum angehalten, damit Ihre Eingaben erhalten bleiben."
+  },
+  "Как получить обновление приложения и безопасно выйти?": {
+    "en": "How do I update the app and sign out safely?",
+    "de": "Wie aktualisiere ich die App und melde mich sicher ab?"
+  },
+  "Сначала дождитесь «Сохранено автоматически» в хоровом репертуаре и общем пении, а также отправки офлайн-очереди.": {
+    "en": "First wait for “Saved automatically” in choir repertoire and congregational singing, and for the offline queue to be sent.",
+    "de": "Warten Sie zunächst auf „Automatisch gespeichert“ im Chorrepertoire und Gemeindegesang sowie auf das Senden der Offline-Warteschlange."
+  },
+  "При подключённом интернете обновите страницу. В установленном приложении можно закрыть его и открыть снова.": {
+    "en": "With an internet connection, reload the page. For the installed app, you can close it and open it again.",
+    "de": "Laden Sie die Seite mit bestehender Internetverbindung neu. Die installierte App können Sie schließen und erneut öffnen."
+  },
+  "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.": {
+    "en": "If an entry is missing, check the account, selected choir, month or period, and filters.",
+    "de": "Falls ein Eintrag fehlt, prüfen Sie das Konto, den ausgewählten Chor, Monat oder Zeitraum sowie die Filter."
+  },
+  "Для смены аккаунта нажмите «Выйти» в боковой панели. Серверная история останется в аккаунте; локальные данные текущего входа будут очищены.": {
+    "en": "To switch accounts, select “Sign out” in the sidebar. Server history remains in the account; local data for the current sign-in will be cleared.",
+    "de": "Wählen Sie zum Kontowechsel „Abmelden“ in der Seitenleiste. Der Verlauf auf dem Server bleibt im Konto erhalten; lokale Daten der aktuellen Anmeldung werden gelöscht."
+  },
+  "е": {
+    "en": "е",
+    "de": "е"
+  },
+  "Как изменить язык приложения?": {
+    "en": "How do I change the app language?",
+    "de": "Wie ändere ich die Sprache der App?"
+  },
+  "Откройте «Настройки» и выберите язык в поле «Язык приложения»: русский, английский или немецкий.": {
+    "en": "Open “Settings” and choose a language in the “App language” field: Russian, English or German.",
+    "de": "Öffnen Sie „Einstellungen“ und wählen Sie im Feld „Sprache der App“ eine Sprache: Russisch, Englisch oder Deutsch."
+  },
+  "Язык сохраняется для вашего аккаунта на всех устройствах и не меняет язык других участников хора.": {
+    "en": "The language is saved for your account across all devices and does not change the language of other choir members.",
+    "de": "Die Sprache wird für Ihr Konto auf allen Geräten gespeichert und ändert die Sprache anderer Chormitglieder nicht."
+  },
+  "Для новых пользователей с английским языком системы сайт открывается на английском. У существующих аккаунтов язык остаётся прежним до ручного изменения.": {
+    "en": "For new users whose system language is English, the site opens in English. Existing accounts keep their previous language until it is changed manually.",
+    "de": "Für neue Nutzer mit Englisch als Systemsprache öffnet sich die Website auf Englisch. Bei bestehenden Konten bleibt die bisherige Sprache erhalten, bis sie manuell geändert wird."
+  }
+}

@@ -1,0 +1,1894 @@
+{
+  "Посещаемость": {
+    "en": "Attendance",
+    "de": "Anwesenheit"
+  },
+  "Исполняемый репертуар": {
+    "en": "Performed repertoire",
+    "de": "Aufgeführtes Repertoire"
+  },
+  "A4 · горизонтально · песни, регенты, пианисты": {
+    "en": "A4 · landscape · songs, song leaders, pianists",
+    "de": "A4 · Querformat · Lieder, Vorsänger, Pianisten"
+  },
+  "A4 · вертикально · участники и статусы": {
+    "en": "A4 · portrait · members and statuses",
+    "de": "A4 · Hochformat · Mitglieder und Status"
+  },
+  "A4 · вертикально · итоги и сравнения": {
+    "en": "A4 · portrait · totals and comparisons",
+    "de": "A4 · Hochformat · Auswertungen und Vergleiche"
+  },
+  "A4 · вертикально · расписание и права": {
+    "en": "A4 · portrait · schedule and permissions",
+    "de": "A4 · Hochformat · Probenplan und Berechtigungen"
+  },
+  "_полный-архив_": {
+    "en": "_full-archive_",
+    "de": "_vollstaendiges-archiv_"
+  },
+  "Не удалось сформировать файл. Повторите попытку.": {
+    "en": "Could not create the file. Please try again.",
+    "de": "Die Datei konnte nicht erstellt werden. Bitte versuchen Sie es erneut."
+  },
+  "Цветной PDF · A4 · поле для подшивки 25 мм.": {
+    "en": "Colour PDF · A4 · 25 mm binding margin.",
+    "de": "PDF in Farbe · A4 · 25 mm Heftrand."
+  },
+  "Период PDF": {
+    "en": "PDF date range",
+    "de": "Zeitraum für das PDF"
+  },
+  "Начало архива": {
+    "en": "Start of archive",
+    "de": "Beginn des Archivs"
+  },
+  "Конец архива": {
+    "en": "End of archive",
+    "de": "Ende des Archivs"
+  },
+  "Прошлый год": {
+    "en": "Last year",
+    "de": "Letztes Jahr"
+  },
+  "Проверьте даты начала и конца периода (1900–2200).": {
+    "en": "Check the start and end dates (1900–2200).",
+    "de": "Prüfen Sie das Anfangs- und Enddatum (1900–2200)."
+  },
+  "Формируем файл… Для большого архива потребуется немного времени.": {
+    "en": "Creating the file… A large archive may take a little while.",
+    "de": "Datei wird erstellt… Bei einem großen Archiv kann dies etwas dauern."
+  },
+  "Добавить итоги, историю и словари": {
+    "en": "Include totals, history and song dictionaries",
+    "de": "Auswertungen, Verlauf und Liederverzeichnisse einschließen"
+  },
+  "Все данные · JSON": {
+    "en": "All data · JSON",
+    "de": "Alle Daten · JSON"
+  },
+  "В вашей выгрузке будут только разрешённые разделы и необходимые им сведения.": {
+    "en": "Your export will include only the sections you can access and the information they need.",
+    "de": "Ihr Export enthält nur die für Sie freigegebenen Bereiche und die dafür benötigten Daten."
+  },
+  "JSON сохраняет исходные данные, включая технические связи и удалённые встречи. PDF предназначен для чтения и печати. Храните оба формата. Импорт в пустой хор переносит состав, отметки, репертуар и общее пение; настройки и права проверяйте отдельно.": {
+    "en": "JSON preserves the original data, including technical links and deleted events. PDF is for reading and printing. Keep both formats. Importing into an empty choir transfers members, attendance records, repertoire and congregational singing; check settings and permissions separately.",
+    "de": "JSON bewahrt die Originaldaten einschließlich technischer Verknüpfungen und gelöschter Termine. PDF ist zum Lesen und Drucken gedacht. Bewahren Sie beide Formate auf. Beim Import in einen leeren Chor werden Mitglieder, Anwesenheitseinträge, Repertoire und Gemeindegesang übernommen; prüfen Sie Einstellungen und Berechtigungen gesondert."
+  },
+  "Нет доступа": {
+    "en": "No access",
+    "de": "Kein Zugriff"
+  },
+  "Просмотр и редактирование": {
+    "en": "View and edit",
+    "de": "Ansehen und bearbeiten"
+  },
+  "Помощник": {
+    "en": "Assistant",
+    "de": "Assistent"
+  },
+  "Имя помощника": {
+    "en": "Assistant's name",
+    "de": "Name des Assistenten"
+  },
+  "Убрать доступ этого помощника к хору?": {
+    "en": "Remove this assistant's access to the choir?",
+    "de": "Diesem Assistenten den Zugriff auf den Chor entziehen?"
+  },
+  "Помощники дирижёра": {
+    "en": "Conductor's assistants",
+    "de": "Assistenten des Chorleiters"
+  },
+  "Новое приглашение": {
+    "en": "New invitation",
+    "de": "Neue Einladung"
+  },
+  "Имя для списка помощников": {
+    "en": "Name for the assistants list",
+    "de": "Name für die Assistentenliste"
+  },
+  "Создать приглашение": {
+    "en": "Create invitation",
+    "de": "Einladung erstellen"
+  },
+  "новый помощник": {
+    "en": "new assistant",
+    "de": "neuer Assistent"
+  },
+  "Приглашение скопировано": {
+    "en": "Invitation copied",
+    "de": "Einladung kopiert"
+  },
+  "Скопировать приглашение": {
+    "en": "Copy invitation",
+    "de": "Einladung kopieren"
+  },
+  "Ссылка действует для одного нового помощника. Новая ссылка заменяет прежнюю; действующим помощникам права меняются отдельно.": {
+    "en": "The link is valid for one new assistant. A new link replaces the previous one; permissions for existing assistants are changed separately.",
+    "de": "Der Link gilt für einen neuen Assistenten. Ein neuer Link ersetzt den bisherigen; Berechtigungen bestehender Assistenten werden gesondert geändert."
+  },
+  "Участники и даты": {
+    "en": "Members and dates",
+    "de": "Mitglieder und Termine"
+  },
+  "дат · прокрутка в сторону": {
+    "en": "dates · scroll sideways",
+    "de": "Termine · seitlich scrollen"
+  },
+  "На весь экран": {
+    "en": "Full screen",
+    "de": "Vollbild"
+  },
+  "Имя или партия": {
+    "en": "Name or voice part",
+    "de": "Name oder Stimmgruppe"
+  },
+  "Все даты выбранного периода. Процент участника — за весь период. Итоги включают весь хор и не меняются при поиске имени.": {
+    "en": "All dates in the selected period. Each member's percentage covers the entire period. Totals include the whole choir and do not change when you search for a name.",
+    "de": "Alle Termine des ausgewählten Zeitraums. Die Quote eines Mitglieds bezieht sich auf den gesamten Zeitraum. Die Gesamtwerte umfassen den ganzen Chor und ändern sich bei der Namenssuche nicht."
+  },
+  "Участник": {
+    "en": "Member",
+    "de": "Mitglied"
+  },
+  "Отменена": {
+    "en": "Cancelled",
+    "de": "Abgesagt"
+  },
+  "Пришли": {
+    "en": "Present",
+    "de": "Anwesend"
+  },
+  "Всего хористов": {
+    "en": "Total choir members",
+    "de": "Chormitglieder insgesamt"
+  },
+  "Участники не найдены": {
+    "en": "No members found",
+    "de": "Keine Mitglieder gefunden"
+  },
+  "Нет данных для расчёта": {
+    "en": "No data to calculate",
+    "de": "Keine Daten für die Berechnung"
+  },
+  "Цветовая шкала посещаемости: 0% — красный, 50% — бледно-жёлтый, 60% — светло-зелёный, 100% — зелёный": {
+    "en": "Attendance colour scale: 0% — red, 50% — pale yellow, 60% — light green, 100% — green",
+    "de": "Farbskala der Anwesenheit: 0 % — Rot, 50 % — Hellgelb, 60 % — Hellgrün, 100 % — Grün"
+  },
+  "Альт": {
+    "en": "Alto",
+    "de": "Alt"
+  },
+  "Бас": {
+    "en": "Bass",
+    "de": "Bass"
+  },
+  "Понедельник": {
+    "en": "Monday",
+    "de": "Montag"
+  },
+  "Среда": {
+    "en": "Wednesday",
+    "de": "Mittwoch"
+  },
+  "Пятница": {
+    "en": "Friday",
+    "de": "Freitag"
+  },
+  "Активный": {
+    "en": "Active",
+    "de": "Aktiv"
+  },
+  "Выбыл": {
+    "en": "Left the choir",
+    "de": "Ausgeschieden"
+  },
+  "Служение": {
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Ошибка запроса": {
+    "en": "Request failed",
+    "de": "Anfrage fehlgeschlagen"
+  },
+  "Откройте этот коллектив с интернетом, чтобы сохранить его для работы офлайн.": {
+    "en": "Open this group while online to save it for offline use.",
+    "de": "Öffnen Sie diese Gruppe mit Internetverbindung, um sie für die Offline-Nutzung zu speichern."
+  },
+  "Начало периода должно быть раньше конца.": {
+    "en": "The start of the period must be before the end.",
+    "de": "Der Beginn des Zeitraums muss vor dem Ende liegen."
+  },
+  "Есть несохранённые отметки:": {
+    "en": "There are unsaved attendance records:",
+    "de": "Es gibt ungespeicherte Anwesenheitseinträge:"
+  },
+  "Нет права редактирования этого раздела.": {
+    "en": "You do not have permission to edit this section.",
+    "de": "Sie haben keine Berechtigung, diesen Bereich zu bearbeiten."
+  },
+  "Отметка сохранена на устройстве": {
+    "en": "Attendance record saved on this device",
+    "de": "Anwesenheitseintrag auf diesem Gerät gespeichert"
+  },
+  "Перед выходом синхронизируйте отметки или удалите их из очереди.": {
+    "en": "Before signing out, sync the attendance records or remove them from the queue.",
+    "de": "Synchronisieren Sie vor dem Abmelden die Anwesenheitseinträge oder entfernen Sie sie aus der Warteschlange."
+  },
+  "Файл слишком большой": {
+    "en": "File is too large",
+    "de": "Datei ist zu groß"
+  },
+  "Отмечено:": {
+    "en": "Recorded:",
+    "de": "Erfasst:"
+  },
+  "Жизнь вашего хора": {
+    "en": "Your choir's life",
+    "de": "Das Leben Ihres Chores"
+  },
+  "Этот месяц": {
+    "en": "This month",
+    "de": "Dieser Monat"
+  },
+  "Показать": {
+    "en": "Show",
+    "de": "Anzeigen"
+  },
+  "Нажмите «Показать», чтобы применить выбранный период.": {
+    "en": "Click “Show” to apply the selected period.",
+    "de": "Klicken Sie auf „Anzeigen“, um den gewählten Zeitraum anzuwenden."
+  },
+  "Статистика хора": {
+    "en": "Choir statistics",
+    "de": "Chorstatistik"
+  },
+  "Посещения и пропуски по датам. Данные обновляются при открытии отчёта.": {
+    "en": "Attendance and absences by date. Data refreshes when you open the report.",
+    "de": "Anwesenheit und Fehlzeiten nach Datum. Die Daten werden beim Öffnen des Berichts aktualisiert."
+  },
+  "Меньше таблиц. Больше музыки.": {
+    "en": "Less paperwork. More music.",
+    "de": "Weniger Tabellen. Mehr Musik."
+  },
+  "В одном ритме.": {
+    "en": "In the same rhythm.",
+    "de": "Im gleichen Rhythmus."
+  },
+  "Войти / зарегистрироваться": {
+    "en": "Sign in / sign up",
+    "de": "Anmelden / Registrieren"
+  },
+  "У каждого дирижёра — свой отдельный кабинет.": {
+    "en": "Every conductor has their own private workspace.",
+    "de": "Jeder Chorleiter hat seinen eigenen geschützten Arbeitsbereich."
+  },
+  "Выберите хор": {
+    "en": "Choose a choir",
+    "de": "Chor auswählen"
+  },
+  "Импортировать таблицы": {
+    "en": "Import spreadsheets",
+    "de": "Tabellen importieren"
+  },
+  "Установить": {
+    "en": "Install",
+    "de": "Installieren"
+  },
+  "Для тех, кто собирает голоса вместе.": {
+    "en": "For those who bring voices together.",
+    "de": "Für alle, die Stimmen zusammenbringen."
+  },
+  "Кабинет дирижёра": {
+    "en": "Conductor's workspace",
+    "de": "Arbeitsbereich des Chorleiters"
+  },
+  "Без интернета": {
+    "en": "Offline",
+    "de": "Offline"
+  },
+  "В очереди: {0}": {
+    "en": "Queued: {0}",
+    "de": "In der Warteschlange: {0}"
+  },
+  "операций ожидают отправки": {
+    "en": "operations waiting to be sent",
+    "de": "Vorgänge warten auf Übertragung"
+  },
+  "Разобрать очередь": {
+    "en": "Review queue",
+    "de": "Warteschlange prüfen"
+  },
+  "Соберём ваш хор": {
+    "en": "Let's bring your choir together",
+    "de": "Stellen Sie Ihren Chor zusammen"
+  },
+  "Создать коллектив": {
+    "en": "Create a group",
+    "de": "Gruppe erstellen"
+  },
+  "Встречаемся, чтобы звучать вместе": {
+    "en": "Coming together to sing together",
+    "de": "Zusammenkommen, um gemeinsam zu singen"
+  },
+  "Предыдущий месяц": {
+    "en": "Previous month",
+    "de": "Vorheriger Monat"
+  },
+  "Текущий месяц": {
+    "en": "Current month",
+    "de": "Aktueller Monat"
+  },
+  "Выберите день недели в расписании или добавьте разовую встречу.": {
+    "en": "Choose a weekday in the schedule or add a one-off event.",
+    "de": "Wählen Sie einen Wochentag im Probenplan oder fügen Sie einen Einzeltermin hinzu."
+  },
+  "Посещаемость выбранной встречи": {
+    "en": "Attendance for the selected event",
+    "de": "Anwesenheit beim ausgewählten Termin"
+  },
+  "Завершить спевку": {
+    "en": "Finish rehearsal",
+    "de": "Probe abschließen"
+  },
+  "Действия со спевкой": {
+    "en": "Rehearsal actions",
+    "de": "Aktionen für die Probe"
+  },
+  "Отменить с причиной": {
+    "en": "Cancel with a reason",
+    "de": "Mit Begründung absagen"
+  },
+  "Не учитывается в посещаемости.": {
+    "en": "Not counted in attendance.",
+    "de": "Wird bei der Anwesenheit nicht berücksichtigt."
+  },
+  "отсутствовали": {
+    "en": "absent",
+    "de": "abwesend"
+  },
+  "Всего в составе:": {
+    "en": "Total members:",
+    "de": "Mitglieder insgesamt:"
+  },
+  "Отметить остальных": {
+    "en": "Mark the remaining members",
+    "de": "Übrige Mitglieder erfassen"
+  },
+  "Только просмотр посещаемости": {
+    "en": "Attendance is view only",
+    "de": "Anwesenheit nur ansehen"
+  },
+  "Опоздал": {
+    "en": "Late",
+    "de": "Verspätet"
+  },
+  "мин.": {
+    "en": "min.",
+    "de": "Min."
+  },
+  "Присутствует:": {
+    "en": "Present:",
+    "de": "Anwesend:"
+  },
+  "Был": {
+    "en": "Present",
+    "de": "Anwesend"
+  },
+  "Отсутствует": {
+    "en": "Absent",
+    "de": "Abwesend"
+  },
+  "Другие отметки:": {
+    "en": "Other records:",
+    "de": "Weitere Einträge:"
+  },
+  "Опоздание:": {
+    "en": "Late arrival:",
+    "de": "Verspätung:"
+  },
+  "В этой партии нет участников": {
+    "en": "No members in this voice part",
+    "de": "Keine Mitglieder in dieser Stimmgruppe"
+  },
+  "Выберите другую партию.": {
+    "en": "Choose another voice part.",
+    "de": "Wählen Sie eine andere Stimmgruppe."
+  },
+  "На паузе и выбывшие скрыты. Для возвращения откройте": {
+    "en": "Members on a break or who have left are hidden. To bring them back, open",
+    "de": "Pausierende und ausgeschiedene Mitglieder sind ausgeblendet. Um sie wieder aufzunehmen, öffnen Sie"
+  },
+  "Повторное нажатие снимает отметку.": {
+    "en": "Tap again to clear the record.",
+    "de": "Erneutes Antippen entfernt den Eintrag."
+  },
+  "Каждый голос важен": {
+    "en": "Every voice matters",
+    "de": "Jede Stimme zählt"
+  },
+  "Участники, партии и история участия.": {
+    "en": "Members, voice parts and membership history.",
+    "de": "Mitglieder, Stimmgruppen und Mitgliedschaftsverlauf."
+  },
+  "Статистика состава": {
+    "en": "Membership statistics",
+    "de": "Mitgliederstatistik"
+  },
+  "На испытательном сроке:": {
+    "en": "On probation:",
+    "de": "In der Probezeit:"
+  },
+  "Поиск участника": {
+    "en": "Search members",
+    "de": "Mitglied suchen"
+  },
+  "Показать выбывших": {
+    "en": "Show former members",
+    "de": "Ausgeschiedene anzeigen"
+  },
+  "· Все партии": {
+    "en": "· All voice parts",
+    "de": "· Alle Stimmgruppen"
+  },
+  "Статус:": {
+    "en": "Status:",
+    "de": "Status:"
+  },
+  "Посмотреть": {
+    "en": "View",
+    "de": "Ansehen"
+  },
+  "Знакомство с коллективом": {
+    "en": "Meet your choir",
+    "de": "Lernen Sie Ihren Chor kennen"
+  },
+  "Добавьте первого участника. Партию можно указать сейчас или позже.": {
+    "en": "Add your first member. You can assign a voice part now or later.",
+    "de": "Fügen Sie das erste Mitglied hinzu. Eine Stimmgruppe können Sie jetzt oder später zuweisen."
+  },
+  "Поделиться": {
+    "en": "Share",
+    "de": "Teilen"
+  },
+  "Самое необходимое для работы дирижёра.": {
+    "en": "The essentials for a conductor's work.",
+    "de": "Das Wichtigste für die Arbeit des Chorleiters."
+  },
+  "Настроить Telegram": {
+    "en": "Set up Telegram",
+    "de": "Telegram einrichten"
+  },
+  "Настройки сохранены": {
+    "en": "Settings saved",
+    "de": "Einstellungen gespeichert"
+  },
+  "Учитывать опоздания": {
+    "en": "Track late arrivals",
+    "de": "Verspätungen erfassen"
+  },
+  "Сохранить": {
+    "en": "Save",
+    "de": "Speichern"
+  },
+  "Выберите один или два дня недели — все спевки появятся в календаре автоматически.": {
+    "en": "Choose one or two weekdays — all rehearsals will appear in the calendar automatically.",
+    "de": "Wählen Sie einen oder zwei Wochentage — alle Proben erscheinen automatisch im Kalender."
+  },
+  "Выбрать дни недели": {
+    "en": "Choose weekdays",
+    "de": "Wochentage auswählen"
+  },
+  "Статистика для хористов": {
+    "en": "Statistics for choir members",
+    "de": "Statistik für Chormitglieder"
+  },
+  "Сохраните архив состава и посещений. Для Google Таблиц и Excel откройте раздел «Импортировать таблицы». Здесь можно восстановить JSON-архив в пустой коллектив.": {
+    "en": "Save an archive of your members and attendance. For Google Sheets and Excel, open “Import spreadsheets”. Here you can restore a JSON archive into an empty group.",
+    "de": "Speichern Sie ein Archiv der Mitglieder und Anwesenheit. Für Google Tabellen und Excel öffnen Sie „Tabellen importieren“. Hier können Sie ein JSON-Archiv in einer leeren Gruppe wiederherstellen."
+  },
+  "Импорт доступен в пустой коллектив. Перед загрузкой увидите состав и количество событий.": {
+    "en": "Import is available for an empty group. You will see the members and number of events before importing.",
+    "de": "Ein Import ist in eine leere Gruppe möglich. Vor dem Import sehen Sie die Mitglieder und die Anzahl der Termine."
+  },
+  "Установите приложение на телефон. На iPhone: «Поделиться» → «На экран Домой».": {
+    "en": "Install the app on your phone. On iPhone: “Share” → “Add to Home Screen”.",
+    "de": "Installieren Sie die App auf Ihrem Smartphone. Auf dem iPhone: „Teilen“ → „Zum Home-Bildschirm“."
+  },
+  "Откройте нужный хор с интернетом заранее. Без сети доступны отметки; очередь отправится при возвращении связи.": {
+    "en": "Open the choir you need while online in advance. You can record attendance offline; queued changes will be sent when the connection returns.",
+    "de": "Öffnen Sie den benötigten Chor vorab mit Internetverbindung. Offline können Sie Anwesenheit erfassen; die Warteschlange wird bei erneuter Verbindung übertragen."
+  },
+  "Закрыть": {
+    "en": "Close",
+    "de": "Schließen"
+  },
+  "Участие в коллективе": {
+    "en": "Group membership",
+    "de": "Mitgliedschaft in der Gruppe"
+  },
+  "Собрание": {
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Отменить спевку": {
+    "en": "Cancel rehearsal",
+    "de": "Probe absagen"
+  },
+  "Проверка импорта": {
+    "en": "Review import",
+    "de": "Import prüfen"
+  },
+  "Несохранённые отметки": {
+    "en": "Unsaved attendance records",
+    "de": "Ungespeicherte Anwesenheitseinträge"
+  },
+  "Название хора": {
+    "en": "Choir name",
+    "de": "Name des Chores"
+  },
+  "Даты появятся автоматически. История и уже внесённые отметки сохранятся.": {
+    "en": "Dates will appear automatically. History and existing attendance records will be preserved.",
+    "de": "Die Termine erscheinen automatisch. Der Verlauf und vorhandene Anwesenheitseinträge bleiben erhalten."
+  },
+  "Второй день спевки": {
+    "en": "Second rehearsal day",
+    "de": "Zweiter Probentag"
+  },
+  "Время": {
+    "en": "Time",
+    "de": "Uhrzeit"
+  },
+  "Имя и фамилия": {
+    "en": "First and last name",
+    "de": "Vor- und Nachname"
+  },
+  "Например, сопрано": {
+    "en": "For example, soprano",
+    "de": "Zum Beispiel Sopran"
+  },
+  "Статус действует с": {
+    "en": "Status effective from",
+    "de": "Status gültig ab"
+  },
+  "Основной состав": {
+    "en": "Regular members",
+    "de": "Feste Mitglieder"
+  },
+  "Например, декрет": {
+    "en": "For example, parental leave",
+    "de": "Zum Beispiel Elternzeit"
+  },
+  "Для возвращения после паузы или выхода выберите «Активный» с датой возвращения. Все переходы и прежние отметки сохраняются. Если несколько изменений относятся к одному дню, для отметок действует последнее.": {
+    "en": "To return after a break or leaving, choose “Active” and the return date. All status changes and previous attendance records are preserved. If there are several changes on the same day, the last one applies to attendance.",
+    "de": "Wählen Sie für die Rückkehr nach einer Pause oder einem Austritt „Aktiv“ und das Rückkehrdatum. Alle Statuswechsel und früheren Anwesenheitseinträge bleiben erhalten. Bei mehreren Änderungen am selben Tag gilt für die Anwesenheit die letzte."
+  },
+  "Дата": {
+    "en": "Date",
+    "de": "Datum"
+  },
+  "Событие": {
+    "en": "Event",
+    "de": "Termin"
+  },
+  "Связанный репертуар этой встречи тоже будет удалён и исключён из статистики исполнений.": {
+    "en": "The repertoire linked to this event will also be deleted and excluded from performance statistics.",
+    "de": "Das mit diesem Termin verknüpfte Repertoire wird ebenfalls gelöscht und aus der Aufführungsstatistik entfernt."
+  },
+  "Восстановить мероприятие через приложение нельзя.": {
+    "en": "The event cannot be restored through the app.",
+    "de": "Der Termin kann in der App nicht wiederhergestellt werden."
+  },
+  "Например, праздничное служение вместо спевки": {
+    "en": "For example, a special service instead of a rehearsal",
+    "de": "Zum Beispiel ein Festgottesdienst statt einer Probe"
+  },
+  "На сколько минут (необязательно)": {
+    "en": "Minutes late (optional)",
+    "de": "Verspätung in Minuten (optional)"
+  },
+  "Хорист будет отмечен как присутствовавший с опозданием.": {
+    "en": "The choir member will be marked as present but late.",
+    "de": "Das Chormitglied wird als anwesend mit Verspätung erfasst."
+  },
+  "участников. Они останутся неотмеченными, а статистика будет предварительной.": {
+    "en": "members. They will remain unmarked, and the statistics will be provisional.",
+    "de": "Mitglieder. Sie bleiben ohne Eintrag, und die Statistik ist vorläufig."
+  },
+  "Отметить присутствовавшими": {
+    "en": "Mark as present",
+    "de": "Als anwesend erfassen"
+  },
+  "Ранее внесённые отметки сохранятся. Для исправления нажмите на отметку участника.": {
+    "en": "Existing attendance records will be preserved. To correct a record, tap the member's entry.",
+    "de": "Vorhandene Anwesenheitseinträge bleiben erhalten. Tippen Sie zur Korrektur auf den Eintrag des Mitglieds."
+  },
+  "· Событий:": {
+    "en": "· Events:",
+    "de": "· Termine:"
+  },
+  "Пустые ячейки не превращаются в пропуски. Статусы пауз после переноса нужно проверить отдельно.": {
+    "en": "Empty cells do not become absences. Check break statuses separately after the import.",
+    "de": "Leere Zellen werden nicht als Fehlzeiten gewertet. Prüfen Sie Pausenstatus nach dem Import gesondert."
+  },
+  "Если отметку уже изменили с другого устройства, решите конфликт вручную. Можно скачать очередь перед удалением.": {
+    "en": "If a record has already been changed on another device, resolve the conflict manually. You can download the queue before deleting it.",
+    "de": "Wenn ein Eintrag bereits auf einem anderen Gerät geändert wurde, lösen Sie den Konflikt manuell. Sie können die Warteschlange vor dem Löschen herunterladen."
+  },
+  "отметок": {
+    "en": "attendance records",
+    "de": "Anwesenheitseinträge"
+  },
+  "Назад": {
+    "en": "Back",
+    "de": "Zurück"
+  },
+  "Удалить мероприятие": {
+    "en": "Delete event",
+    "de": "Termin löschen"
+  },
+  "Принять приглашение": {
+    "en": "Accept invitation",
+    "de": "Einladung annehmen"
+  },
+  "Регент": {
+    "en": "Song leader",
+    "de": "Vorsänger"
+  },
+  "Самые исполняемые": {
+    "en": "Most performed",
+    "de": "Am häufigsten gesungen"
+  },
+  "Недавние": {
+    "en": "Recent",
+    "de": "Zuletzt gesungen"
+  },
+  "Только просмотр общего пения": {
+    "en": "Congregational singing is view only",
+    "de": "Gemeindegesang nur ansehen"
+  },
+  "Календарь": {
+    "en": "Calendar",
+    "de": "Kalender"
+  },
+  "Месячный календарь общего пения": {
+    "en": "Monthly congregational singing calendar",
+    "de": "Monatskalender für den Gemeindegesang"
+  },
+  "Сегодня": {
+    "en": "Today",
+    "de": "Heute"
+  },
+  "Вт": {
+    "en": "Tue",
+    "de": "Di"
+  },
+  "Чт": {
+    "en": "Thu",
+    "de": "Do"
+  },
+  "Сб": {
+    "en": "Sat",
+    "de": "Sa"
+  },
+  ", служений:": {
+    "en": ", services:",
+    "de": ", Gottesdienste:"
+  },
+  "Песни выбранного служения": {
+    "en": "Songs for the selected service",
+    "de": "Lieder des ausgewählten Gottesdienstes"
+  },
+  "Номера": {
+    "en": "Numbers",
+    "de": "Nummern"
+  },
+  "Удалить служение": {
+    "en": "Delete service",
+    "de": "Gottesdienst löschen"
+  },
+  "Служения выбранной даты": {
+    "en": "Services on the selected date",
+    "de": "Gottesdienste am ausgewählten Datum"
+  },
+  "служения": {
+    "en": "services",
+    "de": "Gottesdienste"
+  },
+  "Ранее у песен (": {
+    "en": "Previously assigned to songs (",
+    "de": "Bisher bei den Liedern eingetragen ("
+  },
+  "Песня": {
+    "en": "Song",
+    "de": "Lied"
+  },
+  "Добавить строку": {
+    "en": "Add row",
+    "de": "Zeile hinzufügen"
+  },
+  "Не удалось сохранить": {
+    "en": "Could not save",
+    "de": "Speichern fehlgeschlagen"
+  },
+  "Ожидаем сохранения…": {
+    "en": "Waiting to save…",
+    "de": "Warten auf Speicherung…"
+  },
+  "Не удалось удалить служение. Проверьте соединение.": {
+    "en": "Could not delete the service. Check your connection.",
+    "de": "Der Gottesdienst konnte nicht gelöscht werden. Prüfen Sie Ihre Verbindung."
+  },
+  "Введённые данные остаются на экране.": {
+    "en": "Your entries remain on screen.",
+    "de": "Ihre Eingaben bleiben auf dem Bildschirm erhalten."
+  },
+  "Загрузить сохранённое служение? Несохранённый ввод будет потерян.": {
+    "en": "Load the saved service? Unsaved entries will be lost.",
+    "de": "Den gespeicherten Gottesdienst laden? Ungespeicherte Eingaben gehen verloren."
+  },
+  "Добавить служение": {
+    "en": "Add service",
+    "de": "Gottesdienst hinzufügen"
+  },
+  "Период": {
+    "en": "Period",
+    "de": "Zeitraum"
+  },
+  "За всё время": {
+    "en": "All time",
+    "de": "Gesamter Zeitraum"
+  },
+  "Поиск песен общего пения": {
+    "en": "Search congregational songs",
+    "de": "Lieder für den Gemeindegesang suchen"
+  },
+  "Порядок песен": {
+    "en": "Song order",
+    "de": "Sortierung der Lieder"
+  },
+  "разных песен": {
+    "en": "different songs",
+    "de": "verschiedene Lieder"
+  },
+  "служений с песнями": {
+    "en": "services with songs",
+    "de": "Gottesdienste mit Liedern"
+  },
+  "Все внесённые песни считаются исполненными. Повтор песни в одном служении учитывается один раз. Итоги — за выбранный период.": {
+    "en": "All recorded songs are counted as performed. A song repeated within one service is counted once. Totals cover the selected period.",
+    "de": "Alle eingetragenen Lieder gelten als gesungen. Ein mehrfach gesungenes Lied wird innerhalb eines Gottesdienstes einmal gezählt. Die Gesamtwerte beziehen sich auf den ausgewählten Zeitraum."
+  },
+  "Пианисты": {
+    "en": "Pianists",
+    "de": "Pianisten"
+  },
+  "Месяц": {
+    "en": "Month",
+    "de": "Monat"
+  },
+  "Служений": {
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "За этот период записей нет.": {
+    "en": "No records for this period.",
+    "de": "Keine Einträge in diesem Zeitraum."
+  },
+  "Частота за": {
+    "en": "Frequency for",
+    "de": "Häufigkeit für"
+  },
+  "период": {
+    "en": "period",
+    "de": "Zeitraum"
+  },
+  "{0} исполнений из максимума {1} за {2} ({3}%)": {
+    "en": "{0} performances out of a maximum of {1} for {2} ({3}%)",
+    "de": "{0} Aufführungen bei einem Höchstwert von {1} für {2} ({3} %)"
+  },
+  "исп.": {
+    "en": "perf.",
+    "de": "Auff."
+  },
+  "сегодня": {
+    "en": "today",
+    "de": "heute"
+  },
+  "· Всего:": {
+    "en": "· Total:",
+    "de": "· Insgesamt:"
+  },
+  "-е": {
+    "en": " service",
+    "de": ". Gottesdienst"
+  },
+  "За этот период песен нет": {
+    "en": "No songs in this period",
+    "de": "Keine Lieder in diesem Zeitraum"
+  },
+  "Выберите другой период или внесите песни в календарь.": {
+    "en": "Choose another period or add songs to the calendar.",
+    "de": "Wählen Sie einen anderen Zeitraum oder tragen Sie Lieder in den Kalender ein."
+  },
+  "Чтобы ввести название песни, переключитесь на «Названия». Сохранённые названия появятся в отдельном словаре общего пения. По номеру подсказывается песня из «1 Тома».": {
+    "en": "To enter a song title, switch to “Titles”. Saved titles will appear in a separate congregational singing dictionary. Song numbers suggest songs from “Volume 1”.",
+    "de": "Wechseln Sie zu „Titel“, um einen Liedtitel einzugeben. Gespeicherte Titel erscheinen in einem eigenen Liederverzeichnis für den Gemeindegesang. Bei der Eingabe einer Nummer werden Lieder aus „Band 1“ vorgeschlagen."
+  },
+  "Удалить из списка {0}: {1}": {
+    "en": "Remove from the {0} list: {1}",
+    "de": "Aus der Liste {0} entfernen: {1}"
+  },
+  "Удаление из списка сохраняет имя у уже записанных служений.": {
+    "en": "Removing a name from the list preserves it in previously recorded services.",
+    "de": "Wenn ein Name aus der Liste entfernt wird, bleibt er in bereits eingetragenen Gottesdiensten erhalten."
+  },
+  "Дирижёры": {
+    "en": "Conductors",
+    "de": "Chorleiter"
+  },
+  "Дирижёр:": {
+    "en": "Conductor:",
+    "de": "Chorleiter:"
+  },
+  "Удалить дирижёра": {
+    "en": "Delete conductor",
+    "de": "Chorleiter entfernen"
+  },
+  "Новое имя дирижёра": {
+    "en": "New conductor's name",
+    "de": "Name des neuen Chorleiters"
+  },
+  "Сохранить имя": {
+    "en": "Save name",
+    "de": "Namen speichern"
+  },
+  "из списка выбора? Прошлые исполнения и статистика сохранятся.": {
+    "en": "from the selection list? Past performances and statistics will be preserved.",
+    "de": "aus der Auswahlliste entfernen? Bisherige Aufführungen und Statistiken bleiben erhalten."
+  },
+  "Дирижёр удалён из списка": {
+    "en": "Conductor removed from the list",
+    "de": "Chorleiter aus der Liste entfernt"
+  },
+  "Дирижёр добавлен": {
+    "en": "Conductor added",
+    "de": "Chorleiter hinzugefügt"
+  },
+  "Добавить дирижёра": {
+    "en": "Add conductor",
+    "de": "Chorleiter hinzufügen"
+  },
+  "Добавить встречу": {
+    "en": "Add event",
+    "de": "Termin hinzufügen"
+  },
+  "Ответы на вопросы о «Созвучии». Нажмите на вопрос, чтобы открыть пошаговую инструкцию.": {
+    "en": "Answers to questions about Sozvuchie. Tap a question to open a step-by-step guide.",
+    "de": "Antworten auf Fragen zu Sozvuchie. Tippen Sie auf eine Frage, um die Schritt-für-Schritt-Anleitung zu öffnen."
+  },
+  "Напишите нам, приложите файл или запишите голосовое. Ответ появится в чате.": {
+    "en": "Write to us, attach a file or record a voice message. The reply will appear in the chat.",
+    "de": "Schreiben Sie uns, hängen Sie eine Datei an oder nehmen Sie eine Sprachnachricht auf. Die Antwort erscheint im Chat."
+  },
+  "Поиск по инструкциям": {
+    "en": "Search instructions",
+    "de": "Anleitungen durchsuchen"
+  },
+  "Очистить поиск инструкций": {
+    "en": "Clear instruction search",
+    "de": "Suche in den Anleitungen löschen"
+  },
+  "Тема": {
+    "en": "Topic",
+    "de": "Thema"
+  },
+  "Все темы ·": {
+    "en": "All topics ·",
+    "de": "Alle Themen ·"
+  },
+  "Все темы": {
+    "en": "All topics",
+    "de": "Alle Themen"
+  },
+  "из": {
+    "en": "of",
+    "de": "von"
+  },
+  "Развернуть ответы": {
+    "en": "Expand answers",
+    "de": "Antworten aufklappen"
+  },
+  "(в новой вкладке)": {
+    "en": "(in a new tab)",
+    "de": "(in einem neuen Tab)"
+  },
+  "Попробуйте более короткое слово или выберите другую тему.": {
+    "en": "Try a shorter word or choose another topic.",
+    "de": "Versuchen Sie ein kürzeres Wort oder wählen Sie ein anderes Thema."
+  },
+  "Справочник описывает кнопки и правила приложения. Скриншоты — учебные примеры; имена и записи вымышлены.": {
+    "en": "The guide describes the app's buttons and rules. Screenshots are examples for learning; names and records are fictional.",
+    "de": "Die Anleitung erklärt die Schaltflächen und Regeln der App. Die Screenshots dienen als Lernbeispiele; Namen und Einträge sind frei erfunden."
+  },
+  "Спевки, состав хора и посещаемость. Просто и по делу.": {
+    "en": "Rehearsals, choir members and attendance. Simple and practical.",
+    "de": "Proben, Chormitglieder und Anwesenheit. Einfach und übersichtlich."
+  },
+  "Вернулся с паузы": {
+    "en": "Returned from a break",
+    "de": "Aus der Pause zurückgekehrt"
+  },
+  "Активный · испытательный срок": {
+    "en": "Active · probation",
+    "de": "Aktiv · Probezeit"
+  },
+  "По архиву отметок": {
+    "en": "Based on archived attendance records",
+    "de": "Auf Grundlage archivierter Anwesenheitseinträge"
+  },
+  "Закрыть уведомление об установке": {
+    "en": "Close installation notice",
+    "de": "Installationshinweis schließen"
+  },
+  "Установите приложение": {
+    "en": "Install the app",
+    "de": "App installieren"
+  },
+  "Подтвердите установку в окне браузера.": {
+    "en": "Confirm installation in the browser window.",
+    "de": "Bestätigen Sie die Installation im Browserfenster."
+  },
+  "Как установить": {
+    "en": "How to install",
+    "de": "So installieren Sie die App"
+  },
+  "В меню браузера нажмите «Установить приложение» или «Добавить на главный экран» и подтвердите. Если пункта нет, откройте сайт в Chrome.": {
+    "en": "In the browser menu, tap “Install app” or “Add to Home Screen” and confirm. If neither option is available, open the site in Chrome.",
+    "de": "Tippen Sie im Browsermenü auf „App installieren“ oder „Zum Startbildschirm hinzufügen“ und bestätigen Sie. Wenn dieser Menüpunkt fehlt, öffnen Sie die Website in Chrome."
+  },
+  "Уже установили? Открывайте «Созвучие» через значок приложения — там это уведомление не появится.": {
+    "en": "Already installed? Open Sozvuchie using the app icon — this notice will not appear there.",
+    "de": "Bereits installiert? Öffnen Sie Sozvuchie über das App-Symbol — dort erscheint dieser Hinweis nicht."
+  },
+  "Месячный календарь спевок": {
+    "en": "Monthly rehearsal calendar",
+    "de": "Monatskalender der Proben"
+  },
+  "Нажмите на дату, чтобы добавить спевку. На встречу — чтобы отметить посещаемость.": {
+    "en": "Tap a date to add a rehearsal. Tap an event to record attendance.",
+    "de": "Tippen Sie auf ein Datum, um eine Probe hinzuzufügen. Tippen Sie auf einen Termin, um die Anwesenheit zu erfassen."
+  },
+  "Февраль": {
+    "en": "February",
+    "de": "Februar"
+  },
+  "Апрель": {
+    "en": "April",
+    "de": "April"
+  },
+  "Июнь": {
+    "en": "June",
+    "de": "Juni"
+  },
+  "Август": {
+    "en": "August",
+    "de": "August"
+  },
+  "Октябрь": {
+    "en": "October",
+    "de": "Oktober"
+  },
+  "Декабрь": {
+    "en": "December",
+    "de": "Dezember"
+  },
+  "Статистика репертуара": {
+    "en": "Repertoire statistics",
+    "de": "Repertoirestatistik"
+  },
+  "К календарю": {
+    "en": "Back to calendar",
+    "de": "Zum Kalender"
+  },
+  "Можно добавлять и редактировать репертуар. Удаление записи репертуара сохраняет посещаемость и её отметки.": {
+    "en": "You can add and edit repertoire. Deleting a repertoire entry preserves the attendance event and its records.",
+    "de": "Sie können Repertoire hinzufügen und bearbeiten. Beim Löschen eines Repertoireeintrags bleiben der Anwesenheitstermin und seine Einträge erhalten."
+  },
+  "Выбрать месяц": {
+    "en": "Choose month",
+    "de": "Monat auswählen"
+  },
+  "Предыдущий год": {
+    "en": "Previous year",
+    "de": "Vorheriges Jahr"
+  },
+  "Добавить собрание": {
+    "en": "Add service",
+    "de": "Gottesdienst hinzufügen"
+  },
+  "Репертуар на дату": {
+    "en": "Repertoire for this date",
+    "de": "Repertoire für dieses Datum"
+  },
+  "произв.": {
+    "en": "pieces",
+    "de": "Werke"
+  },
+  "Выберите встречу, чтобы посмотреть или изменить произведения.": {
+    "en": "Choose an event to view or edit its pieces.",
+    "de": "Wählen Sie einen Termin, um die Werke anzusehen oder zu ändern."
+  },
+  "Произведение": {
+    "en": "Piece",
+    "de": "Werk"
+  },
+  "Произведения пока не добавлены.": {
+    "en": "No pieces added yet.",
+    "de": "Noch keine Werke hinzugefügt."
+  },
+  "Примечание": {
+    "en": "Note",
+    "de": "Anmerkung"
+  },
+  "Удалить встречу": {
+    "en": "Delete event",
+    "de": "Termin löschen"
+  },
+  "Проверьте соединение.": {
+    "en": "Check your connection.",
+    "de": "Prüfen Sie Ihre Verbindung."
+  },
+  "Удалить встречу и её репертуар на": {
+    "en": "Delete the event and its repertoire for",
+    "de": "Termin und zugehöriges Repertoire löschen für"
+  },
+  "Удалить только запись репертуара на": {
+    "en": "Delete only the repertoire entry for",
+    "de": "Nur den Repertoireeintrag löschen für"
+  },
+  "Оставить встречу": {
+    "en": "Keep event",
+    "de": "Termin behalten"
+  },
+  "Не удалось добавить встречу. Проверьте соединение и повторите.": {
+    "en": "Could not add the event. Check your connection and try again.",
+    "de": "Der Termin konnte nicht hinzugefügt werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "Давно не пели": {
+    "en": "Not sung recently",
+    "de": "Lange nicht gesungen"
+  },
+  "Все названия, когда-либо внесённые в исполняемый репертуар, включая удалённые из встреч. Нажмите на название, чтобы исправить его во всём календаре или объединить с другим произведением.": {
+    "en": "All titles ever entered in the performed repertoire, including those removed from events. Tap a title to correct it throughout the calendar or merge it with another piece.",
+    "de": "Alle Titel, die jemals im aufgeführten Repertoire eingetragen wurden, einschließlich der aus Terminen entfernten. Tippen Sie auf einen Titel, um ihn im gesamten Kalender zu korrigieren oder mit einem anderen Werk zusammenzuführen."
+  },
+  "Название песни": {
+    "en": "Song title",
+    "de": "Liedtitel"
+  },
+  "Собрания": {
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Изменить название:": {
+    "en": "Edit title:",
+    "de": "Titel ändern:"
+  },
+  "Счётчики — за всю историю. Исполнение — запись на собрании; спевки считаются отдельно.": {
+    "en": "Counts cover the entire history. A performance is an entry at a service; rehearsals are counted separately.",
+    "de": "Die Zähler beziehen sich auf den gesamten Verlauf. Eine Aufführung ist ein Eintrag bei einem Gottesdienst; Proben werden gesondert gezählt."
+  },
+  "Популярные произведения": {
+    "en": "Popular pieces",
+    "de": "Beliebte Werke"
+  },
+  "Давно не исполнялись": {
+    "en": "Not performed recently",
+    "de": "Lange nicht aufgeführt"
+  },
+  "Год статистики": {
+    "en": "Statistics year",
+    "de": "Jahr der Auswertung"
+  },
+  "Итоги за": {
+    "en": "Totals for",
+    "de": "Auswertung für"
+  },
+  "Собраний": {
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Произведения за {0} год": {
+    "en": "Pieces in {0}",
+    "de": "Werke im Jahr {0}"
+  },
+  "Не пели больше полугода": {
+    "en": "Not sung for over six months",
+    "de": "Seit über einem halben Jahr nicht gesungen"
+  },
+  ". За всю историю.": {
+    "en": ". Across the entire history.",
+    "de": ". Über den gesamten Verlauf."
+  },
+  "По внесённым произведениям до": {
+    "en": "Based on pieces recorded up to",
+    "de": "Auf Grundlage der eingetragenen Werke bis"
+  },
+  "Сначала произведения с наибольшим числом исполнений на собраниях. Спевки считаются отдельно.": {
+    "en": "Pieces with the most performances at services come first. Rehearsals are counted separately.",
+    "de": "Werke mit den meisten Aufführungen bei Gottesdiensten stehen zuerst. Proben werden gesondert gezählt."
+  },
+  "Найти дирижёра": {
+    "en": "Find a conductor",
+    "de": "Chorleiter suchen"
+  },
+  "Исполняли": {
+    "en": "Performed",
+    "de": "Aufgeführt"
+  },
+  "На спевке": {
+    "en": "At rehearsal",
+    "de": "Bei der Probe"
+  },
+  "разных": {
+    "en": "different",
+    "de": "verschiedene"
+  },
+  "Таких произведений нет.": {
+    "en": "No matching pieces.",
+    "de": "Keine passenden Werke."
+  },
+  "Страницы отчёта": {
+    "en": "Report pages",
+    "de": "Berichtsseiten"
+  },
+  "Следующая страница отчёта": {
+    "en": "Next report page",
+    "de": "Nächste Berichtsseite"
+  },
+  "Изменить название": {
+    "en": "Edit title",
+    "de": "Titel ändern"
+  },
+  "Новое название произведения": {
+    "en": "New piece title",
+    "de": "Neuer Titel des Werks"
+  },
+  ". Общий репертуар и статистика обновятся вместе.": {
+    "en": ". The overall repertoire and statistics will update together.",
+    "de": ". Das gesamte Repertoire und die Statistik werden gemeinsam aktualisiert."
+  },
+  "» уже есть. Записи объединятся под одним названием. В статистике повтор в одной встрече считается один раз.": {
+    "en": "” already exists. The entries will be merged under one title. Repeats within a single event count only once in the statistics.",
+    "de": "“ ist bereits vorhanden. Die Einträge werden unter einem Titel zusammengeführt. Wiederholungen innerhalb eines Termins werden in der Statistik nur einmal gezählt."
+  },
+  "Объединить и сохранить": {
+    "en": "Merge and save",
+    "de": "Zusammenführen und speichern"
+  },
+  "Сохранённые песни": {
+    "en": "Saved songs",
+    "de": "Gespeicherte Lieder"
+  },
+  "Было:": {
+    "en": "Previously:",
+    "de": "Zuvor:"
+  },
+  "Тот же отрезок предыдущего месяца.": {
+    "en": "The same date range in the previous month.",
+    "de": "Derselbe Abschnitt des vorherigen Monats."
+  },
+  "Сравнивайте также долю опозданий: число встреч может различаться.": {
+    "en": "Compare the late-arrival rate as well: the number of events may differ.",
+    "de": "Vergleichen Sie auch die Verspätungsquote: Die Anzahl der Termine kann unterschiedlich sein."
+  },
+  "Без изменений": {
+    "en": "No change",
+    "de": "Unverändert"
+  },
+  "Вовремя — значит вместе": {
+    "en": "On time means together",
+    "de": "Pünktlich heißt gemeinsam"
+  },
+  "Только завершённые встречи": {
+    "en": "Completed events only",
+    "de": "Nur abgeschlossene Termine"
+  },
+  "Всего опозданий": {
+    "en": "Total late arrivals",
+    "de": "Verspätungen insgesamt"
+  },
+  "Доля посещений с опозданием": {
+    "en": "Share of attendances with late arrival",
+    "de": "Anteil der Anwesenheiten mit Verspätung"
+  },
+  "мин": {
+    "en": "min",
+    "de": "Min."
+  },
+  "Среднее опоздание": {
+    "en": "Average lateness",
+    "de": "Durchschnittliche Verspätung"
+  },
+  "В выбранном периоде нет известных отметок посещаемости. Это отсутствие данных, а не подтверждение отсутствия опозданий.": {
+    "en": "There are no known attendance records in the selected period. This means data is missing, not that there were no late arrivals.",
+    "de": "Im ausgewählten Zeitraum gibt es keine bekannten Anwesenheitseinträge. Das bedeutet, dass Daten fehlen, und bestätigt nicht, dass es keine Verspätungen gab."
+  },
+  "Без указанного времени — отдельная группа.": {
+    "en": "Late arrivals without a recorded duration form a separate group.",
+    "de": "Verspätungen ohne Zeitangabe bilden eine eigene Gruppe."
+  },
+  "Участников с опозданиями сейчас:": {
+    "en": "Members with late arrivals in the current period:",
+    "de": "Mitglieder mit Verspätungen im aktuellen Zeitraum:"
+  },
+  "Порядок опозданий": {
+    "en": "Late-arrival sort order",
+    "de": "Sortierung der Verspätungen"
+  },
+  "По доле": {
+    "en": "By rate",
+    "de": "Nach Quote"
+  },
+  "Было и стало — число опозданий. Доля = опоздания / посещения. Прочерк означает, что человек не посещал встречи в этом периоде. Поиск не меняет общие итоги.": {
+    "en": "Before and after show the number of late arrivals. Rate = late arrivals / attendances. A dash means the person did not attend any events in that period. Searching does not change the totals.",
+    "de": "Vorher und nachher zeigen die Anzahl der Verspätungen. Quote = Verspätungen / Anwesenheiten. Ein Strich bedeutet, dass die Person in diesem Zeitraum an keinem Termin teilgenommen hat. Die Suche ändert die Gesamtwerte nicht."
+  },
+  "Было": {
+    "en": "Before",
+    "de": "Vorher"
+  },
+  "Доля: было / стало": {
+    "en": "Rate: before / after",
+    "de": "Quote: vorher / nachher"
+  },
+  "Время / даты": {
+    "en": "Duration / dates",
+    "de": "Dauer / Termine"
+  },
+  "Посещений:": {
+    "en": "Attendances:",
+    "de": "Anwesenheiten:"
+  },
+  "· Даты (": {
+    "en": "· Dates (",
+    "de": "· Termine ("
+  },
+  "Время у": {
+    "en": "Duration recorded for",
+    "de": "Dauer erfasst bei"
+  },
+  "Опоздания не отмечены": {
+    "en": "No late arrivals recorded",
+    "de": "Keine Verspätungen erfasst"
+  },
+  "В выбранном и предыдущем периодах нет сохранённых отметок опозданий.": {
+    "en": "No late arrivals have been recorded in the selected or previous period.",
+    "de": "Im ausgewählten und im vorherigen Zeitraum wurden keine Verspätungen erfasst."
+  },
+  "Статистика отражает только внесённые отметки. Паузы, выбытие, отмены и освобождения не считаются опозданиями. Нулевая доля означает отсутствие отмеченных опозданий среди посещений.": {
+    "en": "Statistics reflect only recorded attendance. Breaks, leaving the choir, cancellations and excused absences are not counted as late arrivals. A zero rate means no late arrivals were recorded among attendances.",
+    "de": "Die Statistik berücksichtigt nur erfasste Einträge. Pausen, Austritte, Absagen und entschuldigte Abwesenheiten zählen nicht als Verspätungen. Eine Quote von null bedeutet, dass unter den Anwesenheiten keine Verspätungen erfasst wurden."
+  },
+  "Фев": {
+    "en": "Feb",
+    "de": "Feb."
+  },
+  "Апр": {
+    "en": "Apr",
+    "de": "Apr."
+  },
+  "Июл": {
+    "en": "Jul",
+    "de": "Juli"
+  },
+  "Сен": {
+    "en": "Sep",
+    "de": "Sept."
+  },
+  "Ноя": {
+    "en": "Nov",
+    "de": "Nov."
+  },
+  "— интерактивный график": {
+    "en": "— interactive chart",
+    "de": "— interaktives Diagramm"
+  },
+  "Скрыть значения": {
+    "en": "Hide values",
+    "de": "Werte ausblenden"
+  },
+  "Период / категория": {
+    "en": "Period / category",
+    "de": "Zeitraum / Kategorie"
+  },
+  "Опоздания, %": {
+    "en": "Late arrivals, %",
+    "de": "Verspätungen, %"
+  },
+  "Исполнения на собраниях": {
+    "en": "Performances at services",
+    "de": "Aufführungen bei Gottesdiensten"
+  },
+  "Графики": {
+    "en": "Charts",
+    "de": "Diagramme"
+  },
+  "По годам": {
+    "en": "By year",
+    "de": "Nach Jahren"
+  },
+  "Исполнений на собраниях": {
+    "en": "Performances at services",
+    "de": "Aufführungen bei Gottesdiensten"
+  },
+  "Графики используют выбранный период. Неполные месяцы и годы включают только выбранные даты. Проценты рассчитаны по сумме отметок, а не среднему процентов. Разрыв линии означает отсутствие данных.": {
+    "en": "Charts use the selected period. Partial months and years include only the selected dates. Percentages are calculated from total records, not by averaging percentages. A gap in a line means there is no data.",
+    "de": "Die Diagramme verwenden den ausgewählten Zeitraum. Unvollständige Monate und Jahre enthalten nur die ausgewählten Tage. Prozentwerte werden aus der Summe der Einträge berechnet, nicht als Durchschnitt der Prozentwerte. Eine Lücke in einer Linie bedeutet, dass Daten fehlen."
+  },
+  "Как меняется доля посещений среди известных отметок «Был» и «Не был».": {
+    "en": "How the attendance rate changes among known “Present” and “Absent” records.",
+    "de": "Wie sich die Anwesenheitsquote auf Grundlage bekannter Einträge „Anwesend“ und „Abwesend“ verändert."
+  },
+  "Среднее по завершённым встречам с известными отметками. Полностью пустые встречи исключены.": {
+    "en": "Average across completed events with known attendance records. Events with no records are excluded.",
+    "de": "Durchschnitt der abgeschlossenen Termine mit bekannten Anwesenheitseinträgen. Termine ganz ohne Einträge werden ausgeschlossen."
+  },
+  "Посещения и пропуски": {
+    "en": "Attendance and absences",
+    "de": "Anwesenheit und Fehlzeiten"
+  },
+  "Проведённые и отменённые встречи": {
+    "en": "Held and cancelled events",
+    "de": "Durchgeführte und abgesagte Termine"
+  },
+  "Служения": {
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Отмены": {
+    "en": "Cancellations",
+    "de": "Absagen"
+  },
+  "Количество опозданий": {
+    "en": "Number of late arrivals",
+    "de": "Anzahl der Verspätungen"
+  },
+  "Посещаемость по партиям": {
+    "en": "Attendance by voice part",
+    "de": "Anwesenheit nach Stimmgruppe"
+  },
+  "Опоздания по партиям": {
+    "en": "Late arrivals by voice part",
+    "de": "Verspätungen nach Stimmgruppe"
+  },
+  "Посещаемость каждой встречи": {
+    "en": "Attendance at each event",
+    "de": "Anwesenheit bei jedem Termin"
+  },
+  "Сравнение лет по месяцам": {
+    "en": "Year comparison by month",
+    "de": "Jahresvergleich nach Monaten"
+  },
+  "Первый год": {
+    "en": "First year",
+    "de": "Erstes Jahr"
+  },
+  "Показатель": {
+    "en": "Metric",
+    "de": "Kennzahl"
+  },
+  "Каждая линия — один год. Даты вне выбранного периода не дорисовываются.": {
+    "en": "Each line represents one year. Dates outside the selected period are not plotted.",
+    "de": "Jede Linie steht für ein Jahr. Daten außerhalb des ausgewählten Zeitraums werden nicht dargestellt."
+  },
+  "Репертуар: спели и разучивали": {
+    "en": "Repertoire: performed and rehearsed",
+    "de": "Repertoire: aufgeführt und geprobt"
+  },
+  "Исполнено на собраниях": {
+    "en": "Performed at services",
+    "de": "Bei Gottesdiensten aufgeführt"
+  },
+  "Разнообразие репертуара": {
+    "en": "Repertoire variety",
+    "de": "Vielfalt des Repertoires"
+  },
+  "Разных произведений": {
+    "en": "Different pieces",
+    "de": "Verschiedene Werke"
+  },
+  "10 произведений с наибольшим числом исполнений на собраниях за выбранный период.": {
+    "en": "The 10 pieces performed most often at services during the selected period.",
+    "de": "Die 10 Werke mit den meisten Aufführungen bei Gottesdiensten im ausgewählten Zeitraum."
+  },
+  "Песен общего пения": {
+    "en": "Congregational songs",
+    "de": "Lieder des Gemeindegesangs"
+  },
+  "Прошедшие даты с произведениями: видно, насколько регулярно заполняется репертуар.": {
+    "en": "Past dates with recorded pieces show how regularly the repertoire is entered.",
+    "de": "Vergangene Termine mit eingetragenen Werken zeigen, wie regelmäßig das Repertoire gepflegt wird."
+  },
+  "Пустые ячейки ожидаемого состава на завершённых встречах. В старом архиве пустота может означать неполные сведения о составе.": {
+    "en": "Empty cells for expected members at completed events. In older archives, empty cells may indicate incomplete membership information.",
+    "de": "Leere Zellen für erwartete Mitglieder bei abgeschlossenen Terminen. In älteren Archiven können leere Zellen auf unvollständige Angaben zum Chorbestand hinweisen."
+  },
+  "В репертуаре учитываются записанные произведения до сегодняшнего дня, кроме отмен и «Хор не участвовал». Статус завершения посещаемости для репертуара не требуется. Количество исполнений — по произведениям на встречах; количество разных произведений нельзя складывать между месяцами.": {
+    "en": "Repertoire includes pieces recorded up to today, excluding cancellations and “Choir did not participate”. Attendance does not need to be marked as completed for repertoire to count. Performance counts are based on pieces at events; counts of distinct pieces cannot be added across months.",
+    "de": "Das Repertoire berücksichtigt alle bis heute eingetragenen Werke, außer bei Absagen und „Chor hat nicht teilgenommen“. Die Anwesenheit muss dafür nicht als abgeschlossen markiert sein. Aufführungen werden je Werk und Termin gezählt; die Anzahl unterschiedlicher Werke darf nicht über mehrere Monate addiert werden."
+  },
+  "Не заполнено": {
+    "en": "Not recorded",
+    "de": "Nicht erfasst"
+  },
+  "Ещё не в составе": {
+    "en": "Not yet a member",
+    "de": "Noch kein Mitglied"
+  },
+  "осв.": {
+    "en": "exc.",
+    "de": "entsch."
+  },
+  "В": {
+    "en": "L",
+    "de": "A"
+  },
+  "с": {
+    "en": "since",
+    "de": "seit"
+  },
+  "(не учитывается в проценте)": {
+    "en": "(not counted in the percentage)",
+    "de": "(wird bei der Quote nicht berücksichtigt)"
+  },
+  "Посещения за": {
+    "en": "Attendance for",
+    "de": "Anwesenheit für"
+  },
+  "Освобождены:": {
+    "en": "Excused:",
+    "de": "Entschuldigt:"
+  },
+  "Новее": {
+    "en": "Newer",
+    "de": "Neuere"
+  },
+  "Раньше": {
+    "en": "Earlier",
+    "de": "Frühere"
+  },
+  "Проведено встреч": {
+    "en": "Events held",
+    "de": "Durchgeführte Termine"
+  },
+  "Посещений за период": {
+    "en": "Attendances in this period",
+    "de": "Anwesenheiten im Zeitraum"
+  },
+  "По известным отметкам": {
+    "en": "Based on known records",
+    "de": "Auf Grundlage bekannter Einträge"
+  },
+  "Таблица": {
+    "en": "Table",
+    "de": "Tabelle"
+  },
+  "По датам": {
+    "en": "By date",
+    "de": "Nach Datum"
+  },
+  "Выберите другой год или период. Новая спевка попадёт в отчёт после нажатия «Завершить спевку».": {
+    "en": "Choose another year or period. A new rehearsal will appear in the report after you click “Finish rehearsal”.",
+    "de": "Wählen Sie ein anderes Jahr oder einen anderen Zeitraum. Eine neue Probe erscheint im Bericht, sobald Sie auf „Probe abschließen“ klicken."
+  },
+  "Кто был на каждой встрече": {
+    "en": "Who attended each event",
+    "de": "Wer bei den einzelnen Terminen anwesend war"
+  },
+  "Встреча отменена. Пропуски не начисляются.": {
+    "en": "This event was cancelled. No absences are counted.",
+    "de": "Dieser Termin wurde abgesagt. Es werden keine Fehlzeiten gezählt."
+  },
+  "· опоздал": {
+    "en": "· late",
+    "de": "· verspätet"
+  },
+  "Нажмите на участника — откроются даты": {
+    "en": "Tap a member to see their dates",
+    "de": "Tippen Sie auf ein Mitglied, um die Termine anzuzeigen"
+  },
+  "Был:": {
+    "en": "Present:",
+    "de": "Anwesend:"
+  },
+  "Закрыть карточку": {
+    "en": "Close details",
+    "de": "Details schließen"
+  },
+  "Осв.": {
+    "en": "Exc.",
+    "de": "Entsch."
+  },
+  "Посмотреть даты": {
+    "en": "View dates",
+    "de": "Termine ansehen"
+  },
+  "Отмены, освобождения и периоды вне состава не снижают процент. Опоздавший считается присутствовавшим. «Всего хористов» на встрече не равно количеству уникальных имён за все годы.": {
+    "en": "Cancellations, excused absences and periods outside the choir do not lower the percentage. Late arrivals count as present. “Total choir members” at an event is not the same as the number of unique names across all years.",
+    "de": "Absagen, entschuldigte Abwesenheiten und Zeiten außerhalb des Chores senken die Quote nicht. Verspätete Mitglieder gelten als anwesend. „Chormitglieder insgesamt“ bei einem Termin entspricht nicht der Anzahl unterschiedlicher Namen über alle Jahre."
+  },
+  "Выделите ссылку в поле и скопируйте её вручную.": {
+    "en": "Select the link in the field and copy it manually.",
+    "de": "Markieren Sie den Link im Feld und kopieren Sie ihn manuell."
+  },
+  "Участники откроют отчёт без регистрации и смогут выбрать период. По ссылке доступен только просмотр.": {
+    "en": "Members can open the report without signing up and choose a period. The link grants view-only access.",
+    "de": "Mitglieder können den Bericht ohne Registrierung öffnen und einen Zeitraum auswählen. Der Link erlaubt nur das Ansehen."
+  },
+  "Показывать имена и даты посещений": {
+    "en": "Show names and attendance dates",
+    "de": "Namen und Anwesenheitstermine anzeigen"
+  },
+  "Сейчас по ссылке будут только общие итоги без имён.": {
+    "en": "The link currently shows only overall totals without names.",
+    "de": "Über den Link werden derzeit nur Gesamtwerte ohne Namen angezeigt."
+  },
+  "Ссылка на выбранный период": {
+    "en": "Link to the selected period",
+    "de": "Link zum ausgewählten Zeitraum"
+  },
+  "Скопировать ссылку": {
+    "en": "Copy link",
+    "de": "Link kopieren"
+  },
+  "Открыть отчёт": {
+    "en": "Open report",
+    "de": "Bericht öffnen"
+  },
+  "Замена отключит старую ссылку. Отключение доступа действует сразу.": {
+    "en": "Replacing the link disables the old one. Disabling access takes effect immediately.",
+    "de": "Beim Ersetzen wird der alte Link deaktiviert. Das Sperren des Zugriffs wirkt sofort."
+  },
+  "КБ": {
+    "en": "KB",
+    "de": "KB"
+  },
+  "Не удалось включить уведомления. Проверьте разрешения приложения и попробуйте снова.": {
+    "en": "Could not enable notifications. Check the app permissions and try again.",
+    "de": "Benachrichtigungen konnten nicht aktiviert werden. Prüfen Sie die App-Berechtigungen und versuchen Sie es erneut."
+  },
+  "Каждый файл должен быть непустым и не больше 20 МБ.": {
+    "en": "Each file must be non-empty and no larger than 20 MB.",
+    "de": "Jede Datei muss Inhalt haben und darf höchstens 20 MB groß sein."
+  },
+  "Файл превышает разрешённый размер.": {
+    "en": "The file exceeds the allowed size.",
+    "de": "Die Datei überschreitet die zulässige Größe."
+  },
+  "Отправка…": {
+    "en": "Sending…",
+    "de": "Wird gesendet…"
+  },
+  "Сначала отправьте или удалите одно из вложений.": {
+    "en": "Send or remove one of the attachments first.",
+    "de": "Senden oder entfernen Sie zuerst einen der Anhänge."
+  },
+  "Запись превышает 20 МБ. Запишите более короткое сообщение.": {
+    "en": "The recording exceeds 20 MB. Please record a shorter message.",
+    "de": "Die Aufnahme ist größer als 20 MB. Nehmen Sie eine kürzere Nachricht auf."
+  },
+  "Разрешите доступ к микрофону в настройках браузера или прикрепите готовое голосовое сообщение.": {
+    "en": "Allow microphone access in your browser settings or attach an existing voice message.",
+    "de": "Erlauben Sie den Mikrofonzugriff in den Browsereinstellungen oder hängen Sie eine vorhandene Sprachnachricht an."
+  },
+  "непрочитанных": {
+    "en": "unread",
+    "de": "ungelesen"
+  },
+  "Открыть переписку": {
+    "en": "Open conversation",
+    "de": "Unterhaltung öffnen"
+  },
+  "Поддержка": {
+    "en": "Support",
+    "de": "Support"
+  },
+  "Закрыть чат поддержки": {
+    "en": "Close support chat",
+    "de": "Supportchat schließen"
+  },
+  "Ответы появятся здесь. На iPhone установите приложение на экран «Домой» для уведомлений.": {
+    "en": "Replies will appear here. On iPhone, add the app to your Home Screen to receive notifications.",
+    "de": "Antworten erscheinen hier. Fügen Sie die App auf dem iPhone zum Home-Bildschirm hinzu, um Benachrichtigungen zu erhalten."
+  },
+  "Узнавайте об ответах, когда приложение закрыто": {
+    "en": "Get notified about replies while the app is closed",
+    "de": "Erhalten Sie Benachrichtigungen über Antworten, wenn die App geschlossen ist"
+  },
+  "Включить": {
+    "en": "Enable",
+    "de": "Aktivieren"
+  },
+  "Предыдущие сообщения": {
+    "en": "Previous messages",
+    "de": "Frühere Nachrichten"
+  },
+  "Для загрузки переписки нужен интернет.": {
+    "en": "An internet connection is required to load the conversation.",
+    "de": "Zum Laden der Unterhaltung ist eine Internetverbindung erforderlich."
+  },
+  "Опишите вопрос или запишите голосовое. При необходимости приложите скриншот, видео или документ.": {
+    "en": "Describe your question or record a voice message. Attach a screenshot, video or document if needed.",
+    "de": "Beschreiben Sie Ihr Anliegen oder nehmen Sie eine Sprachnachricht auf. Fügen Sie bei Bedarf einen Screenshot, ein Video oder ein Dokument hinzu."
+  },
+  "Вы": {
+    "en": "You",
+    "de": "Sie"
+  },
+  "Доставлено": {
+    "en": "Delivered",
+    "de": "Zugestellt"
+  },
+  "Поддержка временно недоступна. Попробуйте позже.": {
+    "en": "Support is temporarily unavailable. Please try again later.",
+    "de": "Der Support ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später erneut."
+  },
+  "Голосовое сообщение": {
+    "en": "Voice message",
+    "de": "Sprachnachricht"
+  },
+  "Запись": {
+    "en": "Recording",
+    "de": "Aufnahme"
+  },
+  "Сообщение в поддержку": {
+    "en": "Message to support",
+    "de": "Nachricht an den Support"
+  },
+  "Файлы для поддержки": {
+    "en": "Files for support",
+    "de": "Dateien für den Support"
+  },
+  "Записать голосовое": {
+    "en": "Record voice message",
+    "de": "Sprachnachricht aufnehmen"
+  },
+  "Отправка": {
+    "en": "Sending",
+    "de": "Wird gesendet"
+  },
+  "Состав хористов": {
+    "en": "Choir members",
+    "de": "Chormitglieder"
+  },
+  "Агент разбирает таблицы": {
+    "en": "The agent is analysing your spreadsheets",
+    "de": "Der Agent wertet Ihre Tabellen aus"
+  },
+  "Завершено": {
+    "en": "Completed",
+    "de": "Abgeschlossen"
+  },
+  "Остановлено": {
+    "en": "Stopped",
+    "de": "Gestoppt"
+  },
+  "Не удалось выполнить запрос.": {
+    "en": "Could not complete the request.",
+    "de": "Die Anfrage konnte nicht ausgeführt werden."
+  },
+  "Есть ответы по импорту: {0}. Откройте уведомления.": {
+    "en": "You have replies about your import: {0}. Open notifications.",
+    "de": "Es gibt Antworten zu Ihrem Import: {0}. Öffnen Sie die Benachrichtigungen."
+  },
+  "Закрыть уведомления": {
+    "en": "Close notifications",
+    "de": "Benachrichtigungen schließen"
+  },
+  "Нет интернета. Задание продолжает обрабатываться на сервере; ответ обновится после подключения.": {
+    "en": "No internet connection. Your request is still being processed on the server; the response will update when you reconnect.",
+    "de": "Keine Internetverbindung. Ihre Anfrage wird auf dem Server weiterbearbeitet; die Antwort wird nach Wiederherstellung der Verbindung aktualisiert."
+  },
+  "Выберите XLSX, CSV или TSV. Файлы XLS пересохраните в XLSX.": {
+    "en": "Choose XLSX, CSV or TSV. Save XLS files as XLSX first.",
+    "de": "Wählen Sie XLSX, CSV oder TSV. Speichern Sie XLS-Dateien zuvor als XLSX."
+  },
+  "Сервер временно недоступен.": {
+    "en": "The server is temporarily unavailable.",
+    "de": "Der Server ist vorübergehend nicht verfügbar."
+  },
+  "Не удалось загрузить файл. Проверьте подключение.": {
+    "en": "Could not upload the file. Check your connection.",
+    "de": "Die Datei konnte nicht hochgeladen werden. Prüfen Sie Ihre Verbindung."
+  },
+  "Загрузка прервана.": {
+    "en": "Upload interrupted.",
+    "de": "Hochladen unterbrochen."
+  },
+  "Ваши таблицы станут частью кабинета": {
+    "en": "Bring your spreadsheets into your workspace",
+    "de": "Übernehmen Sie Ihre Tabellen in Ihren Arbeitsbereich"
+  },
+  "Данные попадут в хор": {
+    "en": "The data will be added to this choir",
+    "de": "Die Daten werden diesem Chor hinzugefügt"
+  },
+  "Как скачать и подготовить таблицу": {
+    "en": "How to download and prepare a spreadsheet",
+    "de": "So laden Sie eine Tabelle herunter und bereiten sie vor"
+  },
+  "Откройте нужную таблицу. На компьютере выберите «Файл → Скачать → Microsoft Excel (.xlsx)».": {
+    "en": "Open the spreadsheet you need. On a computer, choose “File → Download → Microsoft Excel (.xlsx)”.",
+    "de": "Öffnen Sie die gewünschte Tabelle. Wählen Sie am Computer „Datei → Herunterladen → Microsoft Excel (.xlsx)“."
+  },
+  "Вернитесь сюда, нажмите «Загрузить файл таблицы» и выберите скачанный файл. XLSX переносит все листы книги. Ссылку на Google Таблицу вставлять не нужно.": {
+    "en": "Come back here, click “Upload spreadsheet file” and choose the downloaded file. XLSX transfers all sheets in the workbook. You do not need to paste a Google Sheets link.",
+    "de": "Kehren Sie hierher zurück, klicken Sie auf „Tabellendatei hochladen“ und wählen Sie die heruntergeladene Datei. XLSX überträgt alle Blätter der Arbeitsmappe. Ein Link zu Google Tabellen wird nicht benötigt."
+  },
+  "Откройте файл и сохраните копию: «Файл → Сохранить как → Книга Excel (.xlsx)». Для старых XLS, ODS и файлов с макросами выберите именно XLSX.": {
+    "en": "Open the file and save a copy: “File → Save As → Excel Workbook (.xlsx)”. For old XLS, ODS and macro-enabled files, make sure you select XLSX.",
+    "de": "Öffnen Sie die Datei und speichern Sie eine Kopie: „Datei → Speichern unter → Excel-Arbeitsmappe (.xlsx)“. Wählen Sie bei alten XLS-, ODS- und Makrodateien ausdrücklich XLSX."
+  },
+  "Можно использовать CSV или TSV в UTF-8 либо Windows-1251. Такой файл хранит один лист; для нескольких листов удобнее XLSX.": {
+    "en": "You can use CSV or TSV encoded in UTF-8 or Windows-1251. These files hold one sheet; XLSX is more convenient for multiple sheets.",
+    "de": "Sie können CSV oder TSV in UTF-8 oder Windows-1251 verwenden. Solche Dateien enthalten ein Tabellenblatt; für mehrere Blätter eignet sich XLSX besser."
+  },
+  "Сохраните заголовки, полные имена, названия произведений, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка хористов укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.": {
+    "en": "Keep headers, full names, piece titles, dates including the year and sheet names. In your notes, explain symbols and colours, abbreviations, event types, songbooks, and morning and evening services. For a choir member list, specify the date from which that membership was valid. If the date is unknown, the agent will ask.",
+    "de": "Behalten Sie Überschriften, vollständige Namen, Werktitel, Datumsangaben mit Jahr und Blattnamen bei. Erklären Sie in Ihren Hinweisen Symbole und Farben, Abkürzungen, Terminarten, Liederbücher sowie Morgen- und Abendgottesdienste. Geben Sie bei einer Mitgliederliste an, ab welchem Datum diese Zusammensetzung galt. Ist das Datum unbekannt, fragt der Agent nach."
+  },
+  "Что произойдёт после отправки": {
+    "en": "What happens after you submit",
+    "de": "Was nach dem Absenden passiert"
+  },
+  "После импорта проверьте несколько дат, состав и статистику. Для исправления уже существующих записей используйте соответствующий раздел кабинета.": {
+    "en": "After importing, check a few dates, the member list and the statistics. To correct existing records, use the relevant section of your workspace.",
+    "de": "Prüfen Sie nach dem Import einige Termine, die Mitgliederliste und die Statistik. Verwenden Sie zum Korrigieren bestehender Einträge den entsprechenden Bereich Ihres Arbeitsbereichs."
+  },
+  "Новый импорт": {
+    "en": "New import",
+    "de": "Neuer Import"
+  },
+  "XLSX, CSV или TSV · до 10 МБ на файл": {
+    "en": "XLSX, CSV or TSV · up to 10 MB per file",
+    "de": "XLSX, CSV oder TSV · bis zu 10 MB pro Datei"
+  },
+  "Загрузить файл таблицы": {
+    "en": "Upload spreadsheet file",
+    "de": "Tabellendatei hochladen"
+  },
+  "Загружаем {0}%": {
+    "en": "Uploading {0}%",
+    "de": "Wird hochgeladen: {0} %"
+  },
+  "Загруженные файлы": {
+    "en": "Uploaded files",
+    "de": "Hochgeladene Dateien"
+  },
+  "заполненных ячеек · загружен": {
+    "en": "filled cells · uploaded",
+    "de": "gefüllte Zellen · hochgeladen"
+  },
+  "Какие данные вы хотите загрузить?": {
+    "en": "What data would you like to upload?",
+    "de": "Welche Daten möchten Sie hochladen?"
+  },
+  "Добавьте свои пожелания и уточнения для импорта таблиц. Например: «+» — был, «н» — отсутствовал. Все даты — за 2025 год. Лист «Песни» — исполненный репертуар по воскресеньям.": {
+    "en": "Add your preferences and clarifications for the spreadsheet import. For example: “+” means present, “a” means absent. All dates are in 2025. The “Songs” sheet lists the repertoire performed on Sundays.",
+    "de": "Ergänzen Sie Wünsche und Hinweise zum Tabellenimport. Zum Beispiel: „+“ bedeutet anwesend, „a“ bedeutet abwesend. Alle Termine sind aus dem Jahr 2025. Das Blatt „Lieder“ enthält das sonntags aufgeführte Repertoire."
+  },
+  "Один запрос уже обрабатывается. Новый можно отправить после получения ответа.": {
+    "en": "A request is already being processed. You can send another after receiving a response.",
+    "de": "Eine Anfrage wird bereits bearbeitet. Sie können nach Erhalt einer Antwort eine neue senden."
+  },
+  "Подождите…": {
+    "en": "Please wait…",
+    "de": "Bitte warten…"
+  },
+  "Понятные данные появятся в кабинете.": {
+    "en": "Data that can be interpreted will appear in your workspace.",
+    "de": "Eindeutig zuordenbare Daten erscheinen in Ihrem Arbeitsbereich."
+  },
+  "Ответ появится в уведомлениях и на этой странице.": {
+    "en": "The response will appear in notifications and on this page.",
+    "de": "Die Antwort erscheint in den Benachrichtigungen und auf dieser Seite."
+  },
+  "Уведомление также придёт в привязанный Telegram.": {
+    "en": "A notification will also be sent to your linked Telegram account.",
+    "de": "Eine Benachrichtigung wird auch an Ihr verknüpftes Telegram-Konto gesendet."
+  },
+  "привяжите Telegram": {
+    "en": "link Telegram",
+    "de": "Telegram verknüpfen"
+  },
+  "Ваши запросы": {
+    "en": "Your requests",
+    "de": "Ihre Anfragen"
+  },
+  "После отправки здесь появится первый запрос.": {
+    "en": "Your first request will appear here after you submit it.",
+    "de": "Ihre erste Anfrage erscheint hier, sobald Sie sie absenden."
+  },
+  "Переписка по импорту": {
+    "en": "Import conversation",
+    "de": "Unterhaltung zum Import"
+  },
+  "Разбор таблиц": {
+    "en": "Spreadsheet analysis",
+    "de": "Tabellenauswertung"
+  },
+  "Всего добавлено": {
+    "en": "Total added",
+    "de": "Insgesamt hinzugefügt"
+  },
+  "Ваш запрос обрабатывается": {
+    "en": "Your request is being processed",
+    "de": "Ihre Anfrage wird bearbeitet"
+  },
+  "Запрос в очереди. Файлы сохранены.": {
+    "en": "Your request is queued. The files have been saved.",
+    "de": "Ihre Anfrage ist in der Warteschlange. Die Dateien wurden gespeichert."
+  },
+  "Ответьте на вопросы агента": {
+    "en": "Answer the agent's questions",
+    "de": "Beantworten Sie die Fragen des Agenten"
+  },
+  "Например: 1. Нужная дата — 15.03.2025. 2. «н» означает пропуск. 3. Строки без даты пока пропустите.": {
+    "en": "For example: 1. The correct date is 15 March 2025. 2. “a” means absent. 3. Skip rows without a date for now.",
+    "de": "Zum Beispiel: 1. Das richtige Datum ist der 15.03.2025. 2. „a“ bedeutet abwesend. 3. Zeilen ohne Datum vorerst überspringen."
+  },
+  "Отправить ответ": {
+    "en": "Send reply",
+    "de": "Antwort senden"
+  },
+  "Импорт завершён. Данные доступны в выбранных разделах кабинета.": {
+    "en": "Import complete. The data is available in the selected sections of your workspace.",
+    "de": "Import abgeschlossen. Die Daten sind in den ausgewählten Bereichen Ihres Arbeitsbereichs verfügbar."
+  },
+  "Остановить этот запрос? Уже добавленные записи останутся в кабинете.": {
+    "en": "Stop this request? Records already added will remain in your workspace.",
+    "de": "Diese Anfrage stoppen? Bereits hinzugefügte Einträge bleiben in Ihrem Arbeitsbereich erhalten."
+  },
+  "Продолжить работу": {
+    "en": "Continue working",
+    "de": "Weiterarbeiten"
+  },
+  "Пояс устройства выбран. Нажмите «Сохранить».": {
+    "en": "Device time zone selected. Click “Save”.",
+    "de": "Zeitzone des Geräts ausgewählt. Klicken Sie auf „Speichern“."
+  },
+  "Часовой пояс": {
+    "en": "Time zone",
+    "de": "Zeitzone"
+  },
+  "На устройстве": {
+    "en": "On this device",
+    "de": "Auf diesem Gerät"
+  },
+  "Определить пояс устройства не удалось. Выберите часовой пояс вручную.": {
+    "en": "Could not detect the device's time zone. Choose a time zone manually.",
+    "de": "Die Zeitzone des Geräts konnte nicht erkannt werden. Wählen Sie eine Zeitzone manuell."
+  }
+}

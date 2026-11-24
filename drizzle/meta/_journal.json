@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795268778963,
+      "tag": "0000_graceful_wasp",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795306392555,
+      "tag": "0001_song_dictionaries",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795385464653,
+      "tag": "0002_singing_dictionaries",
+      "breakpoints": true
+    }
+  ]
+}

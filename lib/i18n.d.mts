@@ -1,0 +1,15 @@
+export type Language='ru'|'en'|'de';
+export const messages:Record<string,{en:string;de:string}>;
+export const LANGUAGES:Language[];
+export function validLanguage(value:unknown):value is Language;
+export function getLanguage():Language;
+export function setLanguage(value:string):void;
+export function setLocaleResolver(fn:()=>Language):void;
+export function uiLocale():string;
+export function deviceLanguage(languages?:readonly string[]):Language;
+export function subscribeLanguage(fn:()=>void):()=>void;
+export function tr(source:string,params?:readonly unknown[],selected?:Language):string;
+export function translated<T>(value:T):T;
+export function voiceLabel(value:string):string;
+export function eventLabel(event:any):string;
+export function canonicalVoice(value:string):string;

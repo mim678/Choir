@@ -1,0 +1,1718 @@
+{
+  "Хранилище пока недоступно": {
+    "en": "Storage is currently unavailable",
+    "de": "Der Speicher ist derzeit nicht verfügbar"
+  },
+  "Недопустимый источник запроса": {
+    "en": "Invalid request origin",
+    "de": "Ungültiger Ursprung der Anfrage"
+  },
+  "Ссылка недействительна": {
+    "en": "Invalid link",
+    "de": "Ungültiger Link"
+  },
+  "Ссылка отключена или заменена": {
+    "en": "This link has been disabled or replaced",
+    "de": "Dieser Link wurde deaktiviert oder ersetzt"
+  },
+  "Войдите в кабинет дирижёра": {
+    "en": "Sign in to the conductor's workspace",
+    "de": "Melden Sie sich im Arbeitsbereich des Chorleiters an"
+  },
+  "Аккаунт изменился. Обновите страницу.": {
+    "en": "The account has changed. Refresh the page.",
+    "de": "Das Konto hat sich geändert. Laden Sie die Seite neu."
+  },
+  "Лимит: 30 коллективов на дирижёра": {
+    "en": "Limit: 30 groups per conductor",
+    "de": "Limit: 30 Gruppen pro Chorleiter"
+  },
+  "Приглашение недействительно": {
+    "en": "Invalid invitation",
+    "de": "Ungültige Einladung"
+  },
+  "Приглашение отозвано": {
+    "en": "Invitation revoked",
+    "de": "Einladung widerrufen"
+  },
+  "Лимит помощников": {
+    "en": "Assistant limit reached",
+    "de": "Maximale Anzahl an Assistenten erreicht"
+  },
+  "Данные изменились. Повторите вступление.": {
+    "en": "The data has changed. Try joining again.",
+    "de": "Die Daten haben sich geändert. Versuchen Sie erneut beizutreten."
+  },
+  "Коллектив не найден": {
+    "en": "Group not found",
+    "de": "Gruppe nicht gefunden"
+  },
+  "Нет доступа к коллективу": {
+    "en": "No access to this group",
+    "de": "Kein Zugriff auf diese Gruppe"
+  },
+  "Нет доступа к статистике": {
+    "en": "No access to statistics",
+    "de": "Kein Zugriff auf die Statistik"
+  },
+  "Не найдено": {
+    "en": "Not found",
+    "de": "Nicht gefunden"
+  },
+  "Нет права редактирования этого раздела. Обратитесь к владельцу хора.": {
+    "en": "You do not have permission to edit this section. Contact the choir owner.",
+    "de": "Sie haben keine Berechtigung, diesen Bereich zu bearbeiten. Wenden Sie sich an den Inhaber des Chores."
+  },
+  "Данные обновились. Повторите действие.": {
+    "en": "The data has been updated. Please try again.",
+    "de": "Die Daten wurden aktualisiert. Wiederholen Sie den Vorgang."
+  },
+  "Некорректный JSON": {
+    "en": "Invalid JSON",
+    "de": "Ungültiges JSON"
+  },
+  "Не удалось выполнить запрос. Попробуйте ещё раз.": {
+    "en": "Could not complete the request. Please try again.",
+    "de": "Die Anfrage konnte nicht ausgeführt werden. Bitte versuchen Sie es erneut."
+  },
+  "Начало периода позже конца": {
+    "en": "The start of the period is after the end",
+    "de": "Der Beginn des Zeitraums liegt nach dem Ende"
+  },
+  "План": {
+    "en": "Planned",
+    "de": "Geplant"
+  },
+  "О": {
+    "en": "L",
+    "de": "V"
+  },
+  "Н": {
+    "en": "A",
+    "de": "F"
+  },
+  "ОСВ": {
+    "en": "EXC",
+    "de": "ENT"
+  },
+  "ОТМ": {
+    "en": "CANC",
+    "de": "ABG"
+  },
+  "Неизвестный отчёт": {
+    "en": "Unknown report",
+    "de": "Unbekannter Bericht"
+  },
+  "Нет доступа к разделу": {
+    "en": "No access to this section",
+    "de": "Kein Zugriff auf diesen Bereich"
+  },
+  "Нет записей": {
+    "en": "No records",
+    "de": "Keine Einträge"
+  },
+  "Итоги посещаемости": {
+    "en": "Attendance totals",
+    "de": "Anwesenheitsauswertung"
+  },
+  "Значение": {
+    "en": "Value",
+    "de": "Wert"
+  },
+  "Отменено встреч": {
+    "en": "Cancelled events",
+    "de": "Abgesagte Termine"
+  },
+  "Участников с отметками": {
+    "en": "Members with records",
+    "de": "Mitglieder mit Einträgen"
+  },
+  "Присутствий": {
+    "en": "Attendances",
+    "de": "Anwesenheiten"
+  },
+  "Пропусков": {
+    "en": "Absences",
+    "de": "Fehlzeiten"
+  },
+  "Не заполнено отметок": {
+    "en": "Missing attendance records",
+    "de": "Fehlende Anwesenheitseinträge"
+  },
+  "Освобождений": {
+    "en": "Excused absences",
+    "de": "Entschuldigte Abwesenheiten"
+  },
+  "В среднем": {
+    "en": "Average",
+    "de": "Durchschnitt"
+  },
+  "Опозданий": {
+    "en": "Late arrivals",
+    "de": "Verspätungen"
+  },
+  "Минут опоздания": {
+    "en": "Minutes late",
+    "de": "Minuten Verspätung"
+  },
+  "Итоги по участникам": {
+    "en": "Totals by member",
+    "de": "Auswertung nach Mitglied"
+  },
+  "Участник / партия": {
+    "en": "Member / voice part",
+    "de": "Mitglied / Stimmgruppe"
+  },
+  "Нет": {
+    "en": "No",
+    "de": "Nein"
+  },
+  "Опозд.": {
+    "en": "Late",
+    "de": "Versp."
+  },
+  "Мин.": {
+    "en": "Min.",
+    "de": "Min."
+  },
+  "Динамика по месяцам": {
+    "en": "Monthly trends",
+    "de": "Monatliche Entwicklung"
+  },
+  "Встреч": {
+    "en": "Events",
+    "de": "Termine"
+  },
+  "Итоги по партиям": {
+    "en": "Totals by voice part",
+    "de": "Auswertung nach Stimmgruppe"
+  },
+  "Не указана": {
+    "en": "Not specified",
+    "de": "Nicht angegeben"
+  },
+  "Опоздания по участникам": {
+    "en": "Late arrivals by member",
+    "de": "Verspätungen nach Mitglied"
+  },
+  "Количество / доля": {
+    "en": "Count / rate",
+    "de": "Anzahl / Quote"
+  },
+  "Минуты": {
+    "en": "Minutes",
+    "de": "Minuten"
+  },
+  "Даты и длительность": {
+    "en": "Dates and duration",
+    "de": "Termine und Dauer"
+  },
+  "не указано": {
+    "en": "not specified",
+    "de": "nicht angegeben"
+  },
+  "Сравнение календарных лет": {
+    "en": "Calendar year comparison",
+    "de": "Vergleich der Kalenderjahre"
+  },
+  "Сравнение периодов": {
+    "en": "Period comparison",
+    "de": "Vergleich der Zeiträume"
+  },
+  "Предыдущий период:": {
+    "en": "Previous period:",
+    "de": "Vorheriger Zeitraum:"
+  },
+  "Завершённых встреч": {
+    "en": "Completed events",
+    "de": "Abgeschlossene Termine"
+  },
+  "Нет отметки": {
+    "en": "No record",
+    "de": "Kein Eintrag"
+  },
+  "В выбранном периоде нет встреч и участников.": {
+    "en": "No events or members in the selected period.",
+    "de": "Keine Termine oder Mitglieder im ausgewählten Zeitraum."
+  },
+  "+ был · Н нет · О опоздал · ? нет отметки · — вне состава · ОСВ освобождён · ОТМ отмена · * вне итогов": {
+    "en": "+ present · A absent · L late · ? no record · — not a member · EXC excused · CANC cancelled · * excluded from totals",
+    "de": "+ anwesend · F fehlt · V verspätet · ? kein Eintrag · — nicht im Chor · ENT entschuldigt · ABG abgesagt · * nicht in Gesamtwerten"
+  },
+  "план": {
+    "en": "plan",
+    "de": "Plan"
+  },
+  "Нет дат": {
+    "en": "No dates",
+    "de": "Keine Termine"
+  },
+  "Даты и отмены": {
+    "en": "Dates and cancellations",
+    "de": "Termine und Absagen"
+  },
+  "Дата / время": {
+    "en": "Date / time",
+    "de": "Datum / Uhrzeit"
+  },
+  "Встреча / статус": {
+    "en": "Event / status",
+    "de": "Termin / Status"
+  },
+  "Был / нет / ?": {
+    "en": "Present / absent / ?",
+    "de": "Anwesend / fehlt / ?"
+  },
+  "Не в итогах": {
+    "en": "Excluded from totals",
+    "de": "Nicht in Gesamtwerten"
+  },
+  "Изменения состава": {
+    "en": "Membership changes",
+    "de": "Änderungen der Mitgliedschaft"
+  },
+  "С даты": {
+    "en": "From date",
+    "de": "Ab Datum"
+  },
+  "Статус / состав": {
+    "en": "Status / membership",
+    "de": "Status / Mitgliedschaft"
+  },
+  "Основание": {
+    "en": "Reason",
+    "de": "Grund"
+  },
+  "Испытательный": {
+    "en": "Probationary",
+    "de": "In der Probezeit"
+  },
+  "Основной": {
+    "en": "Regular",
+    "de": "Festes Mitglied"
+  },
+  "Репертуар": {
+    "en": "Repertoire",
+    "de": "Repertoire"
+  },
+  "Разучивал": {
+    "en": "Rehearsed",
+    "de": "Geprobt"
+  },
+  "Дирижировал": {
+    "en": "Conducted",
+    "de": "Dirigiert"
+  },
+  "Не участвовал": {
+    "en": "Did not participate",
+    "de": "Nicht teilgenommen"
+  },
+  "Исполнено": {
+    "en": "Performed",
+    "de": "Aufgeführt"
+  },
+  "Сохранённые названия и дирижёры": {
+    "en": "Saved titles and conductors",
+    "de": "Gespeicherte Titel und Chorleiter"
+  },
+  "Название произведения": {
+    "en": "Piece title",
+    "de": "Werktitel"
+  },
+  "Личный словарь репертуара": {
+    "en": "Personal repertoire dictionary",
+    "de": "Persönliches Repertoireverzeichnis"
+  },
+  "Убраны из списка": {
+    "en": "Removed from the list",
+    "de": "Aus der Liste entfernt"
+  },
+  "Песни не внесены": {
+    "en": "No songs entered",
+    "de": "Keine Lieder eingetragen"
+  },
+  "Последнее": {
+    "en": "Latest",
+    "de": "Zuletzt"
+  },
+  "Списки общего пения": {
+    "en": "Congregational singing lists",
+    "de": "Listen für den Gemeindegesang"
+  },
+  "Личный словарь общего пения": {
+    "en": "Personal congregational singing dictionary",
+    "de": "Persönliches Liederverzeichnis für den Gemeindegesang"
+  },
+  "Причина": {
+    "en": "Reason",
+    "de": "Grund"
+  },
+  "Статистика недоступна": {
+    "en": "Statistics unavailable",
+    "de": "Statistik nicht verfügbar"
+  },
+  "Встреча": {
+    "en": "Event",
+    "de": "Termin"
+  },
+  "Настройка": {
+    "en": "Setting",
+    "de": "Einstellung"
+  },
+  "Учёт опозданий": {
+    "en": "Late-arrival tracking",
+    "de": "Erfassung von Verspätungen"
+  },
+  "Включён": {
+    "en": "Enabled",
+    "de": "Aktiviert"
+  },
+  "Выключен": {
+    "en": "Disabled",
+    "de": "Deaktiviert"
+  },
+  "Публичная статистика": {
+    "en": "Public statistics",
+    "de": "Öffentliche Statistik"
+  },
+  "Включена": {
+    "en": "Enabled",
+    "de": "Aktiviert"
+  },
+  "Выключена": {
+    "en": "Disabled",
+    "de": "Deaktiviert"
+  },
+  "Показывать имена публично": {
+    "en": "Show names publicly",
+    "de": "Namen öffentlich anzeigen"
+  },
+  "Да": {
+    "en": "Yes",
+    "de": "Ja"
+  },
+  "Расписание действует с": {
+    "en": "Schedule effective from",
+    "de": "Probenplan gültig ab"
+  },
+  "Дни недели": {
+    "en": "Weekdays",
+    "de": "Wochentage"
+  },
+  "Помощники и права": {
+    "en": "Assistants and permissions",
+    "de": "Assistenten und Berechtigungen"
+  },
+  "Права по разделам": {
+    "en": "Permissions by section",
+    "de": "Berechtigungen nach Bereich"
+  },
+  "нет доступа": {
+    "en": "no access",
+    "de": "kein Zugriff"
+  },
+  "просмотр": {
+    "en": "view",
+    "de": "ansehen"
+  },
+  "редактирование": {
+    "en": "edit",
+    "de": "bearbeiten"
+  },
+  "Прежний полный доступ": {
+    "en": "Previous full access",
+    "de": "Bisheriger Vollzugriff"
+  },
+  "Журнал действий": {
+    "en": "Activity log",
+    "de": "Aktivitätsprotokoll"
+  },
+  "Время UTC": {
+    "en": "UTC time",
+    "de": "UTC-Zeit"
+  },
+  "Пользователь": {
+    "en": "User",
+    "de": "Benutzer"
+  },
+  "Операция": {
+    "en": "Operation",
+    "de": "Vorgang"
+  },
+  "Не удалось загрузить шрифт PDF. Проверьте соединение.": {
+    "en": "Could not load the PDF font. Check your connection.",
+    "de": "Die PDF-Schriftart konnte nicht geladen werden. Prüfen Sie Ihre Verbindung."
+  },
+  "Отменено": {
+    "en": "Cancelled",
+    "de": "Abgesagt"
+  },
+  "Хор не пел": {
+    "en": "Choir did not sing",
+    "de": "Chor hat nicht gesungen"
+  },
+  "До 5 мин.": {
+    "en": "Up to 5 min.",
+    "de": "Bis 5 Min."
+  },
+  "6–15 мин.": {
+    "en": "6–15 min.",
+    "de": "6–15 Min."
+  },
+  "16–30 мин.": {
+    "en": "16–30 min.",
+    "de": "16–30 Min."
+  },
+  "Больше 30 мин.": {
+    "en": "Over 30 min.",
+    "de": "Über 30 Min."
+  },
+  "Без времени": {
+    "en": "No duration",
+    "de": "Ohne Zeitangabe"
+  },
+  "Некорректный идентификатор строки": {
+    "en": "Invalid row ID",
+    "de": "Ungültige Zeilen-ID"
+  },
+  "Не более 100 песен за служение": {
+    "en": "No more than 100 songs per service",
+    "de": "Höchstens 100 Lieder pro Gottesdienst"
+  },
+  "Повторный идентификатор строки": {
+    "en": "Duplicate row ID",
+    "de": "Doppelte Zeilen-ID"
+  },
+  "Такого номера нет в первом томе. Проверьте номер или введите название песни.": {
+    "en": "This number does not exist in Volume 1. Check the number or enter the song title.",
+    "de": "Diese Nummer gibt es in Band 1 nicht. Prüfen Sie die Nummer oder geben Sie den Liedtitel ein."
+  },
+  "Некорректный календарь общего пения": {
+    "en": "Invalid congregational singing calendar",
+    "de": "Ungültiger Kalender für den Gemeindegesang"
+  },
+  "Некорректный список общего пения": {
+    "en": "Invalid congregational singing list",
+    "de": "Ungültige Liste für den Gemeindegesang"
+  },
+  "Повторное имя в списке": {
+    "en": "Duplicate name in the list",
+    "de": "Doppelter Name in der Liste"
+  },
+  "Повторное служение общего пения": {
+    "en": "Duplicate congregational singing service",
+    "de": "Doppelter Gottesdienst im Gemeindegesang"
+  },
+  "Это служение удалено на другом устройстве. Выберите дату заново.": {
+    "en": "This service was deleted on another device. Select the date again.",
+    "de": "Dieser Gottesdienst wurde auf einem anderen Gerät gelöscht. Wählen Sie das Datum erneut."
+  },
+  "Обновите страницу, чтобы редактировать служения.": {
+    "en": "Refresh the page to edit services.",
+    "de": "Laden Sie die Seite neu, um Gottesdienste zu bearbeiten."
+  },
+  "Дата служения не совпадает": {
+    "en": "The service date does not match",
+    "de": "Das Datum des Gottesdienstes stimmt nicht überein"
+  },
+  "Это служение изменено на другом устройстве. Откройте его заново.": {
+    "en": "This service was changed on another device. Open it again.",
+    "de": "Dieser Gottesdienst wurde auf einem anderen Gerät geändert. Öffnen Sie ihn erneut."
+  },
+  "Список регентов или пианистов изменился. Выберите имя заново.": {
+    "en": "The list of song leaders or pianists has changed. Select the name again.",
+    "de": "Die Liste der Vorsänger oder Pianisten hat sich geändert. Wählen Sie den Namen erneut."
+  },
+  "Достигнут лимит служений": {
+    "en": "Service limit reached",
+    "de": "Maximale Anzahl an Gottesdiensten erreicht"
+  },
+  "Это служение уже удалено. Выберите дату заново.": {
+    "en": "This service has already been deleted. Select the date again.",
+    "de": "Dieser Gottesdienst wurde bereits gelöscht. Wählen Sie das Datum erneut."
+  },
+  "Это служение изменено на другом устройстве. Откройте его заново перед удалением.": {
+    "en": "This service was changed on another device. Open it again before deleting it.",
+    "de": "Dieser Gottesdienst wurde auf einem anderen Gerät geändert. Öffnen Sie ihn vor dem Löschen erneut."
+  },
+  "Выберите регентов или пианистов": {
+    "en": "Select song leaders or pianists",
+    "de": "Wählen Sie Vorsänger oder Pianisten"
+  },
+  "Настройки общего пения изменены. Повторите действие.": {
+    "en": "Congregational singing settings have changed. Please try again.",
+    "de": "Die Einstellungen für den Gemeindegesang haben sich geändert. Wiederholen Sie den Vorgang."
+  },
+  "Не более 500 имён в списке": {
+    "en": "No more than 500 names in the list",
+    "de": "Höchstens 500 Namen in der Liste"
+  },
+  "Это имя уже есть в списке": {
+    "en": "This name is already in the list",
+    "de": "Dieser Name steht bereits in der Liste"
+  },
+  "Имя уже удалено": {
+    "en": "This name has already been removed",
+    "de": "Dieser Name wurde bereits entfernt"
+  },
+  "Неизвестная операция общего пения": {
+    "en": "Unknown congregational singing operation",
+    "de": "Unbekannter Vorgang für den Gemeindegesang"
+  },
+  "Некорректный период сверки": {
+    "en": "Invalid reconciliation period",
+    "de": "Ungültiger Abgleichszeitraum"
+  },
+  "Нет подтверждённого посещения": {
+    "en": "No confirmed attendance",
+    "de": "Keine bestätigte Anwesenheit"
+  },
+  "Недостаточно данных о длительном отсутствии": {
+    "en": "Insufficient data about prolonged absence",
+    "de": "Unzureichende Daten zur längeren Abwesenheit"
+  },
+  "После предполагаемого выбытия есть ручное изменение состава": {
+    "en": "A manual membership change exists after the assumed departure date",
+    "de": "Nach dem vermuteten Austrittsdatum gibt es eine manuelle Änderung der Mitgliedschaft"
+  },
+  "Коррекция меняет подтверждённое посещение:": {
+    "en": "The correction changes confirmed attendance:",
+    "de": "Die Korrektur verändert eine bestätigte Anwesenheit:"
+  },
+  "Не сохранён статус выбытия": {
+    "en": "Departure status was not saved",
+    "de": "Der Austrittsstatus wurde nicht gespeichert"
+  },
+  "Проверьте текст: поле обязательно, максимум": {
+    "en": "Check the text: this field is required, maximum",
+    "de": "Prüfen Sie den Text: Dieses Feld ist erforderlich, höchstens"
+  },
+  "символов.": {
+    "en": "characters.",
+    "de": "Zeichen."
+  },
+  "Некорректная дата": {
+    "en": "Invalid date",
+    "de": "Ungültiges Datum"
+  },
+  "Недопустимое значение": {
+    "en": "Invalid value",
+    "de": "Ungültiger Wert"
+  },
+  "Неизвестный часовой пояс": {
+    "en": "Unknown time zone",
+    "de": "Unbekannte Zeitzone"
+  },
+  "Выберите период до двух лет": {
+    "en": "Select a period of up to two years",
+    "de": "Wählen Sie einen Zeitraum von höchstens zwei Jahren"
+  },
+  "Встреча удалена": {
+    "en": "Event deleted",
+    "de": "Termin gelöscht"
+  },
+  "Встреча не найдена": {
+    "en": "Event not found",
+    "de": "Termin nicht gefunden"
+  },
+  "Участник не найден": {
+    "en": "Member not found",
+    "de": "Mitglied nicht gefunden"
+  },
+  "Укажите время": {
+    "en": "Enter the time",
+    "de": "Geben Sie die Uhrzeit an"
+  },
+  "Не указан идентификатор операции": {
+    "en": "Operation ID is missing",
+    "de": "Vorgangs-ID fehlt"
+  },
+  "Дирижёр уже изменён или удалён. Обновите список.": {
+    "en": "This conductor has already been changed or removed. Refresh the list.",
+    "de": "Dieser Chorleiter wurde bereits geändert oder entfernt. Aktualisieren Sie die Liste."
+  },
+  "Добавляйте одного дирижёра, не более 500 имён": {
+    "en": "Add one conductor at a time, up to 500 names",
+    "de": "Fügen Sie jeweils einen Chorleiter hinzu, insgesamt höchstens 500 Namen"
+  },
+  "Этот дирижёр уже есть в списке": {
+    "en": "This conductor is already in the list",
+    "de": "Dieser Chorleiter steht bereits in der Liste"
+  },
+  "Сократите имя: список дирижёров у произведения превысит 200 символов.": {
+    "en": "Shorten the name: the conductor list for this piece would exceed 200 characters.",
+    "de": "Kürzen Sie den Namen: Die Chorleiterliste für dieses Werk würde 200 Zeichen überschreiten."
+  },
+  "Выберите один или два дня спевок": {
+    "en": "Select one or two rehearsal days",
+    "de": "Wählen Sie einen oder zwei Probentage"
+  },
+  "Выберите разные дни недели": {
+    "en": "Select different weekdays",
+    "de": "Wählen Sie unterschiedliche Wochentage"
+  },
+  "Расписание меняется с сегодняшнего дня или будущей даты": {
+    "en": "Schedule changes must start today or on a future date",
+    "de": "Änderungen des Probenplans müssen ab heute oder einem zukünftigen Datum gelten"
+  },
+  "Некорректный или занятый идентификатор встречи": {
+    "en": "Invalid or already used event ID",
+    "de": "Ungültige oder bereits verwendete Termin-ID"
+  },
+  "Будущую спевку пока нельзя завершить": {
+    "en": "A future rehearsal cannot be completed yet",
+    "de": "Eine zukünftige Probe kann noch nicht abgeschlossen werden"
+  },
+  "Встреча удалена или недоступна. Откройте календарь заново.": {
+    "en": "The event has been deleted or is unavailable. Open the calendar again.",
+    "de": "Der Termin wurde gelöscht oder ist nicht verfügbar. Öffnen Sie den Kalender erneut."
+  },
+  "У встречи есть репертуар. Для удаления нужно право редактирования репертуара.": {
+    "en": "This event has repertoire. You need permission to edit repertoire to delete it.",
+    "de": "Dieser Termin hat Repertoireeinträge. Zum Löschen benötigen Sie die Berechtigung, das Repertoire zu bearbeiten."
+  },
+  "Встреча или её отметки изменены на другом устройстве. Откройте встречу заново перед удалением.": {
+    "en": "The event or its attendance records were changed on another device. Open the event again before deleting it.",
+    "de": "Der Termin oder seine Anwesenheitseinträge wurden auf einem anderen Gerät geändert. Öffnen Sie den Termin vor dem Löschen erneut."
+  },
+  "Спевка отменена. Сначала восстановите её.": {
+    "en": "This rehearsal is cancelled. Restore it first.",
+    "de": "Diese Probe ist abgesagt. Stellen Sie sie zuerst wieder her."
+  },
+  "Отмечать посещаемость можно в день спевки или позже": {
+    "en": "Attendance can be recorded on the rehearsal day or later",
+    "de": "Anwesenheit kann am Probentag oder später erfasst werden"
+  },
+  "Некорректный список отметок": {
+    "en": "Invalid list of attendance records",
+    "de": "Ungültige Liste von Anwesenheitseinträgen"
+  },
+  "Участник на паузе или выбыл. Верните его через «Состав» с датой возвращения.": {
+    "en": "This member is on a break or has left. Reinstate them under “Members” with their return date.",
+    "de": "Dieses Mitglied pausiert oder ist ausgeschieden. Nehmen Sie es unter „Mitglieder“ mit dem Rückkehrdatum wieder auf."
+  },
+  "Участник не входит в состав на эту дату. Проверьте историю статусов.": {
+    "en": "This person is not a member on this date. Check their status history.",
+    "de": "Diese Person gehört an diesem Datum nicht zum Chor. Prüfen Sie den Statusverlauf."
+  },
+  "Отметка уже изменена на другом устройстве. Обновите данные и повторите.": {
+    "en": "This record was already changed on another device. Refresh the data and try again.",
+    "de": "Dieser Eintrag wurde bereits auf einem anderen Gerät geändert. Aktualisieren Sie die Daten und versuchen Sie es erneut."
+  },
+  "Некорректная отметка": {
+    "en": "Invalid attendance record",
+    "de": "Ungültiger Anwesenheitseintrag"
+  },
+  "Учёт опозданий выключен": {
+    "en": "Late-arrival tracking is disabled",
+    "de": "Die Erfassung von Verspätungen ist deaktiviert"
+  },
+  "Укажите минуты от 0 до 1440": {
+    "en": "Enter minutes from 0 to 1440",
+    "de": "Geben Sie eine Minutenzahl von 0 bis 1440 ein"
+  },
+  "Проверьте права разделов": {
+    "en": "Check section permissions",
+    "de": "Prüfen Sie die Berechtigungen der Bereiche"
+  },
+  "Помощник не найден": {
+    "en": "Assistant not found",
+    "de": "Assistent nicht gefunden"
+  },
+  "Импорт возможен только в пустой коллектив. Создайте отдельный хор.": {
+    "en": "Import is only available for an empty group. Create a separate choir.",
+    "de": "Ein Import ist nur in eine leere Gruppe möglich. Erstellen Sie einen separaten Chor."
+  },
+  "Неизвестная операция": {
+    "en": "Unknown operation",
+    "de": "Unbekannter Vorgang"
+  },
+  "Достигнут размер архива коллектива. Экспортируйте данные и обратитесь к администратору.": {
+    "en": "The group's archive size limit has been reached. Export the data and contact the administrator.",
+    "de": "Das Größenlimit des Gruppenarchivs wurde erreicht. Exportieren Sie die Daten und wenden Sie sich an den Administrator."
+  },
+  "Нужен файл импорта choir-import-v1": {
+    "en": "A choir-import-v1 import file is required",
+    "de": "Eine Importdatei im Format choir-import-v1 ist erforderlich"
+  },
+  "Слишком большой импорт": {
+    "en": "Import is too large",
+    "de": "Import ist zu groß"
+  },
+  "Повторный идентификатор участника": {
+    "en": "Duplicate member ID",
+    "de": "Doppelte Mitglieds-ID"
+  },
+  "Нет истории участия": {
+    "en": "No membership history",
+    "de": "Kein Mitgliedschaftsverlauf vorhanden"
+  },
+  "Повторный идентификатор события": {
+    "en": "Duplicate event ID",
+    "de": "Doppelte Termin-ID"
+  },
+  "Отметки неизвестного события": {
+    "en": "Attendance records for an unknown event",
+    "de": "Anwesenheitseinträge für einen unbekannten Termin"
+  },
+  "Отметки неизвестного участника": {
+    "en": "Attendance records for an unknown member",
+    "de": "Anwesenheitseinträge für ein unbekanntes Mitglied"
+  },
+  "Некорректное опоздание": {
+    "en": "Invalid late arrival",
+    "de": "Ungültige Verspätung"
+  },
+  "Некорректный список названий": {
+    "en": "Invalid title list",
+    "de": "Ungültige Titelliste"
+  },
+  "Некорректный список дирижёров": {
+    "en": "Invalid conductor list",
+    "de": "Ungültige Chorleiterliste"
+  },
+  "Нужны две разные существующие записи": {
+    "en": "Two different existing records are required",
+    "de": "Es sind zwei unterschiedliche bestehende Einträge erforderlich"
+  },
+  "Партии различаются: требуется ручная проверка": {
+    "en": "Voice parts differ: manual review required",
+    "de": "Die Stimmgruppen unterscheiden sich: manuelle Prüfung erforderlich"
+  },
+  "Нет начала участия в новой записи": {
+    "en": "The new record has no membership start date",
+    "de": "Im neuen Eintrag fehlt das Eintrittsdatum"
+  },
+  "Конфликт ручной истории состава": {
+    "en": "Conflict in manual membership history",
+    "de": "Konflikt im manuell erfassten Mitgliedschaftsverlauf"
+  },
+  "Пересекающиеся отметки:": {
+    "en": "Overlapping attendance records:",
+    "de": "Überschneidende Anwesenheitseinträge:"
+  },
+  "Отметка вне последовательных периодов:": {
+    "en": "Attendance record outside consecutive periods:",
+    "de": "Anwesenheitseintrag außerhalb aufeinanderfolgender Zeiträume:"
+  },
+  "Некорректный порог паузы": {
+    "en": "Invalid break threshold",
+    "de": "Ungültiger Schwellenwert für eine Pause"
+  },
+  "Начало известных отметок из таблицы": {
+    "en": "Start of known attendance records from the spreadsheet",
+    "de": "Beginn der bekannten Anwesenheitseinträge aus der Tabelle"
+  },
+  "Дата вступления отличается от первой отметки; сохранена ручная история": {
+    "en": "The joining date differs from the first record; manual history has been preserved",
+    "de": "Das Eintrittsdatum weicht vom ersten Eintrag ab; der manuelle Verlauf wurde beibehalten"
+  },
+  "Внутри интервала есть ручное изменение статуса": {
+    "en": "There is a manual status change within this period",
+    "de": "Innerhalb dieses Zeitraums gibt es eine manuelle Statusänderung"
+  },
+  "По истории отметок: {0} спевок без отметок, {1} дней с последней отметки.": {
+    "en": "Based on attendance history: {0} rehearsals without records, {1} days since the last record.",
+    "de": "Laut Anwesenheitsverlauf: {0} Proben ohne Eintrag, {1} Tage seit dem letzten Eintrag."
+  },
+  "Возвращение по первой отметке после длительного перерыва.": {
+    "en": "Return inferred from the first record after a long break.",
+    "de": "Rückkehr aus dem ersten Eintrag nach einer längeren Pause abgeleitet."
+  },
+  "Пауза меняет существующую отметку:": {
+    "en": "The break changes an existing attendance record:",
+    "de": "Die Pause verändert einen bestehenden Anwesenheitseintrag:"
+  },
+  "Недопустимый идентификатор": {
+    "en": "Invalid ID",
+    "de": "Ungültige ID"
+  },
+  "Названия уже изменены на другом устройстве. Закройте форму и выберите произведение заново.": {
+    "en": "Titles have already been changed on another device. Close the form and select the piece again.",
+    "de": "Die Titel wurden bereits auf einem anderen Gerät geändert. Schließen Sie das Formular und wählen Sie das Werk erneut."
+  },
+  "Произведение уже переименовано. Закройте форму и обновите список.": {
+    "en": "This piece has already been renamed. Close the form and refresh the list.",
+    "de": "Dieses Werk wurde bereits umbenannt. Schließen Sie das Formular und aktualisieren Sie die Liste."
+  },
+  "Не более 10000 сохранённых названий": {
+    "en": "No more than 10,000 saved titles",
+    "de": "Höchstens 10.000 gespeicherte Titel"
+  },
+  "Некорректная встреча": {
+    "en": "Invalid event",
+    "de": "Ungültiger Termin"
+  },
+  "Выберите собрание или спевку": {
+    "en": "Select a service or rehearsal",
+    "de": "Wählen Sie einen Gottesdienst oder eine Probe"
+  },
+  "Укажите участие хора": {
+    "en": "Specify whether the choir participated",
+    "de": "Geben Sie an, ob der Chor teilgenommen hat"
+  },
+  "Не более 100 произведений на встречу": {
+    "en": "No more than 100 pieces per event",
+    "de": "Höchstens 100 Werke pro Termin"
+  },
+  "Некорректное произведение": {
+    "en": "Invalid piece",
+    "de": "Ungültiges Werk"
+  },
+  "Повторное произведение": {
+    "en": "Duplicate piece",
+    "de": "Doppeltes Werk"
+  },
+  "Нужен архив choir-repertoire-v1": {
+    "en": "A choir-repertoire-v1 archive is required",
+    "de": "Ein Archiv im Format choir-repertoire-v1 ist erforderlich"
+  },
+  "Повторная встреча": {
+    "en": "Duplicate event",
+    "de": "Doppelter Termin"
+  },
+  "Некорректный источник": {
+    "en": "Invalid source",
+    "de": "Ungültige Quelle"
+  },
+  "Эта таблица уже перенесена": {
+    "en": "This spreadsheet has already been imported",
+    "de": "Diese Tabelle wurde bereits importiert"
+  },
+  "Встречи из архива уже существуют": {
+    "en": "Events from the archive already exist",
+    "de": "Termine aus dem Archiv sind bereits vorhanden"
+  },
+  "Репертуар этой встречи изменён на другом устройстве. Откройте встречу заново.": {
+    "en": "This event's repertoire was changed on another device. Open the event again.",
+    "de": "Das Repertoire dieses Termins wurde auf einem anderen Gerät geändert. Öffnen Sie den Termin erneut."
+  },
+  "Встреча изменена на другом устройстве. Откройте её заново.": {
+    "en": "This event was changed on another device. Open it again.",
+    "de": "Dieser Termin wurde auf einem anderen Gerät geändert. Öffnen Sie ihn erneut."
+  },
+  "Идентификаторы встречи не совпадают": {
+    "en": "Event IDs do not match",
+    "de": "Die Termin-IDs stimmen nicht überein"
+  },
+  "Встреча уже связана с другим репертуаром": {
+    "en": "This event is already linked to other repertoire",
+    "de": "Dieser Termin ist bereits mit anderem Repertoire verknüpft"
+  },
+  "Встреча была удалена. Создайте новую.": {
+    "en": "The event was deleted. Create a new one.",
+    "de": "Der Termin wurde gelöscht. Erstellen Sie einen neuen."
+  },
+  "Достигнут лимит встреч репертуара": {
+    "en": "Repertoire event limit reached",
+    "de": "Maximale Anzahl an Repertoireterminen erreicht"
+  },
+  "{0} (т.{1} №{2})": {
+    "en": "{0} (vol. {1} no. {2})",
+    "de": "{0} (Bd. {1} Nr. {2})"
+  },
+  "Не удалось проверить подписку уведомлений.": {
+    "en": "Could not verify the notification subscription.",
+    "de": "Das Benachrichtigungsabonnement konnte nicht überprüft werden."
+  },
+  "Войдите в аккаунт.": {
+    "en": "Sign in to your account.",
+    "de": "Melden Sie sich in Ihrem Konto an."
+  },
+  "Уже подключено 10 устройств.": {
+    "en": "10 devices are already connected.",
+    "de": "Es sind bereits 10 Geräte verbunden."
+  },
+  "Поддержка «Созвучия»": {
+    "en": "Sozvuchie Support",
+    "de": "Sozvuchie-Support"
+  },
+  "Вам ответили. Откройте чат поддержки.": {
+    "en": "You have a reply. Open the support chat.",
+    "de": "Sie haben eine Antwort erhalten. Öffnen Sie den Supportchat."
+  },
+  "Неоднозначное значение:": {
+    "en": "Ambiguous value:",
+    "de": "Mehrdeutiger Wert:"
+  },
+  "Уточните время встречи.": {
+    "en": "Please clarify the event time.",
+    "de": "Bitte präzisieren Sie die Uhrzeit des Termins."
+  },
+  "Некорректный ответ агента": {
+    "en": "Invalid agent response",
+    "de": "Ungültige Antwort des Agenten"
+  },
+  "Ответ агента не содержит раздел": {
+    "en": "The agent response does not contain the section",
+    "de": "Die Antwort des Agenten enthält den Bereich nicht"
+  },
+  "Слишком много записей в одном ответе": {
+    "en": "Too many records in one response",
+    "de": "Zu viele Einträge in einer Antwort"
+  },
+  "Некорректный вопрос агента": {
+    "en": "Invalid agent question",
+    "de": "Ungültige Frage des Agenten"
+  },
+  "В этот день несколько встреч. Укажите время или название конкретной встречи.": {
+    "en": "There are several events on this day. Specify the time or name of the event.",
+    "de": "An diesem Tag gibt es mehrere Termine. Geben Sie die Uhrzeit oder den Namen des betreffenden Termins an."
+  },
+  "Уточните встречу в этот день.": {
+    "en": "Please clarify which event on this day.",
+    "de": "Bitte geben Sie an, welcher Termin an diesem Tag gemeint ist."
+  },
+  "Есть встреча на эту дату без времени или названия. Это та же встреча или отдельная? Уточните в таблице/кабинете.": {
+    "en": "There is an event on this date without a time or name. Is it the same event or a separate one? Clarify this in the spreadsheet or workspace.",
+    "de": "An diesem Datum gibt es einen Termin ohne Uhrzeit oder Namen. Ist es derselbe Termin oder ein eigener? Präzisieren Sie dies in der Tabelle oder im Arbeitsbereich."
+  },
+  "Некорректная строка агента": {
+    "en": "Invalid agent row",
+    "de": "Ungültige Zeile des Agenten"
+  },
+  "Раздел «{0}» не выбран для импорта.": {
+    "en": "The “{0}” section was not selected for import.",
+    "de": "Der Bereich „{0}“ wurde nicht für den Import ausgewählt."
+  },
+  "Агент не указал существующую ячейку-источник. Строка не добавлена.": {
+    "en": "The agent did not specify an existing source cell. The row was not added.",
+    "de": "Der Agent hat keine vorhandene Quellzelle angegeben. Die Zeile wurde nicht hinzugefügt."
+  },
+  "Нужна фактическая дата в прошлом или сегодня, включая год.": {
+    "en": "An actual date in the past or today, including the year, is required.",
+    "de": "Es ist ein tatsächliches Datum in der Vergangenheit oder von heute einschließlich Jahr erforderlich."
+  },
+  "Формула меняет дату каждый день. Напишите фактическую дату исполнения в формате ДД.ММ.ГГГГ.": {
+    "en": "The formula changes the date every day. Enter the actual performance date in DD.MM.YYYY format.",
+    "de": "Die Formel ändert das Datum täglich. Geben Sie das tatsächliche Aufführungsdatum im Format TT.MM.JJJJ an."
+  },
+  "Имя совпадает с существующим хористом, но партия или личность неоднозначна. Уточните полное имя.": {
+    "en": "The name matches an existing choir member, but the voice part or identity is unclear. Please clarify the full name.",
+    "de": "Der Name stimmt mit einem bestehenden Chormitglied überein, aber Stimmgruppe oder Identität sind unklar. Bitte präzisieren Sie den vollständigen Namen."
+  },
+  "Ранняя история из таблицы": {
+    "en": "Earlier history from the spreadsheet",
+    "de": "Früherer Verlauf aus der Tabelle"
+  },
+  "Дополнена ранняя история участия: {0}, с {1}. Последующие статусы сохранены.": {
+    "en": "Earlier membership history added: {0}, from {1}. Later statuses were preserved.",
+    "de": "Früherer Mitgliedschaftsverlauf ergänzt: {0}, ab {1}. Spätere Status blieben erhalten."
+  },
+  "У «{0}» на эту дату уже записан другой статус участия. Проверьте историю состава вручную.": {
+    "en": "“{0}” already has a different membership status on this date. Review the membership history manually.",
+    "de": "Für „{0}“ ist an diesem Datum bereits ein anderer Mitgliedschaftsstatus eingetragen. Prüfen Sie den Mitgliedschaftsverlauf manuell."
+  },
+  "Достигнут лимит 500 хористов.": {
+    "en": "The limit of 500 choir members has been reached.",
+    "de": "Das Limit von 500 Chormitgliedern wurde erreicht."
+  },
+  "Импорт таблицы": {
+    "en": "Spreadsheet import",
+    "de": "Tabellenimport"
+  },
+  "Уточните отметку опоздания.": {
+    "en": "Please clarify the late-arrival record.",
+    "de": "Bitte präzisieren Sie den Verspätungseintrag."
+  },
+  "В таблице есть опоздание. Включите учёт опозданий в настройках и ответьте, что можно продолжить.": {
+    "en": "The spreadsheet contains a late arrival. Enable late-arrival tracking in settings and reply to confirm that processing can continue.",
+    "de": "Die Tabelle enthält eine Verspätung. Aktivieren Sie die Erfassung von Verspätungen in den Einstellungen und antworten Sie, dass die Bearbeitung fortgesetzt werden kann."
+  },
+  "Есть однофамильцы. Уточните имя и партию.": {
+    "en": "There are members with the same surname. Clarify the name and voice part.",
+    "de": "Es gibt Mitglieder mit gleichem Nachnamen. Präzisieren Sie den Namen und die Stimmgruppe."
+  },
+  "Хорист «{0}» не найден. Добавьте его в состав с датой начала участия, затем ответьте здесь.": {
+    "en": "Choir member “{0}” was not found. Add them to the member list with their joining date, then reply here.",
+    "de": "Das Chormitglied „{0}“ wurde nicht gefunden. Fügen Sie es mit dem Eintrittsdatum zur Mitgliederliste hinzu und antworten Sie dann hier."
+  },
+  "«{0}» не входит в состав на эту дату. Уточните историю участия в разделе «Состав», затем ответьте здесь.": {
+    "en": "“{0}” is not a member on this date. Clarify their membership history under “Members”, then reply here.",
+    "de": "„{0}“ gehört an diesem Datum nicht zum Chor. Präzisieren Sie den Mitgliedschaftsverlauf unter „Mitglieder“ und antworten Sie dann hier."
+  },
+  "Встреча была удалена. Импорт не восстанавливает удалённые встречи автоматически.": {
+    "en": "The event was deleted. Import does not automatically restore deleted events.",
+    "de": "Der Termin wurde gelöscht. Der Import stellt gelöschte Termine nicht automatisch wieder her."
+  },
+  "Встреча отменена. Уточните её статус в календаре.": {
+    "en": "The event is cancelled. Clarify its status in the calendar.",
+    "de": "Der Termin ist abgesagt. Prüfen Sie seinen Status im Kalender."
+  },
+  "У «{0}» уже стоит другая отметка на {1}. Существующая отметка сохранена; исправьте её вручную, если нужно.": {
+    "en": "“{0}” already has a different record for {1}. The existing record was preserved; correct it manually if needed.",
+    "de": "Für „{0}“ gibt es am {1} bereits einen anderen Eintrag. Der bestehende Eintrag wurde beibehalten; korrigieren Sie ihn bei Bedarf manuell."
+  },
+  "Достигнут лимит встреч.": {
+    "en": "Event limit reached.",
+    "de": "Die maximale Anzahl an Terminen wurde erreicht."
+  },
+  "Произведение уже записано на эту дату с другими данными дирижёра. Существующая запись сохранена.": {
+    "en": "This piece is already recorded on this date with different conductor details. The existing record was preserved.",
+    "de": "Dieses Werk ist an diesem Datum bereits mit anderen Chorleiterangaben eingetragen. Der bestehende Eintrag wurde beibehalten."
+  },
+  "Достигнут лимит встреч репертуара.": {
+    "en": "Repertoire event limit reached.",
+    "de": "Die maximale Anzahl an Repertoireterminen wurde erreicht."
+  },
+  "Номер песни не найден в первом томе. Укажите полное название и сборник.": {
+    "en": "The song number was not found in Volume 1. Specify the full title and songbook.",
+    "de": "Die Liednummer wurde in Band 1 nicht gefunden. Geben Sie den vollständigen Titel und das Liederbuch an."
+  },
+  "Служение общего пения было удалено. Автоматическое восстановление отключено.": {
+    "en": "The congregational singing service was deleted. Automatic restoration is disabled.",
+    "de": "Der Gottesdienst im Gemeindegesang wurde gelöscht. Die automatische Wiederherstellung ist deaktiviert."
+  },
+  "Песня уже есть, но регент или пианист отличается. Сохранена существующая запись.": {
+    "en": "This song already exists, but the song leader or pianist differs. The existing record was preserved.",
+    "de": "Dieses Lied ist bereits vorhanden, aber Vorsänger oder Pianist weichen ab. Der bestehende Eintrag wurde beibehalten."
+  },
+  "На это служение уже указан другой регент или пианист. Уточните, было ли второе служение.": {
+    "en": "A different song leader or pianist is already assigned to this service. Please clarify whether there was a second service.",
+    "de": "Für diesen Gottesdienst ist bereits ein anderer Vorsänger oder Pianist eingetragen. Bitte klären Sie, ob es einen zweiten Gottesdienst gab."
+  },
+  "Не более 100 песен на служение.": {
+    "en": "No more than 100 songs per service.",
+    "de": "Höchstens 100 Lieder pro Gottesdienst."
+  },
+  "Достигнут лимит служений.": {
+    "en": "Service limit reached.",
+    "de": "Die maximale Anzahl an Gottesdiensten wurde erreicht."
+  },
+  "Достигнут лимит имён общего пения.": {
+    "en": "Congregational singing name limit reached.",
+    "de": "Die maximale Anzahl an Namen für den Gemeindegesang wurde erreicht."
+  },
+  "Достигнут размер архива хора. Данные этого ответа не записаны.": {
+    "en": "The choir's archive size limit has been reached. Data from this response was not saved.",
+    "de": "Das Größenlimit des Chorarchivs wurde erreicht. Die Daten dieser Antwort wurden nicht gespeichert."
+  },
+  "Добавлено:": {
+    "en": "Added:",
+    "de": "Hinzugefügt:"
+  },
+  "Новых записей не добавлено.": {
+    "en": "No new records were added.",
+    "de": "Es wurden keine neuen Einträge hinzugefügt."
+  },
+  "Уже существующие записи и повторы пропущены: {0}.": {
+    "en": "Existing records and duplicates skipped: {0}.",
+    "de": "Übersprungene bestehende und doppelte Einträge: {0}."
+  },
+  "Нужно уточнить:": {
+    "en": "Clarification needed:",
+    "de": "Klärung erforderlich:"
+  },
+  "Импорт завершён. Проверьте результат в выбранных разделах.": {
+    "en": "Import complete. Check the results in the selected sections.",
+    "de": "Import abgeschlossen. Prüfen Sie das Ergebnis in den ausgewählten Bereichen."
+  },
+  "Калининград": {
+    "en": "Kaliningrad",
+    "de": "Kaliningrad"
+  },
+  "Москва": {
+    "en": "Moscow",
+    "de": "Moskau"
+  },
+  "Самара": {
+    "en": "Samara",
+    "de": "Samara"
+  },
+  "Екатеринбург": {
+    "en": "Yekaterinburg",
+    "de": "Jekaterinburg"
+  },
+  "Омск": {
+    "en": "Omsk",
+    "de": "Omsk"
+  },
+  "Новосибирск": {
+    "en": "Novosibirsk",
+    "de": "Nowosibirsk"
+  },
+  "Красноярск": {
+    "en": "Krasnoyarsk",
+    "de": "Krasnojarsk"
+  },
+  "Иркутск": {
+    "en": "Irkutsk",
+    "de": "Irkutsk"
+  },
+  "Якутск": {
+    "en": "Yakutsk",
+    "de": "Jakutsk"
+  },
+  "Владивосток": {
+    "en": "Vladivostok",
+    "de": "Wladiwostok"
+  },
+  "Магадан": {
+    "en": "Magadan",
+    "de": "Magadan"
+  },
+  "Камчатка": {
+    "en": "Kamchatka",
+    "de": "Kamtschatka"
+  },
+  "Минск": {
+    "en": "Minsk",
+    "de": "Minsk"
+  },
+  "Киев": {
+    "en": "Kyiv",
+    "de": "Kyjiw"
+  },
+  "Алматы": {
+    "en": "Almaty",
+    "de": "Almaty"
+  },
+  "Ташкент": {
+    "en": "Tashkent",
+    "de": "Taschkent"
+  },
+  "Бишкек": {
+    "en": "Bishkek",
+    "de": "Bischkek"
+  },
+  "Тбилиси": {
+    "en": "Tbilisi",
+    "de": "Tiflis"
+  },
+  "Ереван": {
+    "en": "Yerevan",
+    "de": "Jerewan"
+  },
+  "Баку": {
+    "en": "Baku",
+    "de": "Baku"
+  },
+  "Берлин": {
+    "en": "Berlin",
+    "de": "Berlin"
+  },
+  "Лондон": {
+    "en": "London",
+    "de": "London"
+  },
+  "Нью-Йорк": {
+    "en": "New York",
+    "de": "New York"
+  },
+  "Всемирное время": {
+    "en": "Coordinated Universal Time",
+    "de": "Koordinierte Weltzeit"
+  },
+  "<p><a href=\"/auth/telegram/code?purpose=login&amp;return_to={0}\">Войти по коду из Telegram</a></p><p><a href=\"/auth/telegram/code?purpose=reset&amp;return_to={1}\">Забыли пароль?</a></p>": {
+    "en": "<p><a href=\"/auth/telegram/code?purpose=login&amp;return_to={0}\">Sign in with a Telegram code</a></p><p><a href=\"/auth/telegram/code?purpose=reset&amp;return_to={1}\">Forgot your password?</a></p>",
+    "de": "<p><a href=\"/auth/telegram/code?purpose=login&amp;return_to={0}\">Mit Telegram-Code anmelden</a></p><p><a href=\"/auth/telegram/code?purpose=reset&amp;return_to={1}\">Passwort vergessen?</a></p>"
+  },
+  "Недопустимый источник": {
+    "en": "Invalid origin",
+    "de": "Ungültiger Ursprung"
+  },
+  "Слишком много запросов. Подождите 10 минут.": {
+    "en": "Too many requests. Please wait 10 minutes.",
+    "de": "Zu viele Anfragen. Bitte warten Sie 10 Minuten."
+  },
+  "Слишком много попыток. Подождите 10 минут.": {
+    "en": "Too many attempts. Please wait 10 minutes.",
+    "de": "Zu viele Versuche. Bitte warten Sie 10 Minuten."
+  },
+  "Укажите почту и пароль от 10 до 200 символов.": {
+    "en": "Enter your email and a password of 10 to 200 characters.",
+    "de": "Geben Sie Ihre E-Mail-Adresse und ein Passwort mit 10 bis 200 Zeichen ein."
+  },
+  "Этот адрес уже зарегистрирован. Используйте вход.": {
+    "en": "This email address is already registered. Please sign in.",
+    "de": "Diese E-Mail-Adresse ist bereits registriert. Bitte melden Sie sich an."
+  },
+  "Этот адрес уже зарегистрирован.": {
+    "en": "This email address is already registered.",
+    "de": "Diese E-Mail-Adresse ist bereits registriert."
+  },
+  "Почта или пароль не совпадают.": {
+    "en": "Email or password does not match.",
+    "de": "E-Mail-Adresse oder Passwort stimmen nicht überein."
+  },
+  "Сборка отсутствует": {
+    "en": "Build unavailable",
+    "de": "Build nicht vorhanden"
+  },
+  "Войдите в аккаунт и обновите страницу.": {
+    "en": "Sign in to your account and refresh the page.",
+    "de": "Melden Sie sich in Ihrem Konto an und laden Sie die Seite neu."
+  },
+  "Слишком большой запрос": {
+    "en": "Request is too large",
+    "de": "Anfrage ist zu groß"
+  },
+  "Не удалось выполнить запрос": {
+    "en": "Could not complete the request",
+    "de": "Die Anfrage konnte nicht ausgeführt werden"
+  },
+  "Созвучие: порт": {
+    "en": "Sozvuchie: port",
+    "de": "Sozvuchie: Port"
+  },
+  "Файл": {
+    "en": "File",
+    "de": "Datei"
+  },
+  "Голосовое сообщение.ogg": {
+    "en": "Voice message.ogg",
+    "de": "Sprachnachricht.ogg"
+  },
+  "Аудио.mp3": {
+    "en": "Audio.mp3",
+    "de": "Audio.mp3"
+  },
+  "Видеосообщение.mp4": {
+    "en": "Video message.mp4",
+    "de": "Videonachricht.mp4"
+  },
+  "Видео.mp4": {
+    "en": "Video.mp4",
+    "de": "Video.mp4"
+  },
+  "Анимация.mp4": {
+    "en": "Animation.mp4",
+    "de": "Animation.mp4"
+  },
+  "Документ": {
+    "en": "Document",
+    "de": "Dokument"
+  },
+  "Фото.jpg": {
+    "en": "Photo.jpg",
+    "de": "Foto.jpg"
+  },
+  "Стикер.webm": {
+    "en": "Sticker.webm",
+    "de": "Sticker.webm"
+  },
+  "Стикер.webp": {
+    "en": "Sticker.webp",
+    "de": "Sticker.webp"
+  },
+  "Лимит вложений чата — 200 МБ. Обратитесь в поддержку текстом.": {
+    "en": "Chat attachment limit: 200 MB. Please contact support with a text message.",
+    "de": "Anhanglimit des Chats: 200 MB. Wenden Sie sich per Textnachricht an den Support."
+  },
+  "Хранилище вложений заполнено. Пока отправьте сообщение текстом.": {
+    "en": "Attachment storage is full. Please send a text message for now.",
+    "de": "Der Speicher für Anhänge ist voll. Senden Sie vorerst eine Textnachricht."
+  },
+  "Файл должен быть непустым и не больше 20 МБ.": {
+    "en": "The file must be non-empty and no larger than 20 MB.",
+    "de": "Die Datei muss Inhalt haben und darf höchstens 20 MB groß sein."
+  },
+  "Поддержка «Созвучия»\nАккаунт: {0}\nОтветьте на это сообщение (текстом, голосовым или файлом).": {
+    "en": "Sozvuchie Support\nAccount: {0}\nReply to this message with text, a voice message or a file.",
+    "de": "Sozvuchie-Support\nKonto: {0}\nAntworten Sie auf diese Nachricht mit Text, einer Sprachnachricht oder einer Datei."
+  },
+  "Файл недоступен этому аккаунту.": {
+    "en": "This file is not available to this account.",
+    "de": "Diese Datei ist für dieses Konto nicht verfügbar."
+  },
+  "Файл не найден.": {
+    "en": "File not found.",
+    "de": "Datei nicht gefunden."
+  },
+  "Метод недоступен.": {
+    "en": "Method unavailable.",
+    "de": "Methode nicht verfügbar."
+  },
+  "Поддержка временно недоступна.": {
+    "en": "Support is temporarily unavailable.",
+    "de": "Der Support ist vorübergehend nicht verfügbar."
+  },
+  "Не указан идентификатор файла.": {
+    "en": "No file ID specified.",
+    "de": "Es wurde keine Datei-ID angegeben."
+  },
+  "Этот идентификатор уже использован для другого файла.": {
+    "en": "This ID has already been used for another file.",
+    "de": "Diese ID wurde bereits für eine andere Datei verwendet."
+  },
+  "Отправьте уже прикреплённые файлы или удалите их.": {
+    "en": "Send or remove the files already attached.",
+    "de": "Senden oder entfernen Sie die bereits angehängten Dateien."
+  },
+  "Неверный формат запроса.": {
+    "en": "Invalid request format.",
+    "de": "Ungültiges Anfrageformat."
+  },
+  "Добавьте текст до 12 000 символов или до 5 файлов.": {
+    "en": "Add text of up to 12,000 characters or up to 5 files.",
+    "de": "Fügen Sie Text mit bis zu 12.000 Zeichen oder bis zu 5 Dateien hinzu."
+  },
+  "Неверный идентификатор сообщения.": {
+    "en": "Invalid message ID.",
+    "de": "Ungültige Nachrichten-ID."
+  },
+  "Это сообщение уже отправлено с другим содержимым.": {
+    "en": "This message has already been sent with different content.",
+    "de": "Diese Nachricht wurde bereits mit anderem Inhalt gesendet."
+  },
+  "Слишком много сообщений. Подождите минуту.": {
+    "en": "Too many messages. Please wait a minute.",
+    "de": "Zu viele Nachrichten. Bitte warten Sie eine Minute."
+  },
+  "Вложение не найдено. Прикрепите его заново.": {
+    "en": "Attachment not found. Please attach it again.",
+    "de": "Anhang nicht gefunden. Bitte hängen Sie ihn erneut an."
+  },
+  "{0}\nОбращение №{1}": {
+    "en": "{0}\nSupport request #{1}",
+    "de": "{0}\nSupportanfrage Nr. {1}"
+  },
+  "Вложения": {
+    "en": "Attachments",
+    "de": "Anhänge"
+  },
+  "Поддержка · обращение №{0}\n{1}": {
+    "en": "Support · request #{0}\n{1}",
+    "de": "Support · Anfrage Nr. {0}\n{1}"
+  },
+  "Неверный номер сообщения.": {
+    "en": "Invalid message number.",
+    "de": "Ungültige Nachrichtennummer."
+  },
+  "Не найдено.": {
+    "en": "Not found.",
+    "de": "Nicht gefunden."
+  },
+  "Не удалось выполнить запрос поддержки.": {
+    "en": "Could not complete the support request.",
+    "de": "Die Supportanfrage konnte nicht ausgeführt werden."
+  },
+  "Файл больше 20 МБ. Пришлите меньший файл или ссылку.": {
+    "en": "The file is larger than 20 MB. Send a smaller file or a link.",
+    "de": "Die Datei ist größer als 20 MB. Senden Sie eine kleinere Datei oder einen Link."
+  },
+  "Не удалось принять вложение. Пришлите файл до 20 МБ или ссылку.": {
+    "en": "Could not receive the attachment. Send a file up to 20 MB or a link.",
+    "de": "Der Anhang konnte nicht empfangen werden. Senden Sie eine Datei bis 20 MB oder einen Link."
+  },
+  "Такой тип сообщения не поддерживается. Ответьте текстом, фото, голосовым, видео или файлом.": {
+    "en": "This message type is not supported. Reply with text, a photo, voice message, video or file.",
+    "de": "Dieser Nachrichtentyp wird nicht unterstützt. Antworten Sie mit Text, Foto, Sprachnachricht, Video oder Datei."
+  },
+  "Ответ доставлен в чат «Созвучия».": {
+    "en": "Your reply has been delivered to the Sozvuchie chat.",
+    "de": "Ihre Antwort wurde im Sozvuchie-Chat zugestellt."
+  },
+  "Некорректный запрос": {
+    "en": "Invalid request",
+    "de": "Ungültige Anfrage"
+  },
+  "Проверьте текст поля.": {
+    "en": "Check the text in the field.",
+    "de": "Prüfen Sie den Text im Feld."
+  },
+  "Некорректный идентификатор запроса": {
+    "en": "Invalid request ID",
+    "de": "Ungültige Anfrage-ID"
+  },
+  "Таблица слишком сложная. Сохраните нужные листы отдельным XLSX.": {
+    "en": "The spreadsheet is too complex. Save the required sheets in a separate XLSX file.",
+    "de": "Die Tabelle ist zu komplex. Speichern Sie die benötigten Blätter in einer separaten XLSX-Datei."
+  },
+  "Обработка таблиц временно недоступна. Повторите загрузку позже.": {
+    "en": "Spreadsheet processing is temporarily unavailable. Try uploading again later.",
+    "de": "Die Tabellenverarbeitung ist vorübergehend nicht verfügbar. Versuchen Sie das Hochladen später erneut."
+  },
+  "Таблица содержит слишком много текста.": {
+    "en": "The spreadsheet contains too much text.",
+    "de": "Die Tabelle enthält zu viel Text."
+  },
+  "Не удалось прочитать файл таблицы.": {
+    "en": "Could not read the spreadsheet file.",
+    "de": "Die Tabellendatei konnte nicht gelesen werden."
+  },
+  "Импорт доступен только владельцу этого хора.": {
+    "en": "Import is only available to this choir's owner.",
+    "de": "Der Import steht nur dem Inhaber dieses Chores zur Verfügung."
+  },
+  "Запрос не найден.": {
+    "en": "Request not found.",
+    "de": "Anfrage nicht gefunden."
+  },
+  "Импорт: нужны уточнения": {
+    "en": "Import: clarification needed",
+    "de": "Import: Klärung erforderlich"
+  },
+  "Импорт приостановлен": {
+    "en": "Import paused",
+    "de": "Import pausiert"
+  },
+  "Импорт завершён": {
+    "en": "Import complete",
+    "de": "Import abgeschlossen"
+  },
+  "Агент не закончил обработку. Уже добавленные данные сохранены. Нажмите «Повторить обработку».": {
+    "en": "The agent did not finish processing. Data already added has been saved. Click “Retry processing”.",
+    "de": "Der Agent hat die Bearbeitung nicht abgeschlossen. Bereits hinzugefügte Daten wurden gespeichert. Klicken Sie auf „Verarbeitung wiederholen“."
+  },
+  "Исходные файлы недоступны.": {
+    "en": "Source files are unavailable.",
+    "de": "Quelldateien sind nicht verfügbar."
+  },
+  "Задание уже изменилось.": {
+    "en": "The task has already changed.",
+    "de": "Der Auftrag hat sich bereits geändert."
+  },
+  "Данные изменились. Повторите обработку.": {
+    "en": "The data has changed. Retry processing.",
+    "de": "Die Daten haben sich geändert. Wiederholen Sie die Verarbeitung."
+  },
+  "Не удалось завершить обработку. Уже добавленные данные сохранены. Повторите попытку через несколько минут.": {
+    "en": "Could not finish processing. Data already added has been saved. Try again in a few minutes.",
+    "de": "Die Verarbeitung konnte nicht abgeschlossen werden. Bereits hinzugefügte Daten wurden gespeichert. Versuchen Sie es in einigen Minuten erneut."
+  },
+  "Не удалось обработать ответ агента.": {
+    "en": "Could not process the agent's response.",
+    "de": "Die Antwort des Agenten konnte nicht verarbeitet werden."
+  },
+  "Запрос относится к другому хору.": {
+    "en": "This request belongs to another choir.",
+    "de": "Diese Anfrage gehört zu einem anderen Chor."
+  },
+  "Поддерживаются XLSX, CSV и TSV. Старый XLS пересохраните в XLSX.": {
+    "en": "XLSX, CSV and TSV are supported. Save old XLS files as XLSX first.",
+    "de": "XLSX, CSV und TSV werden unterstützt. Speichern Sie alte XLS-Dateien zuerst als XLSX."
+  },
+  "Файл должен быть от 1 байта до 10 МБ.": {
+    "en": "The file must be between 1 byte and 10 MB.",
+    "de": "Die Datei muss zwischen 1 Byte und 10 MB groß sein."
+  },
+  "Это не XLSX. Пересохраните файл через Excel или Google Таблицы.": {
+    "en": "This is not an XLSX file. Save it again using Excel or Google Sheets.",
+    "de": "Dies ist keine XLSX-Datei. Speichern Sie sie erneut mit Excel oder Google Tabellen."
+  },
+  "Достигнут лимит загруженных файлов (50 МБ). Удалите ненужные файлы из черновика.": {
+    "en": "The upload limit of 50 MB has been reached. Remove unnecessary files from the draft.",
+    "de": "Das Uploadlimit von 50 MB wurde erreicht. Entfernen Sie nicht benötigte Dateien aus dem Entwurf."
+  },
+  "Не более 5 файлов в одном запросе.": {
+    "en": "No more than 5 files per request.",
+    "de": "Höchstens 5 Dateien pro Anfrage."
+  },
+  "Другие таблицы сейчас загружаются. Повторите через несколько секунд.": {
+    "en": "Other spreadsheets are currently uploading. Try again in a few seconds.",
+    "de": "Andere Tabellen werden gerade hochgeladen. Versuchen Sie es in einigen Sekunden erneut."
+  },
+  "Импорт временно недоступен. Попробуйте позже.": {
+    "en": "Import is temporarily unavailable. Please try again later.",
+    "de": "Der Import ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später erneut."
+  },
+  "Выберите хотя бы один раздел.": {
+    "en": "Select at least one section.",
+    "de": "Wählen Sie mindestens einen Bereich."
+  },
+  "Загрузите от 1 до 5 файлов.": {
+    "en": "Upload between 1 and 5 files.",
+    "de": "Laden Sie 1 bis 5 Dateien hoch."
+  },
+  "Файл не найден или уже отправлен. Обновите страницу.": {
+    "en": "The file was not found or has already been submitted. Refresh the page.",
+    "de": "Die Datei wurde nicht gefunden oder bereits übermittelt. Laden Sie die Seite neu."
+  },
+  "В одном запросе: до 20 МБ, 20 000 заполненных ячеек и 300 000 символов данных. Разделите таблицы на несколько запросов.": {
+    "en": "Per request: up to 20 MB, 20,000 filled cells and 300,000 characters of data. Split the spreadsheets across several requests.",
+    "de": "Pro Anfrage: bis zu 20 MB, 20.000 gefüllte Zellen und 300.000 Zeichen Daten. Teilen Sie die Tabellen auf mehrere Anfragen auf."
+  },
+  "Дождитесь завершения текущей обработки.": {
+    "en": "Wait for the current processing to finish.",
+    "de": "Warten Sie, bis die laufende Verarbeitung abgeschlossen ist."
+  },
+  "Не более 10 запросов за 24 часа.": {
+    "en": "No more than 10 requests in 24 hours.",
+    "de": "Höchstens 10 Anfragen innerhalb von 24 Stunden."
+  },
+  "Перенесите данные в выбранные разделы.": {
+    "en": "Transfer the data to the selected sections.",
+    "de": "Übertragen Sie die Daten in die ausgewählten Bereiche."
+  },
+  "Запрос уже обрабатывается или завершён. Обновите страницу.": {
+    "en": "This request is already being processed or is complete. Refresh the page.",
+    "de": "Diese Anfrage wird bereits bearbeitet oder ist abgeschlossen. Laden Sie die Seite neu."
+  },
+  "Обработка временно недоступна.": {
+    "en": "Processing is temporarily unavailable.",
+    "de": "Die Verarbeitung ist vorübergehend nicht verfügbar."
+  },
+  "Достигнут лимит 20 уточнений. Создайте новый запрос.": {
+    "en": "The limit of 20 follow-up replies has been reached. Create a new request.",
+    "de": "Das Limit von 20 Rückfragen wurde erreicht. Erstellen Sie eine neue Anfrage."
+  },
+  "Срок хранения файлов истёк. Создайте новый запрос и загрузите файлы заново.": {
+    "en": "The file retention period has expired. Create a new request and upload the files again.",
+    "de": "Die Aufbewahrungsfrist der Dateien ist abgelaufen. Erstellen Sie eine neue Anfrage und laden Sie die Dateien erneut hoch."
+  },
+  "Повторите обработку с учётом предыдущих ответов.": {
+    "en": "Retry processing using the previous answers.",
+    "de": "Wiederholen Sie die Verarbeitung unter Berücksichtigung der bisherigen Antworten."
+  },
+  "Переписка стала слишком большой. Начните новый запрос с нужными уточнениями.": {
+    "en": "The conversation has become too long. Start a new request with the necessary clarifications.",
+    "de": "Die Unterhaltung ist zu lang geworden. Beginnen Sie eine neue Anfrage mit den erforderlichen Erläuterungen."
+  },
+  "Не удалось сохранить запрос. Попробуйте ещё раз.": {
+    "en": "Could not save the request. Please try again.",
+    "de": "Die Anfrage konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
+  },
+  "Полный ответ и все вопросы — на странице импорта.": {
+    "en": "The full response and all questions are on the import page.",
+    "de": "Die vollständige Antwort und alle Fragen finden Sie auf der Importseite."
+  },
+  "Открыть импорт": {
+    "en": "Open import",
+    "de": "Import öffnen"
+  },
+  "Telegram уже привязан. Сначала отвяжите его.": {
+    "en": "Telegram is already linked. Unlink it first.",
+    "de": "Telegram ist bereits verknüpft. Heben Sie die Verknüpfung zuerst auf."
+  },
+  "Созвучие: код {0} — {1}\nДействует 5 минут. Введите его только на {2}. Никому не сообщайте код. Если вы не запрашивали его, проигнорируйте сообщение.": {
+    "en": "Sozvuchie: {0} code — {1}\nValid for 5 minutes. Enter it only on {2}. Do not share this code with anyone. If you did not request it, ignore this message.",
+    "de": "Sozvuchie: Code zum {0} — {1}\n5 Minuten gültig. Geben Sie ihn nur auf {2} ein. Geben Sie den Code an niemanden weiter. Wenn Sie ihn nicht angefordert haben, ignorieren Sie diese Nachricht."
+  },
+  "сброса пароля": {
+    "en": "password reset",
+    "de": "Zurücksetzen des Passworts"
+  },
+  "входа": {
+    "en": "sign-in",
+    "de": "Anmelden"
+  },
+  "Код неверен, истёк или уже использован. Запросите новый код.": {
+    "en": "The code is incorrect, expired or already used. Request a new code.",
+    "de": "Der Code ist falsch, abgelaufen oder bereits verwendet. Fordern Sie einen neuen Code an."
+  },
+  "Новый пароль должен содержать от 10 до 200 символов.": {
+    "en": "The new password must contain 10 to 200 characters.",
+    "de": "Das neue Passwort muss 10 bis 200 Zeichen enthalten."
+  },
+  "Telegram привязан": {
+    "en": "Telegram linked",
+    "de": "Telegram verknüpft"
+  },
+  "Ссылка истекла. Создайте новую на сайте.": {
+    "en": "This link has expired. Create a new one on the website.",
+    "de": "Dieser Link ist abgelaufen. Erstellen Sie einen neuen auf der Website."
+  },
+  "Telegram привязан к «Созвучию». Теперь на сайте можно получать коды входа и сброса пароля. Вернитесь в кабинет и обновите страницу.": {
+    "en": "Telegram is now linked to Sozvuchie. You can request sign-in and password reset codes on the website. Return to your workspace and refresh the page.",
+    "de": "Telegram ist jetzt mit Sozvuchie verknüpft. Sie können auf der Website Codes zur Anmeldung und zum Zurücksetzen des Passworts anfordern. Kehren Sie zum Arbeitsbereich zurück und laden Sie die Seite neu."
+  },
+  "Не удалось подтвердить привязку. Создайте новую ссылку в своём кабинете.": {
+    "en": "Could not confirm the link. Create a new link in your workspace.",
+    "de": "Die Verknüpfung konnte nicht bestätigt werden. Erstellen Sie einen neuen Link in Ihrem Arbeitsbereich."
+  },
+  "Открыть Созвучие": {
+    "en": "Open Sozvuchie",
+    "de": "Sozvuchie öffnen"
+  },
+  "Привязать Telegram к аккаунту {0} в «Созвучии»?\nПодтверждайте только свой аккаунт, если вы сами начали привязку на сайте.": {
+    "en": "Link Telegram to account {0} in Sozvuchie?\nConfirm only your own account, and only if you started linking it on the website.",
+    "de": "Telegram mit dem Konto {0} in Sozvuchie verknüpfen?\nBestätigen Sie nur Ihr eigenes Konto und nur, wenn Sie die Verknüpfung selbst auf der Website gestartet haben."
+  },
+  "Ссылка недействительна, уже использована или Telegram привязан к другому аккаунту. Создайте новую ссылку в своём кабинете.": {
+    "en": "This link is invalid, already used, or Telegram is linked to another account. Create a new link in your workspace.",
+    "de": "Dieser Link ist ungültig, bereits verwendet oder Telegram ist mit einem anderen Konto verknüpft. Erstellen Sie einen neuen Link in Ihrem Arbeitsbereich."
+  },
+  "Подтвердить привязку": {
+    "en": "Confirm linking",
+    "de": "Verknüpfung bestätigen"
+  },
+  "Созвучие — помощник для входа в кабинет дирижёра.\nДля привязки войдите на сайт по почте и паролю, откройте «Настройки → Telegram» и нажмите «Привязать Telegram». После подтверждения здесь будут приходить одноразовые коды входа и сброса пароля.": {
+    "en": "Sozvuchie — your sign-in assistant for the conductor's workspace.\nTo link your account, sign in to the website with your email and password, open “Settings → Telegram” and click “Link Telegram”. Once confirmed, one-time sign-in and password reset codes will arrive here.",
+    "de": "Sozvuchie — Ihr Anmeldehelfer für den Arbeitsbereich des Chorleiters.\nMelden Sie sich zum Verknüpfen auf der Website mit E-Mail-Adresse und Passwort an, öffnen Sie „Einstellungen → Telegram“ und klicken Sie auf „Telegram verknüpfen“. Nach der Bestätigung erhalten Sie hier Einmalcodes zur Anmeldung und zum Zurücksetzen des Passworts."
+  },
+  "Открыть Созвучие и привязать аккаунт": {
+    "en": "Open Sozvuchie and link your account",
+    "de": "Sozvuchie öffnen und Konto verknüpfen"
+  },
+  "Как получать коды входа и сброса пароля": {
+    "en": "How to receive sign-in and password reset codes",
+    "de": "So erhalten Sie Codes zur Anmeldung und zum Zurücksetzen des Passworts"
+  },
+  "<label>Текущий пароль<input name=\"password\" type=\"password\" autocomplete=\"current-password\" minlength=\"10\" maxlength=\"200\" required></label>": {
+    "en": "<label>Current password<input name=\"password\" type=\"password\" autocomplete=\"current-password\" minlength=\"10\" maxlength=\"200\" required></label>",
+    "de": "<label>Aktuelles Passwort<input name=\"password\" type=\"password\" autocomplete=\"current-password\" minlength=\"10\" maxlength=\"200\" required></label>"
+  },
+  "<p>Аккаунт: {0}</p>{1}{2}<div class=\"links\"><a href=\"/\">Вернуться в кабинет</a></div>": {
+    "en": "<p>Account: {0}</p>{1}{2}<div class=\"links\"><a href=\"/\">Back to workspace</a></div>",
+    "de": "<p>Konto: {0}</p>{1}{2}<div class=\"links\"><a href=\"/\">Zurück zum Arbeitsbereich</a></div>"
+  },
+  "<p class=\"ok\" role=\"status\">Telegram привязан{0}.</p><p>На экране входа можно получить код в Telegram или сбросить пароль.</p><form method=\"post\" action=\"/auth/telegram/unlink\">{1}<button class=\"secondary\">Отвязать Telegram</button></form>": {
+    "en": "<p class=\"ok\" role=\"status\">Telegram linked{0}.</p><p>You can request a Telegram code or reset your password from the sign-in screen.</p><form method=\"post\" action=\"/auth/telegram/unlink\">{1}<button class=\"secondary\">Unlink Telegram</button></form>",
+    "de": "<p class=\"ok\" role=\"status\">Telegram verknüpft{0}.</p><p>Auf der Anmeldeseite können Sie einen Telegram-Code anfordern oder Ihr Passwort zurücksetzen.</p><form method=\"post\" action=\"/auth/telegram/unlink\">{1}<button class=\"secondary\">Telegram-Verknüpfung aufheben</button></form>"
+  },
+  "<p>Откройте бота, нажмите «Запустить», затем «Подтвердить привязку». Ссылка действует 5 минут.</p><a class=\"button\" href=\"https://t.me/{0}?start=link_{1}\" target=\"_blank\" rel=\"noopener noreferrer\">Открыть бота в Telegram</a><a class=\"button secondary\" href=\"/auth/telegram\">Проверить привязку</a><small>Не пересылайте эту ссылку другим людям. Аккаунт и все коллективы сохранятся.</small>": {
+    "en": "<p>Open the bot, tap “Start”, then “Confirm linking”. The link is valid for 5 minutes.</p><a class=\"button\" href=\"https://t.me/{0}?start=link_{1}\" target=\"_blank\" rel=\"noopener noreferrer\">Open the bot in Telegram</a><a class=\"button secondary\" href=\"/auth/telegram\">Check linking status</a><small>Do not forward this link to anyone. Your account and all groups will be preserved.</small>",
+    "de": "<p>Öffnen Sie den Bot, tippen Sie auf „Starten“ und dann auf „Verknüpfung bestätigen“. Der Link gilt 5 Minuten.</p><a class=\"button\" href=\"https://t.me/{0}?start=link_{1}\" target=\"_blank\" rel=\"noopener noreferrer\">Bot in Telegram öffnen</a><a class=\"button secondary\" href=\"/auth/telegram\">Verknüpfung prüfen</a><small>Leiten Sie diesen Link nicht an andere weiter. Ihr Konto und alle Gruppen bleiben erhalten.</small>"
+  },
+  "<p>Привяжите Telegram, чтобы входить по одноразовому коду и восстанавливать пароль.</p><form method=\"post\" action=\"/auth/telegram/link\">{0}<button>Привязать Telegram</button></form><small>Один Telegram можно связать с одним аккаунтом. Подтверждение придёт в личный диалог с @{1}.</small>": {
+    "en": "<p>Link Telegram to sign in with a one-time code and reset your password.</p><form method=\"post\" action=\"/auth/telegram/link\">{0}<button>Link Telegram</button></form><small>One Telegram account can be linked to one account. Confirmation will arrive in a private chat with @{1}.</small>",
+    "de": "<p>Verknüpfen Sie Telegram, um sich mit einem Einmalcode anzumelden und Ihr Passwort zurückzusetzen.</p><form method=\"post\" action=\"/auth/telegram/link\">{0}<button>Telegram verknüpfen</button></form><small>Ein Telegram-Konto kann mit einem Konto verknüpft werden. Die Bestätigung erhalten Sie im privaten Chat mit @{1}.</small>"
+  },
+  "Сброс пароля": {
+    "en": "Reset password",
+    "de": "Passwort zurücksetzen"
+  },
+  "Вход через Telegram": {
+    "en": "Sign in with Telegram",
+    "de": "Mit Telegram anmelden"
+  },
+  "{0}<p>Код можно получить, если вы заранее привязали Telegram в настройках аккаунта.</p><form method=\"post\" action=\"/auth/telegram/code\">{1}{2}<label>Электронная почта<input name=\"email\" type=\"email\" autocomplete=\"username\" maxlength=\"200\" required></label><button>Получить код в Telegram</button></form><small>Если Telegram не привязан или доступ к нему потерян, восстановите доступ через администратора.</small><div class=\"links\"><a href=\"/auth/login?return_to={3}\">Войти по паролю</a></div>": {
+    "en": "{0}<p>You can receive a code if you previously linked Telegram in your account settings.</p><form method=\"post\" action=\"/auth/telegram/code\">{1}{2}<label>Email address<input name=\"email\" type=\"email\" autocomplete=\"username\" maxlength=\"200\" required></label><button>Get code in Telegram</button></form><small>If Telegram is not linked or you have lost access to it, contact the administrator to restore access.</small><div class=\"links\"><a href=\"/auth/login?return_to={3}\">Sign in with password</a></div>",
+    "de": "{0}<p>Sie können einen Code erhalten, wenn Sie Telegram zuvor in Ihren Kontoeinstellungen verknüpft haben.</p><form method=\"post\" action=\"/auth/telegram/code\">{1}{2}<label>E-Mail-Adresse<input name=\"email\" type=\"email\" autocomplete=\"username\" maxlength=\"200\" required></label><button>Code in Telegram erhalten</button></form><small>Wenn Telegram nicht verknüpft ist oder Sie den Zugriff darauf verloren haben, wenden Sie sich zur Wiederherstellung an den Administrator.</small><div class=\"links\"><a href=\"/auth/login?return_to={3}\">Mit Passwort anmelden</a></div>"
+  },
+  "Новый пароль": {
+    "en": "New password",
+    "de": "Neues Passwort"
+  },
+  "Введите код": {
+    "en": "Enter code",
+    "de": "Code eingeben"
+  },
+  "<p>Если эта почта зарегистрирована и Telegram привязан, бот отправит код. Он действует 5 минут.</p>{0}<form method=\"post\" action=\"/auth/telegram/verify\">{1}{2}{3}<label>Код из Telegram<input name=\"code\" inputmode=\"numeric\" autocomplete=\"one-time-code\" pattern=\"[0-9]{6}\" minlength=\"6\" maxlength=\"6\" required autofocus></label>{4}<button>{5}</button></form><small>Проверьте личный диалог с @{6}. Если бот заблокирован, разблокируйте его. Новый код можно запросить через минуту; предыдущий перестанет действовать.</small><div class=\"links\"><a href=\"/auth/telegram/code?purpose={7}&return_to={8}\">Запросить новый код</a><a href=\"/auth/login?return_to={9}\">Войти по паролю</a></div>": {
+    "en": "<p>If this email is registered and Telegram is linked, the bot will send a code. It is valid for 5 minutes.</p>{0}<form method=\"post\" action=\"/auth/telegram/verify\">{1}{2}{3}<label>Telegram code<input name=\"code\" inputmode=\"numeric\" autocomplete=\"one-time-code\" pattern=\"[0-9]{6}\" minlength=\"6\" maxlength=\"6\" required autofocus></label>{4}<button>{5}</button></form><small>Check your private chat with @{6}. If the bot is blocked, unblock it. You can request a new code after one minute; the previous code will stop working.</small><div class=\"links\"><a href=\"/auth/telegram/code?purpose={7}&return_to={8}\">Request new code</a><a href=\"/auth/login?return_to={9}\">Sign in with password</a></div>",
+    "de": "<p>Wenn diese E-Mail-Adresse registriert und Telegram verknüpft ist, sendet der Bot einen Code. Er gilt 5 Minuten.</p>{0}<form method=\"post\" action=\"/auth/telegram/verify\">{1}{2}{3}<label>Code aus Telegram<input name=\"code\" inputmode=\"numeric\" autocomplete=\"one-time-code\" pattern=\"[0-9]{6}\" minlength=\"6\" maxlength=\"6\" required autofocus></label>{4}<button>{5}</button></form><small>Prüfen Sie Ihren privaten Chat mit @{6}. Falls der Bot blockiert ist, entsperren Sie ihn. Nach einer Minute können Sie einen neuen Code anfordern; der vorherige wird dann ungültig.</small><div class=\"links\"><a href=\"/auth/telegram/code?purpose={7}&return_to={8}\">Neuen Code anfordern</a><a href=\"/auth/login?return_to={9}\">Mit Passwort anmelden</a></div>"
+  },
+  "<label>Новый пароль<input name=\"password\" type=\"password\" autocomplete=\"new-password\" minlength=\"10\" maxlength=\"200\" required></label>": {
+    "en": "<label>New password<input name=\"password\" type=\"password\" autocomplete=\"new-password\" minlength=\"10\" maxlength=\"200\" required></label>",
+    "de": "<label>Neues Passwort<input name=\"password\" type=\"password\" autocomplete=\"new-password\" minlength=\"10\" maxlength=\"200\" required></label>"
+  },
+  "Сохранить пароль и войти": {
+    "en": "Save password and sign in",
+    "de": "Passwort speichern und anmelden"
+  },
+  "Войти": {
+    "en": "Sign in",
+    "de": "Anmelden"
+  },
+  "<p>Подключение Telegram временно недоступно. Войдите по паролю.</p><a href=\"/auth/login\">Войти по паролю</a>": {
+    "en": "<p>Connecting Telegram is temporarily unavailable. Sign in with your password.</p><a href=\"/auth/login\">Sign in with password</a>",
+    "de": "<p>Die Telegram-Verknüpfung ist vorübergehend nicht verfügbar. Melden Sie sich mit Ihrem Passwort an.</p><a href=\"/auth/login\">Mit Passwort anmelden</a>"
+  },
+  "Укажите электронную почту.": {
+    "en": "Enter your email address.",
+    "de": "Geben Sie Ihre E-Mail-Adresse ein."
+  },
+  "Код уже запрошен или достигнут лимит. Подождите минуту; после нескольких запросов — 15 минут.": {
+    "en": "A code has already been requested or the limit has been reached. Wait one minute; after several requests, wait 15 minutes.",
+    "de": "Ein Code wurde bereits angefordert oder das Limit wurde erreicht. Warten Sie eine Minute; nach mehreren Anfragen 15 Minuten."
+  },
+  "Текущий пароль не совпадает.": {
+    "en": "The current password does not match.",
+    "de": "Das aktuelle Passwort stimmt nicht überein."
+  },
+  "Войдите снова и повторите действие.": {
+    "en": "Sign in again and retry the action.",
+    "de": "Melden Sie sich erneut an und wiederholen Sie den Vorgang."
+  }
+}

@@ -1,0 +1,24 @@
+/* Scoped to the report so calendar and help work can evolve independently. */
+.singing-report .singing-sort{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:3px 2px 7px;margin:10px -2px 0;scroll-padding-inline:2px}
+.singing-sort button{flex:0 0 auto;min-height:40px;padding:8px 12px;font-size:14px;white-space:nowrap}
+.singing-sort button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.singing-sort button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.singing-report .singing-breakdowns{gap:8px;margin-bottom:10px}
+.singing-report details.singing-breakdown{margin:0;padding:10px 12px}
+.singing-report .singing-results{grid-template-columns:minmax(0,1fr);align-items:start;gap:8px}
+.singing-report .singing-result{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 12px;border-radius:12px}
+.singing-report .singing-result h3{font-size:16px;line-height:1.3;margin:0;align-self:center}
+.singing-report .singing-result p{grid-column:1/-1;margin:0;font-size:13px;line-height:1.4;color:var(--muted)}
+.singing-report .singing-result details:not(.more){grid-column:1/-1;margin:0}
+.singing-report .singing-result summary{font-size:13px;line-height:1.4;padding:3px 0}
+.singing-report .singing-date-links{margin-top:5px;gap:4px}
+.singing-report .singing-date-links button{min-height:32px;padding:5px 7px;font-size:13px}
+.singing-frequency{min-width:66px;align-self:start;border:1px solid hsl(var(--frequency-hue) 42% 75%);border-radius:8px;padding:4px 7px 5px;color:hsl(var(--frequency-hue) 52% 25%);background:linear-gradient(115deg,hsl(var(--frequency-hue) 65% 97%),hsl(var(--frequency-hue) 55% 89%))}
+.singing-frequency-label{display:flex;align-items:baseline;justify-content:center;gap:4px;line-height:1.25;white-space:nowrap}
+.singing-frequency-label b{font-size:18px;font-variant-numeric:tabular-nums}.singing-frequency-label span{font-size:12px}
+.singing-frequency-track{display:block;height:4px;margin-top:4px;border-radius:3px;background:#fff9;overflow:hidden}
+.singing-frequency-fill{display:block;height:100%;width:var(--frequency-percent);border-radius:inherit;background:linear-gradient(90deg,hsl(var(--frequency-hue) 65% 55%),hsl(var(--frequency-hue) 65% 34%))}
+.singing-frequency-legend{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:0 0 8px;font-size:12px;color:var(--muted)}
+.singing-frequency-legend i{display:inline-block;width:52px;height:5px;border-radius:3px;background:linear-gradient(90deg,hsl(0 65% 45%),hsl(70 65% 45%),hsl(140 65% 34%))}
+@media(min-width:1000px){.singing-report .singing-results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1280px){.singing-report .singing-results{grid-template-columns:repeat(3,minmax(0,1fr))}}
