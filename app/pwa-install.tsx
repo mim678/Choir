@@ -7,6 +7,7 @@ import {Download,Music2,X} from 'lucide-react';
 type InstallEvent=Event&{prompt:()=>Promise<{outcome:'accepted'|'dismissed'}>};
 const APP_MODES=['standalone','minimal-ui','window-controls-overlay'];
 const runningAsApp=()=>APP_MODES.some(mode=>window.matchMedia(`(display-mode: ${mode})`).matches)||(navigator as Navigator&{standalone?:boolean}).standalone===true;
+const canOfferInstall=()=>{const params=new URL(location.href).searchParams;return !params.has('support')&&!params.has('share');};
 const InstallContext=createContext({isApp:false,requestInstall:()=>{}});
 export const usePwaInstall=()=>useContext(InstallContext);
 
@@ -16,11 +17,11 @@ export function PwaInstallProvider({children}:{children:React.ReactNode}){
  useEffect(()=>{
   const ua=navigator.userAgent;
   setPlatform(/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':/Android/i.test(ua)?'android':'desktop');
-  const app=runningAsApp();setIsApp(app);setOpen(!app&&!new URL(location.href).searchParams.has('support'));
-  const onPrompt=(event:Event)=>{event.preventDefault();if(runningAsApp())return;deferred.current=event as InstallEvent;setAvailable(true);};
+  const app=runningAsApp();setIsApp(app);setOpen(!app&&canOfferInstall());
+  const onPrompt=(event:Event)=>{event.preventDefault();if(runningAsApp()||!canOfferInstall())return;deferred.current=event as InstallEvent;setAvailable(true);};
   const onInstalled=()=>{deferred.current=null;setAvailable(false);setIsApp(true);setOpen(false);};
   const onDisplayChange=()=>{const app=runningAsApp();setIsApp(app);if(app){setOpen(false);deferred.current=null;setAvailable(false);}};
-  const onPageShow=(event:PageTransitionEvent)=>{if(event.persisted){const app=runningAsApp();setIsApp(app);setOpen(!app&&!new URL(location.href).searchParams.has('support'));}};
+  const onPageShow=(event:PageTransitionEvent)=>{if(event.persisted){const app=runningAsApp();setIsApp(app);setOpen(!app&&canOfferInstall());}};
   const modes=APP_MODES.map(mode=>window.matchMedia(`(display-mode: ${mode})`));
   modes.forEach(mode=>mode.addEventListener('change',onDisplayChange));
   window.addEventListener('beforeinstallprompt',onPrompt);
@@ -33,7 +34,7 @@ export function PwaInstallProvider({children}:{children:React.ReactNode}){
   if(open&&!isApp){if(!node.open)node.showModal();}else if(node.open)node.close();
  },[open,isApp]);
  async function requestInstall(){
-  if(isApp||runningAsApp()||busy)return;
+  if(isApp||runningAsApp()||busy||!canOfferInstall())return;
   setMessage('');setOpen(true);
   const event=deferred.current;if(!event)return;
   // Each browser event can be prompted only once, including after dismissal.
