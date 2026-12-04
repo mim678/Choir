@@ -8,7 +8,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';
  globalThis.debugPage=page;const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.log('PAGEERROR',e.message)});
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'rep-history-'+browserType.name()+'-'+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,body){const r=await context.request.fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Origin:base},data:body});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'История репертуара'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'История репертуара'});
  async function cmd(type,payload){const d=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
  const source=JSON.parse(fs.readFileSync('/work/outputs/repertoire-import.json','utf8'));
  await cmd('repertoireImport',{data:source});
@@ -102,7 +102,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';
  await editor.getByRole('button',{name:'Удалить встречу',exact:true}).click();await editor.getByRole('button',{name:'Оставить встречу',exact:true}).click();assert.equal((await api('choirs/'+id)).state.repertoire.meetings.length,425);
  await editor.getByRole('button',{name:'Удалить встречу',exact:true}).click();await editor.getByRole('button',{name:'Подтвердить удаление',exact:true}).click();await page.waitForFunction(()=>!document.querySelector('.repertoire-editor form'));
  state=(await api('choirs/'+id)).state;assert.equal(state.repertoire.meetings.length,424);assert.deepEqual(state.events,original.state.events);assert.deepEqual(state.members,original.state.members);assert.deepEqual(state.marks,original.state.marks);
- assert.ok(state.repertoire.titles.includes('Проверочная песня'));
+ assert.ok(!state.repertoire.titles.includes('Проверочная песня'));
  await page.reload();await nav('Исполняемый репертуар');await month(2027,2);await cal.locator('[data-date="2027-02-14"]').click();
  await editor.getByRole('button',{name:'Добавить встречу'}).click();await editor.getByRole('menuitem',{name:'Спевка'}).click();await editor.getByRole('button',{name:'Добавить произведение'}).click();await editor.getByLabel('Произведение 1',{exact:true}).fill('пров');await page.getByRole('option',{name:'Проверочная песня',exact:true}).waitFor();
  // Original archive remains byte-for-byte equal after all user operations.

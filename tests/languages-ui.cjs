@@ -27,7 +27,7 @@ const text=(key,lang)=>lang==='ru'?key:catalogs[key]?.[lang]||key;
    await page.locator('[name=email]').fill(email);await page.locator('[name=password]').fill(password);await page.locator('button[value=register]').click();await page.locator('.sidebar').waitFor();
    async function api(path,data){const response=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(response.ok(),await response.text());return response.json();}
    const user=await api('me');assert.equal(user.language,language);
-   const choir=await api('choirs',{name:'Sample choir',timezone:'Europe/Berlin'});
+   const choir=await api('choirs',{collectiveType:'choir',name:'Sample choir',timezone:'Europe/Berlin'});
    const {initial}=await import('../lib/domain.mjs'),state=initial('Sample choir','Europe/Berlin');
    state.lateEnabled=true;state.schedules=[{from:'2026-11-01',weekdays:[2,4],time:'19:00'}];
    state.members=['Anna Example','Thomas Example','Maria Example'].map((name,i)=>({id:'member-'+i,name,voice:['Сопрано','Тенор','Альт'][i],history:[{from:'2026-01-01',status:'active',level:'main',reason:''}]}));

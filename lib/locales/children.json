@@ -1,0 +1,1052 @@
+{
+  "A4 · вертикально · участники и статусы": {
+    "ru": "A4 · вертикально · дети и статусы",
+    "en": "A4 · portrait · children and statuses",
+    "de": "A4 · Hochformat · Kinder und Status"
+  },
+  "JSON сохраняет исходные данные, включая технические связи и удалённые встречи. PDF предназначен для чтения и печати. Храните оба формата. Импорт в пустой хор переносит состав, отметки, репертуар и общее пение; настройки и права проверяйте отдельно.": {
+    "ru": "JSON сохраняет исходные данные, включая технические связи и удалённые встречи. PDF предназначен для чтения и печати. Храните оба формата. Импорт в пустой коллектив переносит состав, отметки, журнал участий и общее пение; настройки и права проверяйте отдельно.",
+    "en": "JSON preserves the original data, including technical links and deleted events. PDF is for reading and printing. Keep both formats. Importing into an empty group transfers children, attendance records, activity log and congregational singing; check settings and permissions separately.",
+    "de": "JSON bewahrt die Originaldaten einschließlich technischer Verknüpfungen und gelöschter Termine. PDF ist zum Lesen und Drucken gedacht. Bewahren Sie beide Formate auf. Beim Import in ein leeres Team werden Kinder, Anwesenheitseinträge, Programm und Gemeindegesang übernommen; prüfen Sie Einstellungen und Berechtigungen gesondert."
+  },
+  "Участники и даты": {
+    "ru": "Дети и даты",
+    "en": "Children and dates",
+    "de": "Kinder und Termine"
+  },
+  "Все даты выбранного периода. Процент участника — за весь период. Итоги включают весь хор и не меняются при поиске имени.": {
+    "ru": "Все даты выбранного периода. Процент ребёнка — за весь период. Итоги включают весь коллектив и не меняются при поиске имени.",
+    "en": "All dates in the selected period. Each child's percentage covers the entire period. Totals include the whole group and do not change when you search for a name.",
+    "de": "Alle Termine des ausgewählten Zeitraums. Die Quote eines Kindes bezieht sich auf den gesamten Zeitraum. Die Gesamtwerte umfassen das ganze Team und ändern sich bei der Namenssuche nicht."
+  },
+  "Участник": {
+    "ru": "Ребёнок",
+    "en": "Child",
+    "de": "Kind"
+  },
+  "Всего хористов": {
+    "ru": "Всего детей",
+    "en": "Total children",
+    "de": "Kinder insgesamt"
+  },
+  "Участники не найдены": {
+    "ru": "Дети не найдены",
+    "en": "No children found",
+    "de": "Keine Kinder gefunden"
+  },
+  "Служение": {
+    "ru": "Служение",
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Завершить спевку": {
+    "ru": "Завершить занятие",
+    "en": "Finish lesson",
+    "de": "Gruppenstunde abschließen"
+  },
+  "Действия со спевкой": {
+    "ru": "Действия с занятием",
+    "en": "Lesson actions",
+    "de": "Aktionen für die Gruppenstunde"
+  },
+  "Всего в составе:": {
+    "ru": "Всего в составе:",
+    "en": "Total children:",
+    "de": "Kinder insgesamt:"
+  },
+  "Отметить остальных": {
+    "ru": "Отметить остальных",
+    "en": "Mark the remaining children",
+    "de": "Übrige Kinder erfassen"
+  },
+  "В этой партии нет участников": {
+    "ru": "В этой подгруппе нет детей",
+    "en": "No children in this subgroup",
+    "de": "Keine Kinder in dieser Untergruppe"
+  },
+  "На паузе и выбывшие скрыты. Для возвращения откройте": {
+    "ru": "На паузе и выбывшие скрыты. Для возвращения откройте",
+    "en": "Children on a break or who have left are hidden. To bring them back, open",
+    "de": "Pausierende und ausgeschiedene Kinder sind ausgeblendet. Um sie wieder aufzunehmen, öffnen Sie"
+  },
+  "Каждый голос важен": {
+    "ru": "Каждый ребёнок важен",
+    "en": "Every child matters",
+    "de": "Jedes Kind ist wichtig"
+  },
+  "Участники, партии и история участия.": {
+    "ru": "Дети, подгруппы и история участия.",
+    "en": "Children, subgroups and membership history.",
+    "de": "Kinder, Untergruppen und Mitgliedschaftsverlauf."
+  },
+  "Статистика состава": {
+    "ru": "Статистика состава",
+    "en": "Membership statistics",
+    "de": "Kinderstatistik"
+  },
+  "Поиск участника": {
+    "ru": "Поиск ребёнка",
+    "en": "Search children",
+    "de": "Kind suchen"
+  },
+  "Показать выбывших": {
+    "ru": "Показать выбывших",
+    "en": "Show children who left",
+    "de": "Ausgeschiedene anzeigen"
+  },
+  "Добавьте первого участника. Партию можно указать сейчас или позже.": {
+    "ru": "Добавьте первого ребёнка. Подгруппу можно указать сейчас или позже.",
+    "en": "Add your first child. You can assign a subgroup now or later.",
+    "de": "Fügen Sie das erste Kind hinzu. Eine Untergruppe können Sie jetzt oder später zuweisen."
+  },
+  "Выберите один или два дня недели — все спевки появятся в календаре автоматически.": {
+    "ru": "Выберите один или два дня недели — все занятия появятся в календаре автоматически.",
+    "en": "Choose one or two weekdays — all lessons will appear in the calendar automatically.",
+    "de": "Wählen Sie einen oder zwei Wochentage — alle Gruppenstunden erscheinen automatisch im Kalender."
+  },
+  "Статистика для хористов": {
+    "ru": "Статистика для детей",
+    "en": "Statistics for children",
+    "de": "Statistik für Kinder"
+  },
+  "Сохраните архив состава и посещений. Для Google Таблиц и Excel откройте раздел «Импортировать таблицы». Здесь можно восстановить JSON-архив в пустой коллектив.": {
+    "ru": "Сохраните архив состава и посещений. Для Google Таблиц и Excel откройте раздел «Импортировать таблицы». Здесь можно восстановить JSON-архив в пустой коллектив.",
+    "en": "Save an archive of your children and attendance. For Google Sheets and Excel, open “Import spreadsheets”. Here you can restore a JSON archive into an empty group.",
+    "de": "Speichern Sie ein Archiv der Kinder und Anwesenheit. Für Google Tabellen und Excel öffnen Sie „Tabellen importieren“. Hier können Sie ein JSON-Archiv in einer leeren Gruppe wiederherstellen."
+  },
+  "Импорт доступен в пустой коллектив. Перед загрузкой увидите состав и количество событий.": {
+    "ru": "Импорт доступен в пустой коллектив. Перед загрузкой увидите состав и количество событий.",
+    "en": "Import is available for an empty group. You will see the children and number of events before importing.",
+    "de": "Ein Import ist in eine leere Gruppe möglich. Vor dem Import sehen Sie die Kinder und die Anzahl der Termine."
+  },
+  "Собрание": {
+    "ru": "Служение",
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Отменить спевку": {
+    "ru": "Отменить занятие",
+    "en": "Cancel lesson",
+    "de": "Gruppenstunde absagen"
+  },
+  "Например, сопрано": {
+    "ru": "Например, младшая подгруппа",
+    "en": "For example, younger children",
+    "de": "Zum Beispiel jüngere Kinder"
+  },
+  "Например, праздничное служение вместо спевки": {
+    "ru": "Например, праздничное служение вместо занятия",
+    "en": "For example, a special service instead of a lesson",
+    "de": "Zum Beispiel ein Festgottesdienst statt einer Gruppenstunde"
+  },
+  "Хорист будет отмечен как присутствовавший с опозданием.": {
+    "ru": "Ребёнок будет отмечен как присутствовавший с опозданием.",
+    "en": "The child will be marked as present but late.",
+    "de": "Das Kind wird als anwesend mit Verspätung erfasst."
+  },
+  "участников. Они останутся неотмеченными, а статистика будет предварительной.": {
+    "ru": "детей. Они останутся неотмеченными, а статистика будет предварительной.",
+    "en": "children. They will remain unmarked, and the statistics will be provisional.",
+    "de": "Kinder. Sie bleiben ohne Eintrag, und die Statistik ist vorläufig."
+  },
+  "Ранее внесённые отметки сохранятся. Для исправления нажмите на отметку участника.": {
+    "ru": "Ранее внесённые отметки сохранятся. Для исправления нажмите на отметку ребёнка.",
+    "en": "Existing attendance records will be preserved. To correct a record, tap the child's entry.",
+    "de": "Vorhandene Anwesenheitseinträge bleiben erhalten. Tippen Sie zur Korrektur auf den Eintrag des Kindes."
+  },
+  "Спевки, состав хора и посещаемость. Просто и по делу.": {
+    "ru": "Занятия, состав коллектива и посещаемость. Просто и по делу.",
+    "en": "Lessons, children and attendance. Simple and practical.",
+    "de": "Gruppenstunden, Kinder und Anwesenheit. Einfach und übersichtlich."
+  },
+  "Месячный календарь спевок": {
+    "ru": "Месячный календарь занятий",
+    "en": "Monthly lesson calendar",
+    "de": "Monatskalender der Gruppenstunden"
+  },
+  "Нажмите на дату, чтобы добавить спевку. На встречу — чтобы отметить посещаемость.": {
+    "ru": "Нажмите на дату, чтобы добавить занятие. На встречу — чтобы отметить посещаемость.",
+    "en": "Tap a date to add a lesson. Tap an event to record attendance.",
+    "de": "Tippen Sie auf ein Datum, um eine Gruppenstunde hinzuzufügen. Tippen Sie auf einen Termin, um die Anwesenheit zu erfassen."
+  },
+  "Добавить собрание": {
+    "ru": "Добавить служение",
+    "en": "Add service",
+    "de": "Gottesdienst hinzufügen"
+  },
+  "Собрания": {
+    "ru": "Служения",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Счётчики — за всю историю. Исполнение — запись на собрании; спевки считаются отдельно.": {
+    "ru": "Участия подсчитываются за всё время. Каждая запись на служении учитывается один раз. Для занятий ведётся отдельный счёт.",
+    "en": "Each activity at a service counts once across the full history. Lessons are counted separately.",
+    "de": "Jeder Beitrag bei einem Gottesdienst zählt einmal. Gruppenstunden werden getrennt gezählt."
+  },
+  "Собраний": {
+    "ru": "Служений",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Сначала произведения с наибольшим числом исполнений на собраниях. Спевки считаются отдельно.": {
+    "ru": "Сначала показаны названия, которые чаще всего встречаются на служениях. Для занятий ведётся отдельный счёт.",
+    "en": "Activities recorded most often at services are shown first. Lessons are counted separately.",
+    "de": "Beiträge, die bei Gottesdiensten am häufigsten erfasst wurden, stehen oben. Gruppenstunden werden getrennt gezählt."
+  },
+  "На спевке": {
+    "ru": "На занятии",
+    "en": "At a lesson",
+    "de": "In der Gruppenstunde"
+  },
+  "Участников с опозданиями сейчас:": {
+    "ru": "Детей с опозданиями сейчас:",
+    "en": "Children with late arrivals in the current period:",
+    "de": "Kinder mit Verspätungen im aktuellen Zeitraum:"
+  },
+  "Исполнения на собраниях": {
+    "ru": "Участия в служениях",
+    "en": "Participation at services",
+    "de": "Beteiligung an Gottesdiensten"
+  },
+  "Исполнений на собраниях": {
+    "ru": "Участий в служениях",
+    "en": "Contributions at services",
+    "de": "Beiträge bei Gottesdiensten"
+  },
+  "Служения": {
+    "ru": "Служения",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Исполнено на собраниях": {
+    "ru": "Участий в служениях",
+    "en": "Contributions at services",
+    "de": "Beiträge bei Gottesdiensten"
+  },
+  "10 произведений с наибольшим числом исполнений на собраниях за выбранный период.": {
+    "ru": "Десять названий, которые чаще всего отмечали на служениях за выбранный период.",
+    "en": "The ten activities recorded most often at services in the selected period.",
+    "de": "Die zehn Beiträge, die im gewählten Zeitraum bei Gottesdiensten am häufigsten erfasst wurden."
+  },
+  "Пустые ячейки ожидаемого состава на завершённых встречах. В старом архиве пустота может означать неполные сведения о составе.": {
+    "ru": "Пустые ячейки ожидаемого состава на завершённых встречах. В старом архиве пустота может означать неполные сведения о составе.",
+    "en": "Empty cells for expected children at completed events. In older archives, empty cells may indicate incomplete membership information.",
+    "de": "Leere Zellen für erwartete Kinder bei abgeschlossenen Terminen. In älteren Archiven können leere Zellen auf unvollständige Angaben zum Teambestand hinweisen."
+  },
+  "Выберите другой год или период. Новая спевка попадёт в отчёт после нажатия «Завершить спевку».": {
+    "ru": "Выберите другой год или период. Новое занятие попадёт в отчёт после нажатия «Завершить занятие».",
+    "en": "Choose another year or period. A new lesson will appear in the report after you click “Finish lesson”.",
+    "de": "Wählen Sie ein anderes Jahr oder einen anderen Zeitraum. Eine neue Gruppenstunde erscheint im Bericht, sobald Sie auf „Gruppenstunde abschließen“ klicken."
+  },
+  "Нажмите на участника — откроются даты": {
+    "ru": "Нажмите на ребёнка — откроются даты",
+    "en": "Tap a child to see their dates",
+    "de": "Tippen Sie auf ein Kind, um die Termine anzuzeigen"
+  },
+  "Отмены, освобождения и периоды вне состава не снижают процент. Опоздавший считается присутствовавшим. «Всего хористов» на встрече не равно количеству уникальных имён за все годы.": {
+    "ru": "Отмены, освобождения и периоды вне состава не снижают процент. Опоздавший считается присутствовавшим. «Всего детей» на встрече не равно количеству уникальных имён за все годы.",
+    "en": "Cancellations, excused absences and periods outside the group do not lower the percentage. Late arrivals count as present. “Total children” at an event is not the same as the number of unique names across all years.",
+    "de": "Absagen, entschuldigte Abwesenheiten und Zeiten außerhalb des Teams senken die Quote nicht. Verspätete Kinder gelten als anwesend. „Kinder insgesamt“ bei einem Termin entspricht nicht der Anzahl unterschiedlicher Namen über alle Jahre."
+  },
+  "Участники откроют отчёт без регистрации и смогут выбрать период. По ссылке доступен только просмотр.": {
+    "ru": "Дети откроют отчёт без регистрации и смогут выбрать период. По ссылке доступен только просмотр.",
+    "en": "Children can open the report without signing up and choose a period. The link grants view-only access.",
+    "de": "Kinder können den Bericht ohne Registrierung öffnen und einen Zeitraum auswählen. Der Link erlaubt nur das Ansehen."
+  },
+  "Состав хористов": {
+    "ru": "Дети",
+    "en": "Children",
+    "de": "Kinder"
+  },
+  "Сохраните заголовки, полные имена, названия произведений, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка хористов укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.": {
+    "ru": "Сохраните заголовки, полные имена, названия участий, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка детей укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.",
+    "en": "Keep headers, full names, activity titles, dates including the year and sheet names. In your notes, explain symbols and colours, abbreviations, event types, songbooks, and morning and evening services. For a list of children, specify the date from which that membership was valid. If the date is unknown, the agent will ask.",
+    "de": "Behalten Sie Überschriften, vollständige Namen, Titel, Datumsangaben mit Jahr und Blattnamen bei. Erklären Sie in Ihren Hinweisen Symbole und Farben, Abkürzungen, Terminarten, Liederbücher sowie Morgen- und Abendgottesdienste. Geben Sie bei einer Kinderliste an, ab welchem Datum diese Zusammensetzung galt. Ist das Datum unbekannt, fragt der Agent nach."
+  },
+  "После импорта проверьте несколько дат, состав и статистику. Для исправления уже существующих записей используйте соответствующий раздел кабинета.": {
+    "ru": "После импорта проверьте несколько дат, состав и статистику. Для исправления уже существующих записей используйте соответствующий раздел кабинета.",
+    "en": "After importing, check a few dates, the list of children and the statistics. To correct existing records, use the relevant section of your workspace.",
+    "de": "Prüfen Sie nach dem Import einige Termine, die Kinderliste und die Statistik. Verwenden Sie zum Korrigieren bestehender Einträge den entsprechenden Bereich Ihres Arbeitsbereichs."
+  },
+  "Состав": {
+    "ru": "Дети",
+    "en": "Children",
+    "de": "Kinder"
+  },
+  "Состав и его история, все встречи и отметки, репертуар, общее пение, отдельные личные словари, расписания и настройки. Включает весь сохранённый архив независимо от периода PDF; статистика рассчитана за выбранный период. Пароли и ссылки доступа не включаются.": {
+    "ru": "Состав и его история, все встречи и отметки, журнал участий, общее пение, отдельные личные словари, расписания и настройки. Включает весь сохранённый архив независимо от периода PDF; статистика рассчитана за выбранный период. Пароли и ссылки доступа не включаются.",
+    "en": "Children and membership history, all events and attendance records, activity log, congregational singing, separate personal song lists, schedules and settings. Includes the entire saved archive regardless of the PDF period; statistics cover the selected period. Passwords and access links are not included.",
+    "de": "Kinder und Mitgliedschaftsverlauf, alle Termine und Anwesenheitseinträge, Programm, Gemeindegesang, separate persönliche Liedverzeichnisse, Zeitpläne und Einstellungen. Enthält das gesamte gespeicherte Archiv unabhängig vom PDF-Zeitraum; die Statistik bezieht sich auf den gewählten Zeitraum. Passwörter und Zugangslinks sind nicht enthalten."
+  },
+  "участников ·": {
+    "ru": "детей ·",
+    "en": "children ·",
+    "de": "Kinder ·"
+  },
+  "Найти участника в статистике": {
+    "ru": "Найти ребёнка в статистике",
+    "en": "Find a child in statistics",
+    "de": "Kind in der Statistik suchen"
+  },
+  "Спевка": {
+    "ru": "Занятие",
+    "en": "Lesson",
+    "de": "Gruppenstunde"
+  },
+  "Расписание спевок, простые отметки и понятная статистика — в одном месте.": {
+    "ru": "Расписание занятий, простые отметки и понятная статистика — в одном месте.",
+    "en": "Lesson schedules, simple attendance tracking and clear statistics — all in one place.",
+    "de": "Terminpläne, einfache Anwesenheitserfassung und übersichtliche Statistiken – alles an einem Ort."
+  },
+  "Создайте коллектив, добавьте участников и выберите день спевок.": {
+    "ru": "Создайте коллектив, добавьте детей и выберите день занятий.",
+    "en": "Create a group, add children and choose a lesson day.",
+    "de": "Erstellen Sie ein Team, fügen Sie Kinder hinzu und wählen Sie einen Wochentag."
+  },
+  "Здесь появятся ваши спевки": {
+    "ru": "Здесь появятся ваши занятия",
+    "en": "Your lessons will appear here",
+    "de": "Hier erscheinen Ihre Gruppenstunden"
+  },
+  "Восстановить спевку": {
+    "ru": "Восстановить занятие",
+    "en": "Restore lesson",
+    "de": "Gruppenstunde wiederherstellen"
+  },
+  "Спевка отменена": {
+    "ru": "Занятие отменено",
+    "en": "Lesson cancelled",
+    "de": "Gruppenstunde abgesagt"
+  },
+  "Отметки откроются в день спевки.": {
+    "ru": "Отметки откроются в день занятия.",
+    "en": "Attendance recording opens on the day of the lesson.",
+    "de": "Die Anwesenheitserfassung ist am Tag der Gruppenstunde verfügbar."
+  },
+  "Состав пока пуст": {
+    "ru": "Состав пока пуст",
+    "en": "No children yet",
+    "de": "Noch keine Kinder"
+  },
+  "Добавьте хористов во вкладке «Состав». Здесь показываются участники, активные сейчас и на дату спевки.": {
+    "ru": "Добавьте детей во вкладке «Дети». Здесь показываются дети, активные сейчас и на дату занятия.",
+    "en": "Add children in the Children tab. This view shows children who are active now and on the lesson date.",
+    "de": "Fügen Sie unter „Kinder“ Einträge hinzu. Hier sehen Sie, wer aktuell und am ausgewählten Termin zur Gruppe gehört."
+  },
+  "Состав хора": {
+    "ru": "Дети",
+    "en": "Children",
+    "de": "Kinder"
+  },
+  "Добавить хориста": {
+    "ru": "Добавить ребёнка",
+    "en": "Add child",
+    "de": "Kind hinzufügen"
+  },
+  "Фильтр состава по партии": {
+    "ru": "Фильтр состава по подгруппе",
+    "en": "Filter children by subgroup",
+    "de": "Kinder nach Untergruppe filtern"
+  },
+  "Регулярные спевки": {
+    "ru": "Регулярные занятия",
+    "en": "Regular lessons",
+    "de": "Regelmäßige Gruppenstunden"
+  },
+  "Расписание спевок": {
+    "ru": "Расписание занятий",
+    "en": "Lesson schedule",
+    "de": "Terminplan"
+  },
+  "Карточка участника": {
+    "ru": "Карточка ребёнка",
+    "en": "Child profile",
+    "de": "Karte des Kindes"
+  },
+  "Добавить спевку": {
+    "ru": "Добавить занятие",
+    "en": "Add lesson",
+    "de": "Gruppenstunde hinzufügen"
+  },
+  "Только просмотр состава": {
+    "ru": "Только просмотр состава",
+    "en": "View-only list of children",
+    "de": "Kinderliste nur ansehen"
+  },
+  "Спевка останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.": {
+    "ru": "Занятие останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.",
+    "en": "The lesson will remain in the calendar. Cancelling it will not lower attendance; records are kept in case you restore it.",
+    "de": "Die Gruppenstunde bleibt im Kalender. Eine Absage senkt die Anwesenheitsquote nicht; die Einträge bleiben für eine mögliche Wiederherstellung erhalten."
+  },
+  "Все участники отмечены. Спевка появится в статистике.": {
+    "ru": "Все дети отмечены. Занятие появится в статистике.",
+    "en": "All children have been marked. The lesson will appear in Statistics.",
+    "de": "Alle Kinder sind erfasst. Die Gruppenstunde erscheint in der Statistik."
+  },
+  "участников без отметок?": {
+    "ru": "детей без отметок?",
+    "en": "children with no attendance record?",
+    "de": "Kinder ohne Anwesenheitseintrag?"
+  },
+  "Участников:": {
+    "ru": "Детей:",
+    "en": "Children:",
+    "de": "Kinder:"
+  },
+  "Первые участники:": {
+    "ru": "Первые дети:",
+    "en": "First children:",
+    "de": "Erste Kinder:"
+  },
+  "Созвучие — учёт хора": {
+    "ru": "Созвучие — учёт детской группы",
+    "en": "Sozvuchie — children’s group attendance",
+    "de": "Sozvuchie — Kindergruppenverwaltung"
+  },
+  "Добавить спевку: {0}": {
+    "ru": "Добавить занятие: {0}",
+    "en": "Add lesson: {0}",
+    "de": "Gruppenstunde hinzufügen: {0}"
+  },
+  "Спевки": {
+    "ru": "Занятия",
+    "en": "Lessons",
+    "de": "Gruppenstunden"
+  },
+  "Спевок": {
+    "ru": "Занятий",
+    "en": "Lessons",
+    "de": "Gruppenstunden"
+  },
+  "На спевках": {
+    "ru": "На занятиях",
+    "en": "At lessons",
+    "de": "Bei Gruppenstunden"
+  },
+  "На собраниях": {
+    "ru": "На служениях",
+    "en": "At services",
+    "de": "Bei Gottesdiensten"
+  },
+  "На сколько опаздывали": {
+    "ru": "На сколько опаздывали",
+    "en": "How late children arrived",
+    "de": "Dauer der Verspätungen"
+  },
+  "Опоздания участников за выбранный и предыдущий периоды": {
+    "ru": "Опоздания детей за выбранный и предыдущий периоды",
+    "en": "Children’s late arrivals for the selected and previous periods",
+    "de": "Verspätungen der Kinder im gewählten und vorherigen Zeitraum"
+  },
+  "Проведено спевок": {
+    "ru": "Проведено занятий",
+    "en": "Lessons held",
+    "de": "Durchgeführte Gruppenstunden"
+  },
+  "Спевки, служения и выступления со статусом «Завершена». Планы не учитываются.": {
+    "ru": "Занятия, служения и другие события со статусом «Завершена». Планы не учитываются.",
+    "en": "Completed lessons, services and other events. Planned events are excluded.",
+    "de": "Abgeschlossene Gruppenstunden, Gottesdienste und sonstige Termine. Geplante Termine zählen nicht."
+  },
+  "Сравнение долей посещений. Участники учитываются в своей текущей партии.": {
+    "ru": "Сравнение долей посещений. Дети учитываются в своей текущей подгруппе.",
+    "en": "Comparison of attendance rates. Children are counted in their current subgroup.",
+    "de": "Vergleich der Anwesenheitsquoten. Kinder werden ihrer aktuellen Untergruppe zugeordnet."
+  },
+  "Число произведений на собраниях и спевках. Одинаковое произведение в одной встрече считается один раз.": {
+    "ru": "Число участий на служениях и занятиях. Одинаковое участие в одной встрече считается один раз.",
+    "en": "Number of activities at services and lessons. The same activity is counted once per event.",
+    "de": "Anzahl der Beiträge bei Gottesdiensten und Gruppenstunden. Derselbe Beitrag wird pro Termin einmal gezählt."
+  },
+  "Разучивали на спевках": {
+    "ru": "Подготовка на занятиях",
+    "en": "Prepared at lessons",
+    "de": "Vorbereitung in Gruppenstunden"
+  },
+  "Сколько разных произведений прозвучало на собраниях в каждом периоде.": {
+    "ru": "Число разных названий, отмеченных на служениях в каждом периоде.",
+    "en": "The number of distinct activities recorded at services in each period.",
+    "de": "Anzahl unterschiedlicher Beiträge bei Gottesdiensten in jedem Zeitraum."
+  },
+  "Испытательный срок · только спевки": {
+    "ru": "Испытательный срок · только занятия",
+    "en": "Probation · lessons only",
+    "de": "Probezeit · nur Gruppenstunden"
+  },
+  "По участникам": {
+    "ru": "По детям",
+    "en": "By child",
+    "de": "Nach Kindern"
+  },
+  "Посещаемость участников": {
+    "ru": "Посещаемость детей",
+    "en": "Child attendance",
+    "de": "Anwesenheit der Kinder"
+  },
+  "Любой получатель ссылки увидит имена и посещения участников.": {
+    "ru": "Любой получатель ссылки увидит имена и посещения детей.",
+    "en": "Anyone with the link will see children’s names and attendance.",
+    "de": "Alle Personen mit diesem Link können die Namen und Anwesenheit der Kinder sehen."
+  },
+  "Выберите только те разделы, которые хотите перенести. Для посещаемости новых хористов отметьте также «Состав хористов». Пустые ячейки останутся неотмеченными. Фотографии, PDF и архивы не принимаются — нужен сам файл таблицы.": {
+    "ru": "Выберите только те разделы, которые хотите перенести. Для посещаемости новых детей отметьте также «Дети». Пустые ячейки останутся неотмеченными. Фотографии, PDF и архивы не принимаются — нужен сам файл таблицы.",
+    "en": "Select only the sections you want to transfer. To import attendance for new children, also select “Children”. Empty cells will remain unmarked. Photos, PDFs and archives are not accepted — upload the spreadsheet file itself.",
+    "de": "Wählen Sie nur die Bereiche aus, die Sie übernehmen möchten. Wählen Sie für die Anwesenheit neuer Kinder auch „Kinder“ aus. Leere Zellen bleiben ohne Eintrag. Fotos, PDFs und Archive werden nicht angenommen – benötigt wird die Tabellendatei selbst."
+  },
+  "Общий для всего коллектива. Время спевок не пересчитывается.": {
+    "ru": "Общий для всего коллектива. Время занятий не пересчитывается.",
+    "en": "Shared by the whole group. Lesson times are not recalculated.",
+    "de": "Gilt für das gesamte Team. Die Uhrzeiten werden nicht umgerechnet."
+  },
+  "В «Составе» добавьте хористов, а в «Настройках» задайте дни и время регулярных спевок. После этого можно вести посещаемость и репертуар.": {
+    "ru": "Откройте раздел «Дети» и добавьте детей. В настройках задайте дни и время занятий, чтобы они появились в календаре.",
+    "en": "Open Children and add the children. In Settings, choose the days and times for your lessons so they appear in the calendar.",
+    "de": "Öffnen Sie „Kinder“ und tragen Sie die Kinder ein. Legen Sie in den Einstellungen die Wochentage und Uhrzeiten für die Gruppenstunden fest. Die Termine erscheinen dann im Kalender."
+  },
+  "Проверяйте название коллектива в верхней полосе перед вводом. Состав, встречи, песни и отчёты относятся к выбранному хору.": {
+    "ru": "Проверяйте название коллектива в верхней полосе перед вводом. Состав, встречи, песни и отчёты относятся к выбранному коллективу.",
+    "en": "Check the group’s name in the top bar before entering data. Children, events, songs and reports belong to the selected group.",
+    "de": "Prüfen Sie vor der Eingabe das Teamnamen in der oberen Leiste. Kinder, Termine, Lieder und Berichte gehören zum ausgewählten Team."
+  },
+  "«Посещаемость» — расписание встреч и отметки «Был / Не был». «Состав» — хористы, партии, периоды участия и список дирижёров.": {
+    "ru": "В разделе «Посещаемость» — расписание и отметки. В разделе «Дети» — карточки, подгруппы, история участия и список руководителей.",
+    "en": "Attendance shows the schedule and attendance marks. Under Children, you can find profiles, subgroups, membership history and group leaders.",
+    "de": "Unter „Anwesenheit“ finden Sie den Terminplan und die Anwesenheitseinträge. Unter „Kinder“ finden Sie die einzelnen Profile, Untergruppen, den Mitgliedschaftsverlauf und die Gruppenleiter."
+  },
+  "«Исполняемый репертуар» — произведения хора на спевках и собраниях, дирижёры, общий список произведений и их статистика.": {
+    "ru": "В разделе «Участия» можно записать, чем занималась группа на занятиях и на служениях, кто отвечал за каждую запись, и посмотреть статистику.",
+    "en": "Open Participation to record activities at lessons and services, name the leader for each activity and view the statistics.",
+    "de": "Unter „Beteiligungen“ können Sie Aktivitäten bei Gruppenstunden und Gottesdiensten eintragen, für jede Aktivität eine Leitung angeben und die Statistik ansehen."
+  },
+  "«Импортировать таблицы» переносит состав, посещаемость, репертуар и общее пение с помощью Codex. Колокольчик в верхней полосе показывает ответы по импорту.": {
+    "ru": "«Импортировать таблицы» переносит состав, посещаемость, журнал участий и общее пение с помощью Codex. Колокольчик в верхней полосе показывает ответы по импорту.",
+    "en": "“Import spreadsheets” transfers children, attendance, activity log and congregational singing using Codex. The bell in the top bar shows replies about imports.",
+    "de": "„Tabellen importieren“ überträgt mit Codex Kinder, Anwesenheit, Programm und Gemeindegesang. Die Glocke in der oberen Leiste zeigt Antworten zu Importen."
+  },
+  "Отметьте нужные разделы: посещаемость, исполненный репертуар, общее пение, состав хористов. Для посещаемости новых участников выбирайте и состав.": {
+    "ru": "Отметьте нужные разделы: посещаемость, участия, общее пение, состав детей. Для посещаемости новых детей выбирайте и состав.",
+    "en": "Select the sections you need: attendance, participation, congregational singing and children. To import attendance for new children, select children as well.",
+    "de": "Wählen Sie die gewünschten Bereiche: Anwesenheit, Beteiligungen, Gemeindegesang und Kinder. Wählen Sie beim Anwesenheitsimport für neue Kinder auch den Kinderliste."
+  },
+  "Состав и дирижёры": {
+    "ru": "Состав и руководители",
+    "en": "Children and leaders",
+    "de": "Kinder und Gruppenleiter"
+  },
+  "Хористы, партии, паузы и история участия": {
+    "ru": "Дети, подгруппы, паузы и история участия",
+    "en": "Children, subgroups, breaks and membership history",
+    "de": "Kinder, Untergruppen, Pausen und Mitgliedschaftsverlauf"
+  },
+  "Как добавить хориста и указать его партию?": {
+    "ru": "Как добавить ребёнка и указать его подгруппу?",
+    "en": "How do I add a child and specify their subgroup?",
+    "de": "Wie füge ich ein Kind hinzu und gebe seine Untergruppe an?"
+  },
+  "Откройте «Состав» → «Добавить хориста». Введите имя и фамилию.": {
+    "ru": "Откройте «Дети» → «Добавить ребёнка». Введите имя и фамилию.",
+    "en": "Open “Children” → “Add child”. Enter the first name and surname.",
+    "de": "Öffnen Sie „Kinder“ → „Kind hinzufügen“. Geben Sie Vor- und Nachnamen ein."
+  },
+  "Укажите реальную дату вступления и выберите «Основной состав» либо «Испытательный срок», затем сохраните.": {
+    "ru": "Укажите реальную дату вступления и выберите «Основной состав» либо «Испытательный срок», затем сохраните.",
+    "en": "Enter the actual joining date and choose “Regular membership” or “Probation”, then save.",
+    "de": "Geben Sie das tatsächliche Eintrittsdatum ein und wählen Sie „Feste Mitgliedschaft“ oder „Probezeit“. Speichern Sie anschließend."
+  },
+  "После сохранения участник появится в составе. Счётчики сверху показывают активный состав по партиям и всего, а также число людей на паузе и на испытательном сроке.": {
+    "ru": "После сохранения ребёнок появится в составе. Счётчики сверху показывают активный состав по подгруппам и всего, а также число людей на паузе и на испытательном сроке.",
+    "en": "After saving, the child will appear in the roster. The counters at the top show active children by subgroup and in total, as well as the number of people on a break and in a trial period.",
+    "de": "Nach dem Speichern erscheint die Person in der Kinderliste. Die Zähler oben zeigen die aktiven Kinder nach Untergruppe und insgesamt sowie die Anzahl der Personen in einer Pause oder Probezeit."
+  },
+  "Как найти хориста и отфильтровать состав по партии?": {
+    "ru": "Как найти ребёнка и отфильтровать состав по подгруппе?",
+    "en": "How do I find a child and filter children by subgroup?",
+    "de": "Wie finde ich ein Kind und filtere die Kinder nach Untergruppe?"
+  },
+  "В «Составе» введите имя или фамилию в поле «Поиск по имени». Рядом нажмите «Сопрано», «Альт», «Тенор» или «Бас». Поиск и фильтр партии работают вместе.": {
+    "ru": "В разделе «Дети» введите имя или фамилию в поле «Поиск по имени». Чтобы сузить список, выберите подгруппу.",
+    "en": "Search by first or last name in the roster. Select a subgroup to narrow the results.",
+    "de": "Suchen Sie in der Liste nach Vor- oder Nachnamen. Wählen Sie eine Untergruppe, um die Ergebnisse einzugrenzen."
+  },
+  "Повторное нажатие выбранной партии снимает фильтр. Чтобы снова увидеть всех, также очистите поиск и при необходимости включите «Показать выбывших».": {
+    "ru": "Повторное нажатие выбранной подгруппы снимает фильтр. Чтобы снова увидеть всех, также очистите поиск и при необходимости включите «Показать выбывших».",
+    "en": "Selecting the same subgroup again removes the filter. To see everyone again, also clear the search and, if needed, enable “Show children who left”.",
+    "de": "Erneutes Auswählen der gleichen Untergruppe hebt den Filter auf. Löschen Sie auch die Suche, um wieder alle zu sehen, und aktivieren Sie bei Bedarf „Ausgeschiedene anzeigen“."
+  },
+  "Строка «Показано» сообщает число найденных карточек. Верхние счётчики относятся ко всему составу и не меняются от поиска или фильтра.": {
+    "ru": "Строка «Показано» сообщает число найденных карточек. Верхние счётчики относятся ко всему составу и не меняются от поиска или фильтра.",
+    "en": "The “Shown” line gives the number of matching cards. The counters at the top refer to all children and do not change with a search or filter.",
+    "de": "Die Zeile „Angezeigt“ nennt die Anzahl der gefundenen Karten. Die oberen Zähler beziehen sich auf alle Kinder und ändern sich durch Suche oder Filter nicht."
+  },
+  "Состав хора: поиск, четыре фильтра партий, счётчики и карточки участников": {
+    "ru": "Состав группы: поиск, фильтры подгрупп, счётчики и карточки детей",
+    "en": "Roster with search, subgroup filters, totals and child cards",
+    "de": "Kinderliste mit Suche, Untergruppenfiltern, Summen und Kinderkarten"
+  },
+  "Как исправить имя или партию участника?": {
+    "ru": "Как исправить имя или подгруппу ребёнка?",
+    "en": "How do I correct a child’s name or subgroup?",
+    "de": "Wie korrigiere ich den Namen oder die Untergruppe eines Kindes?"
+  },
+  "В «Составе» найдите участника и нажмите кнопку «⋯» в его карточке.": {
+    "ru": "В разделе «Дети» найдите ребёнка и нажмите кнопку «⋯» в его карточке.",
+    "en": "Find the child in “Children” and select “⋯” on their card.",
+    "de": "Suchen Sie die Person unter „Kinder“ und wählen Sie „⋯“ auf ihrer Karte."
+  },
+  "Исправьте имя, фамилию или партию и сохраните. Прежние отметки останутся у этого участника.": {
+    "ru": "Исправьте имя, фамилию или подгруппу и сохраните. Прежние отметки останутся у этого ребёнка.",
+    "en": "Correct the first name, surname or subgroup and save. Previous attendance marks remain with this child.",
+    "de": "Korrigieren Sie Vorname, Nachname oder Untergruppe und speichern Sie. Frühere Anwesenheitsmarkierungen bleiben dieser Person zugeordnet."
+  },
+  "Для смены фамилии редактируйте существующую карточку. Создание второй карточки разделит историю на двух участников.": {
+    "ru": "Для смены фамилии редактируйте существующую карточку. Создание второй карточки разделит историю на двух детей.",
+    "en": "To change a surname, edit the existing card. Creating a second card splits the history between two children.",
+    "de": "Bearbeiten Sie bei einer Namensänderung die bestehende Karte. Eine zweite Karte verteilt den Verlauf auf zwei Kinder."
+  },
+  "В «Составе» нажмите на кнопку текущего статуса участника: «Активный», «Пауза» или «Выбыл».": {
+    "ru": "В разделе «Дети» нажмите на кнопку текущего статуса ребёнка: «Активный», «Пауза» или «Выбыл».",
+    "en": "In “Children”, select the child’s current status button: “Active”, “On leave” or “Left the group”.",
+    "de": "Wählen Sie unter „Kinder“ die Schaltfläche mit dem aktuellen Status der Person: „Aktiv“, „Pausiert“ oder „Ausgeschieden“."
+  },
+  "Для возвращения выберите «Активный» с датой возвращения. Чтобы найти выбывшего участника, включите «Показать выбывших».": {
+    "ru": "Для возвращения выберите «Активный» с датой возвращения. Чтобы найти выбывшего ребёнка, включите «Показать выбывших».",
+    "en": "For a returning child, choose “Active” with the return date. To find a former child, enable “Show former children”.",
+    "de": "Wählen Sie für eine Rückkehr „Aktiv“ mit dem Rückkehrdatum. Aktivieren Sie „Ausgeschiedene anzeigen“, um ein aus der Gruppe ausgeschiedenes Kind zu finden."
+  },
+  "В этом же окне раскройте «История изменений», чтобы проверить все переходы. Подробная история также доступна в статистике участника.": {
+    "ru": "В этом же окне раскройте «История изменений», чтобы проверить все переходы. Подробная история также доступна в статистике ребёнка.",
+    "en": "In the same window, expand “Change history” to review all transitions. Detailed history is also available in the child’s statistics.",
+    "de": "Öffnen Sie im selben Fenster „Änderungsverlauf“, um alle Übergänge zu prüfen. Ein ausführlicher Verlauf ist auch in der Statistik der Person verfügbar."
+  },
+  "Как работает испытательный срок и почему хорист не виден на встрече?": {
+    "ru": "Как работает испытательный срок и почему ребёнок не виден на встрече?",
+    "en": "How does the trial period work, and why is a child missing from an event?",
+    "de": "Wie funktioniert die Probezeit und warum fehlt ein Kind bei einem Termin?"
+  },
+  "Участник на испытательном сроке включается в спевки, но не в служения и выступления. Его кнопка «Активный» выделена жёлтым.": {
+    "ru": "Ребёнок на испытательном сроке включается в занятия, но не в служения и другие события. Его кнопка «Активный» выделена жёлтым.",
+    "en": "A child in a trial period is included in lessons, but not in services or other events. Their “Active” button is highlighted in yellow.",
+    "de": "Ein Kind in der Probezeit wird bei Gruppenstunden berücksichtigt, jedoch nicht bei Gottesdiensten oder sonstigen Terminen. Seine Schaltfläche „Aktiv“ ist gelb hervorgehoben."
+  },
+  "Чтобы перевести его в основной состав, откройте статус, оставьте «Активный», выберите «Основной состав» и нужную дату.": {
+    "ru": "Чтобы перевести его в основной состав, откройте статус, оставьте «Активный», выберите «Основной состав» и нужную дату.",
+    "en": "To move them to regular membership, open the status, keep “Active”, choose “Regular membership” and set the appropriate date.",
+    "de": "Öffnen Sie für den Wechsel in die Stammbesetzung den Status, lassen Sie „Aktiv“ ausgewählt und wählen Sie „Feste Mitgliedschaft“ sowie das passende Datum."
+  },
+  "Если участника нет в посещаемости, проверьте выбранную партию, тип встречи, дату вступления и периоды участия.": {
+    "ru": "Если ребёнка нет в посещаемости, проверьте выбранную подгруппу, тип встречи, дату вступления и периоды участия.",
+    "en": "If a child is missing from attendance, check the selected subgroup, event type, joining date and membership periods.",
+    "de": "Wenn eine Person in der Anwesenheit fehlt, prüfen Sie die ausgewählte Untergruppe, die Terminart, das Eintrittsdatum und die Mitgliedschaftszeiträume."
+  },
+  "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре старой спевки; их прежние отметки смотрите в «Статистике».": {
+    "ru": "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Дети на текущей паузе и выбывшие скрыты даже при просмотре прошлого занятия; их прежние отметки смотрите в «Статистике».",
+    "en": "The attendance screen shows people who are active now and belonged to the group on the event date. Children currently on a break or who have left are hidden even when viewing an old lesson; see their previous marks in “Statistics”.",
+    "de": "Die Anwesenheitsansicht zeigt Personen, die derzeit aktiv sind und am Datum des Termins zur Besetzung gehörten. Personen, die aktuell pausieren oder ausgeschieden sind, bleiben auch bei einer alten Gruppenstunde ausgeblendet; frühere Markierungen finden Sie unter „Statistik“."
+  },
+  "Откройте «Состав» и прокрутите до блока «Дирижёры». В новом хоре список пуст. Здесь появляются только добавленные вами имена и дирижёры из репертуара этого хора. Введите одно имя и нажмите «Добавить дирижёра».": {
+    "ru": "Откройте «Дети» и прокрутите до блока «Руководители». В новом коллективе список пуст. Здесь появляются только добавленные вами имена и руководители из журнала участий этого коллектива. Введите одно имя и нажмите «Добавить руководителя».",
+    "en": "Open “Children” and scroll to “Leaders”. The list is empty for a new group. It contains only names you have added and leaders from this group’s activity log. Enter one name and select “Add leader”.",
+    "de": "Öffnen Sie „Kinder“ und scrollen Sie zu „Gruppenleiter“. Bei einem neuen Team ist die Liste leer. Hier erscheinen nur von Ihnen hinzugefügte Namen und Gruppenleiter aus dem Programm dieses Teams. Geben Sie einen Namen ein und wählen Sie „Gruppenleiter hinzufügen“."
+  },
+  "Список дирижёров не даёт доступа к кабинету. Помощников приглашают отдельно в настройках. Чтобы помощник управлял дирижёрами, ему нужны просмотр «Состава» и редактирование «Исполняемого репертуара». Регенты и пианисты общего пения имеют свои списки.": {
+    "ru": "Чтобы помощник мог управлять списком руководителей, дайте ему доступ на просмотр раздела «Дети» и редактирование раздела «Участия». Помощников приглашают в настройках. Регенты и пианисты общего пения ведутся отдельно.",
+    "en": "To let an assistant manage leaders, grant view access to Children and edit access to Participation. Invite assistants in Settings. Congregational singing has separate lists of song leaders and pianists.",
+    "de": "Damit Assistenten die Liste der Gruppenleiter pflegen können, brauchen sie Leserechte für „Kinder“ und Bearbeitungsrechte für „Beteiligungen“. Assistenten werden in den Einstellungen eingeladen. Vorsänger und Pianisten werden im Gemeindegesang separat geführt."
+  },
+  "Как настроить регулярные спевки один или два раза в неделю?": {
+    "ru": "Как настроить регулярные занятия один или два раза в неделю?",
+    "en": "How do I schedule regular lessons once or twice a week?",
+    "de": "Wie plane ich regelmäßige Gruppenstunden einmal oder zweimal pro Woche?"
+  },
+  "Владелец коллектива открывает «Настройки» → «Регулярные спевки» → «Выбрать дни недели» или «Изменить расписание».": {
+    "ru": "Владелец коллектива открывает «Настройки» → «Регулярные занятия» → «Выбрать дни недели» или «Изменить расписание».",
+    "en": "The group owner opens “Settings” → “Regular lessons” → “Choose weekdays” or “Edit schedule”.",
+    "de": "Der Teaminhaber öffnet „Einstellungen“ → „Regelmäßige Gruppenstunden“ → „Wochentage auswählen“ oder „Zeitplan ändern“."
+  },
+  "Выберите первый день и, если нужно, второй. Для одной спевки оставьте «Один раз в неделю» во втором поле.": {
+    "ru": "Выберите первый день и, если нужно, второй. Для одного занятия оставьте «Один раз в неделю» во втором поле.",
+    "en": "Choose the first day and, if needed, a second. For one lesson, leave “Once a week” in the second field.",
+    "de": "Wählen Sie den ersten Tag und bei Bedarf einen zweiten. Lassen Sie für eine Gruppenstunde im zweiten Feld „Einmal pro Woche“ ausgewählt."
+  },
+  "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Спевки появятся автоматически.": {
+    "ru": "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Занятия появятся автоматически.",
+    "en": "Set the shared time and a start date of today or later, then save. Lessons will appear automatically.",
+    "de": "Legen Sie die gemeinsame Uhrzeit und ein Startdatum ab heute fest und speichern Sie. Die Gruppenstunden erscheinen automatisch."
+  },
+  "Как добавить разовую спевку, собрание или выступление?": {
+    "ru": "Как добавить разовое занятие, служение или другое событие?",
+    "en": "How do I add a one-off lesson, service or other event?",
+    "de": "Wie füge ich eine einmalige Gruppenstunde, einen Gottesdienst oder einen sonstigen Termin hinzu?"
+  },
+  "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Спевка» или «Собрание». Нажатие на число или свободное место календарной ячейки также открывает форму спевки с этой датой.": {
+    "ru": "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Занятие» или «Служение». Нажатие на число или свободное место календарной ячейки также открывает форму занятия с этой датой.",
+    "en": "In “Attendance”, select the plus next to the month and choose “Lesson” or “Service”. Selecting a day number or an empty area of a calendar cell also opens the lesson form with that date.",
+    "de": "Wählen Sie unter „Anwesenheit“ das Plus neben dem Monat und anschließend „Gruppenstunde“ oder „Gottesdienst“. Ein Tippen auf die Tageszahl oder einen freien Bereich des Kalenderfelds öffnet ebenfalls das Terminformular mit diesem Datum."
+  },
+  "Спевку или собрание можно добавить и из «Исполняемого репертуара»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись репертуара, не меняя отметки посещаемости.": {
+    "ru": "Занятие или служение можно добавить и из раздела «Участия»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись журнала участий, не меняя отметки посещаемости.",
+    "en": "You can also add a lesson or service from “Participation”, using the buttons above the calendar or the plus beside the selected date. For owners and assistants allowed to edit attendance, this creates a shared event; an assistant without that permission adds an activity log entry without changing attendance marks.",
+    "de": "Sie können eine Gruppenstunde oder einen Gottesdienst auch unter „Beteiligungen“ hinzufügen: mit den Schaltflächen über dem Kalender oder dem Plus am ausgewählten Datum. Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit entsteht ein gemeinsamer Termin; Assistenten ohne dieses Recht fügen einen Programmeintrag hinzu, ohne Anwesenheitsmarkierungen zu ändern."
+  },
+  "Откройте «Посещаемость», выберите встречу за сегодня или прошедшую дату и найдите карточку хориста.": {
+    "ru": "Откройте «Посещаемость», выберите встречу за сегодня или прошедшую дату и найдите карточку ребёнка.",
+    "en": "Open “Attendance”, select an event for today or a past date and find the child’s card.",
+    "de": "Öffnen Sie „Anwesenheit“, wählen Sie einen heutigen oder vergangenen Termin und suchen Sie die Karte des Kindes."
+  },
+  "Кнопки партий показывают только выбранную партию. Повторное нажатие той же партии возвращает всех участников.": {
+    "ru": "Кнопки подгрупп показывают только выбранную подгруппу. Повторное нажатие той же подгруппы возвращает всех детей.",
+    "en": "Subgroup buttons show only the selected part. Selecting the same part again brings back all children.",
+    "de": "Die Untergruppentasten zeigen nur die gewählte Untergruppe. Erneutes Auswählen derselben Untergruppe zeigt wieder alle Kinder."
+  },
+  "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами партий и завершением спевки": {
+    "ru": "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами подгрупп и завершением занятия",
+    "en": "Example attendance cards with “Present” and “Absent” buttons, subgroup filters and lesson completion",
+    "de": "Beispiel für Anwesenheitskarten mit „Anwesend“ und „Abwesend“, Untergruppenfiltern und Terminabschluss"
+  },
+  "Что делает кнопка «Отметить остальных»?": {
+    "ru": "Что делает кнопка «Отметить остальных»?",
+    "en": "What does “Mark the remaining children” do?",
+    "de": "Was bewirkt „Übrige Kinder erfassen“?"
+  },
+  "Сначала отметьте отсутствующих и опоздавших по отдельности.": {
+    "ru": "Сначала отметьте отсутствующих и опоздавших по отдельности.",
+    "en": "First mark absent and late children individually.",
+    "de": "Markieren Sie zunächst Abwesende und Verspätete einzeln."
+  },
+  "Нажмите «Отметить остальных» и проверьте количество в окне подтверждения. После сохранения все участники без отметок станут присутствовавшими.": {
+    "ru": "Нажмите «Отметить остальных» и проверьте количество в окне подтверждения. После сохранения все дети без отметок станут присутствовавшими.",
+    "en": "Select “Mark the remaining children” and check the count in the confirmation window. After saving, all children without a mark will be marked present.",
+    "de": "Wählen Sie „Übrige Kinder erfassen“ und prüfen Sie die Anzahl im Bestätigungsfenster. Nach dem Speichern gelten alle bisher unmarkierten Kinder als anwesend."
+  },
+  "В карточке хориста на встрече нажмите «⋯» → «Опоздание». Количество минут необязательно. Сохраните.": {
+    "ru": "В карточке ребёнка на встрече нажмите «⋯» → «Опоздание». Количество минут необязательно. Сохраните.",
+    "en": "On the child’s card for the event, select “⋯” → “Lateness”. The number of minutes is optional. Save.",
+    "de": "Wählen Sie auf der Karte des Kindes beim Termin „⋯“ → „Verspätung“. Die Minutenangabe ist optional. Speichern Sie anschließend."
+  },
+  "Опоздавший считается присутствовавшим; в статистике опоздание отмечается отдельно. Чтобы убрать опоздание, нажмите выбранную кнопку «Был», снимая отметку, затем нажмите «Был» ещё раз — сохранится обычное присутствие.": {
+    "ru": "Опоздавший считается присутствовавшим; в статистике опоздание отмечается отдельно. Чтобы убрать опоздание, нажмите выбранную кнопку «Был», снимая отметку, затем нажмите «Был» ещё раз — сохранится обычное присутствие.",
+    "en": "A late child counts as present; lateness is shown separately in statistics. To remove lateness, select the active “Present” button to clear the mark, then select “Present” again to save ordinary attendance.",
+    "de": "Eine verspätete Person gilt als anwesend; die Verspätung wird in der Statistik separat erfasst. Wählen Sie zum Entfernen der Verspätung die aktive Schaltfläche „Anwesend“, um die Markierung zu löschen, und danach erneut „Anwesend“. So wird normale Anwesenheit gespeichert."
+  },
+  "Зачем завершать спевку и можно ли исправлять её позже?": {
+    "ru": "Зачем завершать занятие и можно ли исправлять его позже?",
+    "en": "Why complete a lesson, and can I correct it later?",
+    "de": "Warum sollte ich eine Gruppenstunde abschließen und kann ich sie später korrigieren?"
+  },
+  "После проверки отметок нажмите «Завершить спевку» в карточке встречи.": {
+    "ru": "После проверки отметок нажмите «Завершить занятие» в карточке встречи.",
+    "en": "After checking the marks, select “Finish lesson” on the event card.",
+    "de": "Wählen Sie nach Prüfung der Markierungen „Gruppenstunde abschließen“ auf der Terminkarte."
+  },
+  "После завершения появится «Проведена», а встреча войдёт в статистику посещаемости. Неотмеченные участники останутся без отметки.": {
+    "ru": "После завершения появится «Проведена», а встреча войдёт в статистику посещаемости. Неотмеченные дети останутся без отметки.",
+    "en": "After completion, “Completed” appears and the event is included in attendance statistics. Unmarked children remain without a mark.",
+    "de": "Nach dem Abschluss erscheint „Durchgeführt“ und der Termin wird in der Anwesenheitsstatistik berücksichtigt. Unmarkierte Kinder bleiben ohne Markierung."
+  },
+  "Отметки завершённой встречи можно исправить; статистика пересчитается. Доступность конкретного хориста зависит от его текущего и исторического статуса.": {
+    "ru": "Отметки завершённой встречи можно исправить; статистика пересчитается. Доступность конкретного ребёнка зависит от его текущего и исторического статуса.",
+    "en": "You can correct marks for a completed event; statistics will be recalculated. Whether a particular child is available depends on their current and historical status.",
+    "de": "Sie können Markierungen eines abgeschlossenen Termins korrigieren; die Statistik wird neu berechnet. Ob ein bestimmtes Kind verfügbar ist, hängt von seinem aktuellen und früheren Status ab."
+  },
+  "Для восстановления откройте ту же встречу → «⋯» → «Восстановить спевку». Старые отметки сохранятся.": {
+    "ru": "Для восстановления откройте ту же встречу → «⋯» → «Восстановить занятие». Старые отметки сохранятся.",
+    "en": "To restore it, open the same event → “⋯” → “Restore lesson”. Previous marks are preserved.",
+    "de": "Öffnen Sie zur Wiederherstellung denselben Termin → „⋯“ → „Gruppenstunde wiederherstellen“. Frühere Markierungen bleiben erhalten."
+  },
+  "В календаре показаны воскресенья, дни спевок и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.": {
+    "ru": "В календаре показаны воскресенья, дни занятий и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.",
+    "en": "The calendar shows Sundays, lesson days and saved events outside the schedule. Select a date to open the editor below the calendar.",
+    "de": "Der Kalender zeigt Sonntage, Wochentage und gespeicherte Termine außerhalb des Terminplans. Wählen Sie ein Datum, um den Editor unter dem Kalender zu öffnen."
+  },
+  "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить спевку» / «Добавить собрание» над календарём.": {
+    "ru": "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить занятие» / «Добавить служение» над календарём.",
+    "en": "Choose a date and event. If the event does not exist yet, select the plus beside the date or “Add lesson” / “Add service” above the calendar.",
+    "de": "Wählen Sie Datum und Termin. Falls es den Termin noch nicht gibt, wählen Sie das Plus am Datum oder „Gruppenstunde hinzufügen“ / „Gottesdienst hinzufügen“ über dem Kalender."
+  },
+  "«Произведения» показывает число собраний и спевок по каждой песне. Встречи считаются отдельно, а повтор песни внутри одной встречи — один раз.": {
+    "ru": "Для каждого названия видно, сколько раз оно встречалось на занятиях и на служениях. Повтор названия в одной встрече учитывается один раз.",
+    "en": "For each activity, you can see how often it was recorded at lessons and services. Repeated entries for the same activity in one event count once.",
+    "de": "Für jede Aktivität sehen Sie, wie oft sie bei Gruppenstunden und Gottesdiensten eingetragen wurde. Mehrfache Einträge derselben Aktivität an einem Termin zählen einmal."
+  },
+  "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «хор не участвовал» исключаются. Спевки и исполнения на собраниях показаны раздельно.": {
+    "ru": "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «коллектив не участвовал» исключаются. Занятия и участия в служениях показаны раздельно.",
+    "en": "Entries up to and including today are counted. Future and cancelled events, as well as archived “group did not participate” entries, are excluded. Lessons and contributions at services are shown separately.",
+    "de": "Einträge bis einschließlich heute werden berücksichtigt. Zukünftige und abgesagte Termine sowie Archiveinträge „Gruppe hat nicht teilgenommen“ sind ausgeschlossen. Gruppenstunden und Beteiligungen in Gottesdiensten werden getrennt angezeigt."
+  },
+  "В статистике репертуара выберите «Давно не пели». Здесь показаны произведения, последнее исполнение которых на собрании было больше полугода назад.": {
+    "ru": "В статистике откройте список редких участий. В нём собраны названия, у которых последняя дата участия на служениях была больше полугода назад.",
+    "en": "Open the list of activities with no recent entries. It shows activities last recorded at services more than six months ago.",
+    "de": "Die Liste der länger zurückliegenden Aktivitäten in der Statistik zeigt Titel, die vor mehr als sechs Monaten zum letzten Mal bei Gottesdiensten eingetragen wurden."
+  },
+  "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее исполнение и последняя спевка.": {
+    "ru": "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее участие и последнее занятие.",
+    "en": "This list uses the entire history, not the selected year. It shows the last participation and last lesson side by side.",
+    "de": "Diese Liste verwendet den gesamten Verlauf statt des ausgewählten Jahres. Sie zeigt die letzte Beteiligung und die letzte Gruppenstunde nebeneinander."
+  },
+  "Служения, номера песен, регенты и пианисты": {
+    "ru": "Служения, номера песен, регенты и пианисты",
+    "en": "Services, song numbers, song leaders and pianists",
+    "de": "Gottesdienste, Liednummern, Vorsänger und Pianisten"
+  },
+  "Если встреч не видно, проверьте период и завершение спевок. Запланированная встреча не войдёт в посещаемость до «Завершить спевку».": {
+    "ru": "Если встреч не видно, проверьте период и завершение занятий. Запланированная встреча не войдёт в посещаемость до «Завершить занятие».",
+    "en": "If events are missing, check the period and whether lessons are complete. A planned event is not included in attendance statistics until you select “Finish lesson”.",
+    "de": "Falls Termine fehlen, prüfen Sie den Zeitraum und den Abschluss der Gruppenstunden. Ein geplanter Termin zählt erst nach „Gruppenstunde abschließen“ zur Anwesenheitsstatistik."
+  },
+  "Отмены, освобождения и незаполненные отметки исключаются из процента. Опоздавший считается присутствовавшим.": {
+    "ru": "Отмены, освобождения и незаполненные отметки исключаются из процента. Опоздавший считается присутствовавшим.",
+    "en": "Cancellations, excused marks and unfilled marks are excluded from the percentage. Late children count as present.",
+    "de": "Absagen, Entschuldigungen und fehlende Markierungen werden vom Prozentsatz ausgeschlossen. Verspätete gelten als anwesend."
+  },
+  "Чем отличаются «Таблица», «По участникам» и «По датам»?": {
+    "ru": "Чем отличаются «Таблица», «По детям» и «По датам»?",
+    "en": "What is the difference between “Table”, “By child” and “By date”?",
+    "de": "Was unterscheidet „Tabelle“, „Nach Kindern“ und „Nach Datum“?"
+  },
+  "«По участникам» показывает карточки. Нажмите участника, чтобы открыть сетку дат посещений и историю состава.": {
+    "ru": "«По детям» показывает карточки. Нажмите ребёнка, чтобы открыть сетку дат посещений и историю состава.",
+    "en": "“By child” shows cards. Select a child to open a grid of attendance dates and their membership history.",
+    "de": "„Nach Kindern“ zeigt Karten. Wählen Sie ein Kind, um ein Raster der Anwesenheitsdaten und seinen Mitgliedschaftsverlauf zu öffnen."
+  },
+  "При доступе к соответствующим разделам в кабинете дополнительно видны исполнения на собраниях, произведения на спевках, разнообразие и самые частые произведения, встречи с записанным репертуаром и отдельный график общего пения. Повтор одного хорового произведения в одной встрече считается один раз. Запись на спевке показывает, что произведение разучивали, а не подтверждает, что его уже выучили.": {
+    "ru": "При доступе к журналу участий графики показывают, что группа готовила на занятиях, с чем участвовала на служениях и какие названия повторялись чаще. Одно название учитывается один раз за встречу. Для общего пения есть отдельный график.",
+    "en": "With access to the activity log, you can see activities prepared at lessons, contributions at services and the activities recorded most often. Each title counts once per event. Congregational singing has its own chart.",
+    "de": "Mit Zugriff auf das Aktivitätenprotokoll sehen Sie, was bei Gruppenstunden vorbereitet wurde, welche Beiträge es bei Gottesdiensten gab und welche Aktivitäten am häufigsten eingetragen wurden. Jeder Titel zählt pro Termin einmal. Für den Gemeindegesang gibt es ein eigenes Diagramm."
+  },
+  "В новых встречах «Всего хористов» — ожидаемый состав, включая освобождённых и неотмеченных. В импортированных встречах итог основан на известных отметках исходной таблицы.": {
+    "ru": "В новых встречах «Всего детей» — ожидаемый состав, включая освобождённых и неотмеченных. В импортированных встречах итог основан на известных отметках исходной таблицы.",
+    "en": "For new events, “Total children” means the expected roster, including excused and unmarked children. For imported events, the total is based on known marks in the original spreadsheet.",
+    "de": "Bei neuen Terminen bezeichnet „Kinder insgesamt“ die erwartete Besetzung einschließlich entschuldigter und unmarkierter Kinder. Bei importierten Terminen beruht die Summe auf den bekannten Markierungen der Ursprungstabelle."
+  },
+  "Пустые ячейки старой таблицы не доказывают отсутствие человека и не становятся пропусками. Поэтому исторический итог может быть меньше сегодняшнего количества участников.": {
+    "ru": "Пустые ячейки старой таблицы не доказывают отсутствие человека и не становятся пропусками. Поэтому исторический итог может быть меньше сегодняшнего количества детей.",
+    "en": "Empty cells in an old spreadsheet do not prove that someone was absent and do not become absences. A historical total may therefore be lower than today’s child count.",
+    "de": "Leere Zellen einer alten Tabelle belegen keine Abwesenheit und werden nicht zu Fehlzeiten. Daher kann eine historische Summe kleiner als die heutige Kinderzahl sein."
+  },
+  "В полной таблице некоторые выбывшие участники скрыты. Для просмотра прежних посещений и переходов используйте «По участникам» и личную карточку.": {
+    "ru": "В полной таблице некоторые выбывшие дети скрыты. Для просмотра прежних посещений и переходов используйте «По детям» и личную карточку.",
+    "en": "Some children who left are hidden in the full table. To view earlier attendance and status changes, use “By child” and the personal card.",
+    "de": "In der vollständigen Tabelle sind einige ausgeschiedene Kinder ausgeblendet. Für frühere Anwesenheiten und Statuswechsel verwenden Sie „Nach Kindern“ und die persönliche Karte."
+  },
+  "«Всего хористов» на конкретной встрече не равно числу уникальных имён за все годы.": {
+    "ru": "«Всего детей» на конкретной встрече не равно числу уникальных имён за все годы.",
+    "en": "“Total children” for a particular event is not the number of unique names across all years.",
+    "de": "„Kinder insgesamt“ bei einem bestimmten Termin entspricht nicht der Anzahl unterschiedlicher Namen über alle Jahre."
+  },
+  "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время спевок остаётся указанным при создании.": {
+    "ru": "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время занятий остаётся указанным при создании.",
+    "en": "The time zone is shared by the group. Once saved, it does not change when people travel or use assistants’ devices; lesson times remain as entered when created.",
+    "de": "Die Zeitzone gilt für das gesamte Team. Nach dem Speichern ändert sie sich weder durch Reisen noch durch Geräte der Assistenten; Uhrzeiten bleiben wie bei der Erstellung angegeben."
+  },
+  "Как дать хористам ссылку на статистику без регистрации?": {
+    "ru": "Как дать детям ссылку на статистику без регистрации?",
+    "en": "How do I give children a statistics link without registration?",
+    "de": "Wie gebe ich Kindern einen Statistiklink ohne Registrierung?"
+  },
+  "В «Статистике» выберите период и нажмите «Поделиться». Те же настройки есть в «Настройках» → «Статистика для хористов».": {
+    "ru": "В «Статистике» выберите период и нажмите «Поделиться». Те же настройки есть в «Настройках» → «Статистика для детей».",
+    "en": "In “Statistics”, choose a period and select “Share”. The same options are in “Settings” → “Statistics for children”.",
+    "de": "Wählen Sie unter „Statistik“ einen Zeitraum und anschließend „Teilen“. Dieselben Optionen finden Sie unter „Einstellungen“ → „Statistik für Kinder“."
+  },
+  "Владелец задаёт права отдельно для посещаемости, состава, репертуара, общего пения и статистики. «Нет доступа» скрывает раздел, «Только просмотр» позволяет читать и скачивать его данные, «Просмотр и редактирование» разрешает изменения.": {
+    "ru": "Владелец задаёт права отдельно для посещаемости, состава, журнала участий, общего пения и статистики. «Нет доступа» скрывает раздел, «Только просмотр» позволяет читать и скачивать его данные, «Просмотр и редактирование» разрешает изменения.",
+    "en": "The owner sets separate permissions for attendance, children, activity log, congregational singing and statistics. “No access” hides the section, “View only” allows reading and downloading its data, and “View and edit” allows changes.",
+    "de": "Der Inhaber legt die Rechte für Anwesenheit, Kinder, Programm, Gemeindegesang und Statistik einzeln fest. „Kein Zugriff“ blendet den Bereich aus, „Nur ansehen“ erlaubt das Lesen und Herunterladen seiner Daten, „Ansehen und bearbeiten“ erlaubt Änderungen."
+  },
+  "JSON включает всю сохранённую историю независимо от периода PDF: состав, отметки, встречи, репертуар, общее пение, отдельные личные словари, расписания и настройки. Статистика внутри файла рассчитана за выбранный период.": {
+    "ru": "JSON включает всю сохранённую историю независимо от периода PDF: состав, отметки, встречи, журнал участий, общее пение, отдельные личные словари, расписания и настройки. Статистика внутри файла рассчитана за выбранный период.",
+    "en": "JSON includes the entire saved history regardless of the PDF period: children, attendance marks, events, activity log, congregational singing, separate personal dictionaries, schedules and settings. Statistics within the file are calculated for the selected period.",
+    "de": "JSON enthält unabhängig vom PDF-Zeitraum den gesamten gespeicherten Verlauf: Kinder, Anwesenheitsmarkierungen, Termine, Programm, Gemeindegesang, separate persönliche Wörterbücher, Terminpläne und Einstellungen. Die Statistik in der Datei wird für den ausgewählten Zeitraum berechnet."
+  },
+  "Пароли и действующие ссылки доступа не выгружаются. Импорт переносит состав, встречи, отметки, репертуар и общее пение; расписание, права и другие настройки после переноса проверяйте отдельно.": {
+    "ru": "Пароли и действующие ссылки доступа не выгружаются. Импорт переносит состав, встречи, отметки, журнал участий и общее пение; расписание, права и другие настройки после переноса проверяйте отдельно.",
+    "en": "Passwords and active access links are not exported. Import transfers children, events, attendance marks, activity log and congregational singing; check the schedule, permissions and other settings separately after transfer.",
+    "de": "Passwörter und aktive Zugriffslinks werden nicht exportiert. Der Import überträgt Kinder, Termine, Anwesenheitsmarkierungen, Programm und Gemeindegesang; prüfen Sie Terminplan, Rechte und andere Einstellungen nach der Übertragung separat."
+  },
+  "Нажмите «Скачать PDF» у нужного раздела: посещаемость, исполняемый репертуар, общее пение, состав, статистика или настройки. Каждый раздел скачивается отдельным цветным файлом. Помощнику доступны только разрешённые разделы; PDF настроек — владельцу.": {
+    "ru": "Нажмите «Скачать PDF» у нужного раздела: посещаемость, участия, общее пение, состав, статистика или настройки. Каждый раздел скачивается отдельным цветным файлом. Помощнику доступны только разрешённые разделы; PDF настроек — владельцу.",
+    "en": "Select “Download PDF” for the section you need: attendance, participation, congregational singing, children, statistics or settings. Each section downloads as a separate colour file. Assistants can access only permitted sections; the settings PDF is owner-only.",
+    "de": "Wählen Sie „PDF herunterladen“ beim gewünschten Bereich: Anwesenheit, Beteiligungen, Gemeindegesang, Kinder, Statistik oder Einstellungen. Jeder Bereich wird als separate Farbdatei heruntergeladen. Assistenten haben nur Zugriff auf erlaubte Bereiche; das Einstellungs-PDF ist dem Inhaber vorbehalten."
+  },
+  "Посещаемость печатается вертикально. Даты разбиваются на блоки по 10, фамилии и заголовки повторяются. Большой список участников продолжается на следующих страницах.": {
+    "ru": "Посещаемость печатается вертикально. Даты разбиваются на блоки по 10, фамилии и заголовки повторяются. Большой список детей продолжается на следующих страницах.",
+    "en": "Attendance prints in portrait orientation. Dates are split into blocks of 10, with surnames and headings repeated. Long list of childrens continue on subsequent pages.",
+    "de": "Die Anwesenheit wird im Hochformat gedruckt. Daten werden in Zehnerblöcke aufgeteilt; Nachnamen und Überschriften werden wiederholt. Lange Kinderlisten werden auf Folgeseiten fortgesetzt."
+  },
+  "Создайте новый пустой коллектив. До импорта не добавляйте участников, расписание, встречи, репертуар или списки общего пения.": {
+    "ru": "Создайте новый пустой коллектив. До импорта не добавляйте детей, расписание, встречи, журнал участий или списки общего пения.",
+    "en": "Create a new empty group. Before importing, do not add children, a schedule, events, activity log or congregational singing lists.",
+    "de": "Erstellen Sie ein neues leeres Team. Fügen Sie vor dem Import keine Kinder, Terminpläne, Termine, Programmeinträge oder Gemeindegesangslisten hinzu."
+  },
+  "Проверьте предпросмотр: количество участников и событий, первые имена и предупреждения. Нажмите «Перенести данные».": {
+    "ru": "Проверьте предпросмотр: количество детей и событий, первые имена и предупреждения. Нажмите «Перенести данные».",
+    "en": "Check the preview: child and event counts, the first names listed and warnings. Select “Transfer data”.",
+    "de": "Prüfen Sie die Vorschau: Anzahl der Kinder und Termine, die ersten angezeigten Namen und Warnungen. Wählen Sie „Daten übertragen“."
+  },
+  "Добавление участников и встреч, настройки, импорт, выгрузка, сохранение репертуара и общего пения требуют интернета. При ошибке автосохранения ввод остаётся в открытом редакторе, но отдельной офлайн-очереди песен нет.": {
+    "ru": "Добавление детей и встреч, настройки, импорт, выгрузка, сохранение журнала участий и общего пения требуют интернета. При ошибке автосохранения ввод остаётся в открытом редакторе, но отдельной офлайн-очереди песен нет.",
+    "en": "Adding children and events, changing settings, importing, exporting, and saving activity log or congregational singing require internet. If automatic saving fails, your input remains in the open editor, but there is no separate offline song queue.",
+    "de": "Das Hinzufügen von Kindern und Terminen, Einstellungen, Import, Export sowie das Speichern von Programm und Gemeindegesang erfordern Internet. Bei einem Fehler beim automatischen Speichern bleiben die Eingaben im geöffneten Editor erhalten; eine separate Offline-Warteschlange für Lieder gibt es nicht."
+  },
+  "Язык сохраняется для вашего аккаунта на всех устройствах и не меняет язык других участников хора.": {
+    "ru": "Язык сохраняется для вашего аккаунта на всех устройствах и не меняет язык других детей коллектива.",
+    "en": "The language is saved for your account across all devices and does not change the language of other children.",
+    "de": "Die Sprache wird für Ihr Konto auf allen Geräten gespeichert und ändert die Sprache anderer Kinder nicht."
+  },
+  "В каждом коллективе задайте права на посещаемость, состав, репертуар, общее пение и статистику. Переключатель «Доступ к коллективу» позволяет скрыть коллектив и позднее восстановить те же права.": {
+    "ru": "В каждом коллективе задайте права на посещаемость, состав, журнал участий, общее пение и статистику. Переключатель «Доступ к коллективу» позволяет скрыть коллектив и позднее восстановить те же права.",
+    "en": "Set access to attendance, children, activity log, congregational singing and statistics for each group. Use the group access switch to hide a group and later restore the same permissions.",
+    "de": "Legen Sie für jedes Team die Rechte für Anwesenheit, Kinder, Programm, Gemeindegesang und Statistik fest. Mit dem Schalter für den Teamzugriff können Sie ein Team ausblenden und später dieselben Rechte wiederherstellen."
+  },
+  "Участников с отметками": {
+    "ru": "Детей с отметками",
+    "en": "Children with records",
+    "de": "Kinder mit Einträgen"
+  },
+  "Итоги по участникам": {
+    "ru": "Итоги по детям",
+    "en": "Totals by child",
+    "de": "Auswertung nach Kind"
+  },
+  "Участник / партия": {
+    "ru": "Ребёнок / подгруппа",
+    "en": "Child / subgroup",
+    "de": "Kind / Untergruppe"
+  },
+  "Опоздания по участникам": {
+    "ru": "Опоздания по детям",
+    "en": "Late arrivals by child",
+    "de": "Verspätungen nach Kind"
+  },
+  "В выбранном периоде нет встреч и участников.": {
+    "ru": "В выбранном периоде нет встреч и детей.",
+    "en": "No events or children in the selected period.",
+    "de": "Keine Termine oder Kinder im ausgewählten Zeitraum."
+  },
+  "+ был · Н нет · О опоздал · ? нет отметки · — вне состава · ОСВ освобождён · ОТМ отмена · * вне итогов": {
+    "ru": "+ был · Н нет · О опоздал · ? нет отметки · — вне состава · ОСВ освобождён · ОТМ отмена · * вне итогов",
+    "en": "+ present · A absent · L late · ? no record · — outside group · EXC excused · CANC cancelled · * excluded from totals",
+    "de": "+ anwesend · F fehlt · V verspätet · ? kein Eintrag · — nicht im Team · ENT entschuldigt · ABG abgesagt · * nicht in Gesamtwerten"
+  },
+  "Участник не найден": {
+    "ru": "Ребёнок не найден",
+    "en": "Child not found",
+    "de": "Kind nicht gefunden"
+  },
+  "Выберите один или два дня спевок": {
+    "ru": "Выберите один или два дня занятий",
+    "en": "Select one or two lesson days",
+    "de": "Wählen Sie einen oder zwei Wochentage"
+  },
+  "Будущую спевку пока нельзя завершить": {
+    "ru": "Будущее занятие пока нельзя завершить",
+    "en": "A future lesson cannot be completed yet",
+    "de": "Eine zukünftige Gruppenstunde kann noch nicht abgeschlossen werden"
+  },
+  "Спевка отменена. Сначала восстановите её.": {
+    "ru": "Занятие отменено. Сначала восстановите его.",
+    "en": "This lesson is cancelled. Restore it first.",
+    "de": "Diese Gruppenstunde ist abgesagt. Stellen Sie sie zuerst wieder her."
+  },
+  "Отмечать посещаемость можно в день спевки или позже": {
+    "ru": "Отмечать посещаемость можно в день занятия или позже",
+    "en": "Attendance can be recorded on the lesson day or later",
+    "de": "Anwesenheit kann am Wochentag oder später erfasst werden"
+  },
+  "Участник на паузе или выбыл. Верните его через «Состав» с датой возвращения.": {
+    "ru": "Ребёнок на паузе или выбыл. Верните его через «Дети» с датой возвращения.",
+    "en": "This child is on a break or has left. Reinstate them under “Children” with their return date.",
+    "de": "Dieses Kind pausiert oder ist ausgeschieden. Nehmen Sie es unter „Kinder“ mit dem Rückkehrdatum wieder auf."
+  },
+  "Участник не входит в состав на эту дату. Проверьте историю статусов.": {
+    "ru": "Ребёнок не входит в состав на эту дату. Проверьте историю статусов.",
+    "en": "This person was not in the group on this date. Check their status history.",
+    "de": "Diese Person gehört an diesem Datum nicht zum Team. Prüfen Sie den Statusverlauf."
+  },
+  "Повторный идентификатор участника": {
+    "ru": "Повторный идентификатор ребёнка",
+    "en": "Duplicate child ID",
+    "de": "Doppelte Kind-ID"
+  },
+  "Отметки неизвестного участника": {
+    "ru": "Отметки неизвестного ребёнка",
+    "en": "Attendance records for an unknown child",
+    "de": "Anwesenheitseinträge für ein unbekanntes Kind"
+  },
+  "По истории отметок: {0} спевок без отметок, {1} дней с последней отметки.": {
+    "ru": "По истории отметок: {0} занятий без отметок, {1} дней с последней отметки.",
+    "en": "Based on attendance history: {0} lessons without records, {1} days since the last record.",
+    "de": "Laut Anwesenheitsverlauf: {0} Gruppenstunden ohne Eintrag, {1} Tage seit dem letzten Eintrag."
+  },
+  "Выберите собрание или спевку": {
+    "ru": "Выберите служение или занятие",
+    "en": "Select a service or lesson",
+    "de": "Wählen Sie einen Gottesdienst oder eine Gruppenstunde"
+  },
+  "Имя совпадает с существующим хористом, но партия или личность неоднозначна. Уточните полное имя.": {
+    "ru": "Имя совпадает с существующим ребёнком, но подгруппа или личность неоднозначна. Уточните полное имя.",
+    "en": "The name matches an existing child, but the subgroup or identity is unclear. Please clarify the full name.",
+    "de": "Der Name stimmt mit einem bestehenden Kind überein, aber Untergruppe oder Identität sind unklar. Bitte präzisieren Sie den vollständigen Namen."
+  },
+  "Достигнут лимит 500 хористов.": {
+    "ru": "Достигнут лимит 500 детей.",
+    "en": "The limit of 500 children has been reached.",
+    "de": "Das Limit von 500 Kindern wurde erreicht."
+  },
+  "Есть однофамильцы. Уточните имя и партию.": {
+    "ru": "Есть однофамильцы. Уточните имя и подгруппу.",
+    "en": "There are children with the same surname. Clarify the name and subgroup.",
+    "de": "Es gibt Kinder mit gleichem Nachnamen. Präzisieren Sie den Namen und die Untergruppe."
+  },
+  "Хорист «{0}» не найден. Добавьте его в состав с датой начала участия, затем ответьте здесь.": {
+    "ru": "Ребёнок «{0}» не найден. Добавьте его в состав с датой начала участия, затем ответьте здесь.",
+    "en": "Child “{0}” was not found. Add them to the list of children with their joining date, then reply here.",
+    "de": "Das Kind „{0}“ wurde nicht gefunden. Fügen Sie es mit dem Eintrittsdatum zur Kinderliste hinzu und antworten Sie dann hier."
+  },
+  "«{0}» не входит в состав на эту дату. Уточните историю участия в разделе «Состав», затем ответьте здесь.": {
+    "ru": "«{0}» не входит в состав на эту дату. Уточните историю участия в разделе «Дети», затем ответьте здесь.",
+    "en": "“{0}” was not in the group on this date. Clarify their membership history under “Children”, then reply here.",
+    "de": "„{0}“ gehört an diesem Datum nicht zum Team. Präzisieren Sie den Mitgliedschaftsverlauf unter „Kinder“ und antworten Sie dann hier."
+  },
+  "Карточка изменилась. Откройте её заново.": {
+    "ru": "Карточка изменилась. Откройте её заново.",
+    "en": "The child details have changed. Reopen the card.",
+    "de": "Die Kinderdaten haben sich geändert. Öffnen Sie die Karte erneut."
+  },
+  "Такой участник уже добавлен в состав": {
+    "ru": "Такой ребёнок уже добавлен в состав",
+    "en": "This child is already on the roster",
+    "de": "Dieses Kind ist bereits in der Besetzung"
+  },
+  "Для удаления участника с отметками нужно право редактирования посещаемости.": {
+    "ru": "Для удаления ребёнка с отметками нужно право редактирования посещаемости.",
+    "en": "You need permission to edit attendance to delete a child with attendance records.",
+    "de": "Zum Löschen eines Kindes mit Anwesenheitseinträgen benötigen Sie Bearbeitungsrechte für die Anwesenheit."
+  },
+  "Карточка или отметки изменились. Откройте карточку заново.": {
+    "ru": "Карточка или отметки изменились. Откройте карточку заново.",
+    "en": "The child details or attendance records have changed. Reopen the child card.",
+    "de": "Die Kinderdaten oder Anwesenheitseinträge haben sich geändert. Öffnen Sie die Kinderkarte erneut."
+  },
+  "Удалить участника «{0}»? Его история участия и отметки посещаемости будут удалены безвозвратно.": {
+    "ru": "Удалить ребёнка «{0}»? Его история участия и отметки посещаемости будут удалены безвозвратно.",
+    "en": "Delete “{0}”? Their membership history and attendance records will be permanently deleted.",
+    "de": "„{0}“ löschen? Der Mitgliedschaftsverlauf und die Anwesenheitseinträge werden endgültig gelöscht."
+  },
+  "Удалить участника": {
+    "ru": "Удалить ребёнка",
+    "en": "Delete child",
+    "de": "Kind löschen"
+  },
+  "Участник удалён": {
+    "ru": "Ребёнок удалён",
+    "en": "Child deleted",
+    "de": "Kind gelöscht"
+  },
+  "Выберите доступ к каждому коллективу. Режим «По разделам» позволяет отдельно настроить посещаемость, состав, репертуар, общее пение и статистику.": {
+    "ru": "Выберите доступ к каждому коллективу. Режим «По разделам» позволяет отдельно настроить посещаемость, состав, журнал участий, общее пение и статистику.",
+    "en": "Choose access for each group. Select “By section” to set separate permissions for attendance, children, activity log, group singing and statistics.",
+    "de": "Wählen Sie den Zugriff für jedes Team. Mit „Nach Bereich“ können Sie Anwesenheit, Kinder, Programm, Gemeindegesang und Statistik einzeln einstellen."
+  }
+}

@@ -1,12 +1,12 @@
 import {tr,translated,uiLocale,voiceLabel,eventLabel} from '@/lib/i18n.mjs';
 import React from 'react';
-import {useDesktopTransition} from './desktop-motion';
+import {useViewTransition} from './view-motion';
 
 
 export const calendarStatusLabels:Record<string,string>=translated({held:'Проведена',cancelled:'Отменена',planned:'Запланирована'});
 export const calendarStatusSymbols:Record<string,string>={held:'✓',cancelled:'×',planned:'·'};
 export function RehearsalCalendar({month,today,events,selected,onSelect,onAdd,disabled=false,label=tr("Месячный календарь спевок"),showEventLegend=true}:{month:string;today:string;events:any[];selected?:string;onSelect:(id:string)=>void;onAdd?:(date:string)=>void;disabled?:boolean;label?:string;showEventLegend?:boolean}) {
- const calendarMotion=useDesktopTransition<HTMLDivElement>(month);
+ const calendarMotion=useViewTransition<HTMLDivElement>(month);
  const [year,number]=month.split('-').map(Number);
  const offset=(new Date(year,number-1,1,12).getDay()+6)%7;
  const count=new Date(year,number,0,12).getDate();

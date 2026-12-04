@@ -94,3 +94,35 @@ test('Files, jobs, replies, worker leases and notifications are isolated between
  const job=service.claim();assert.equal(job.context.name,'Choir alice');assert.ok(!JSON.stringify(job).includes('bob'));
  const rejected=await service.internal({method:'POST',headers:{authorization:'Bearer test-worker'}},new URL('https://choir.test/internal/table-import/result'),Buffer.from(JSON.stringify({...job,lease:'wrong',plan:{}})));assert.equal(rejected.status,409);
 });
+test('Member contacts are scoped to a choir even when two accounts use the same member ID and name',async t=>{
+ const f=fixture(t);
+ const contacts={alice:{phone:'+441632960101',birthday:'1980-02-29'},bob:{phone:'+441632960102',birthday:'1988-03-12'}};
+ const name='Одинаковое имя';
+ for(const user of ['alice','bob']){
+  const path='choirs/choir-'+user;
+  const command={id:'edit-contact',revision:0,type:'memberEdit',payload:{memberId:'member',name,voice:'Альт',...contacts[user]}};
+  assert.equal((await f.call(user,path+'/command',command)).status,200);
+ }
+ for(const user of ['alice','bob']){
+  const other=user==='alice'?'bob':'alice',path='choirs/choir-'+user;
+  const doc=(await f.call(user,path)).data;
+  const m=doc.state.members[0];
+  assert.deepEqual([m.phone,m.birthday],[contacts[user].phone,contacts[user].birthday]);
+  assert.equal((await f.call(other,path)).status,403);
+  const write={id:'another-edit',type:'memberEdit',revision:doc.revision,payload:{memberId:'member',name,voice:'Альт',...contacts[other]}};
+  assert.equal((await f.call(other,path+'/command',write)).status,403);
+  assert.deepEqual((await f.call(user,path)).data.state.members,[m]);
+  const s=doc.state;
+  s.share.enabled=true;s.share.names=true;s.editors=['helper'];
+  s.editorPermissions={helper:{attendance:'view',members:'none',statistics:'view',singing:'none',repertoire:'none'}};
+  const save=()=>f.db.prepare('UPDATE choirs SET state=? WHERE id=?').run(JSON.stringify(s),'choir-'+user);
+  save();
+  for(const [actor,endpoint] of [[null,'public/'+s.share.token],['helper',path],['helper',path+'/stats'],['helper',path+'/export']]){
+   const r=await f.call(actor,endpoint);assert.equal(r.status,200);
+   for(const secret of [m.phone,m.birthday])assert.ok(!JSON.stringify(r.data).includes(secret));
+  }
+  s.editorPermissions.helper.members='view';save();
+  assert.equal((await f.call('helper',path)).data.state.members[0].phone,m.phone);
+  assert.equal((await f.call('helper',path+'/command',write)).status,403);
+ }
+});

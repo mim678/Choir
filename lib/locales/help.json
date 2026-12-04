@@ -1,4 +1,10 @@
 {
+  "Для первого открытия коллектива или проверки прав помощника нужен интернет.": {"en":"Connect to the internet to open a group for the first time or verify assistant access.","de":"Stellen Sie eine Internetverbindung her, um eine Gruppe erstmals zu öffnen oder die Zugriffsrechte einer Assistenz zu prüfen."},
+  "Защитить данные от автоматической очистки": {"en":"Protect data from automatic removal","de":"Daten vor automatischem Löschen schützen"},
+  "Браузер включил постоянное хранение данных сайта.": {"en":"Your browser has enabled persistent storage for this site.","de":"Ihr Browser hat die dauerhafte Speicherung für diese Website aktiviert."},
+  "Браузер использует обычное хранилище. При нехватке места он может очистить данные сайта.": {"en":"Your browser is using standard storage. It may clear site data if space runs low.","de":"Ihr Browser verwendet den normalen Speicher. Bei Platzmangel kann er Websitedaten löschen."},
+  "В чате поддержки можно набрать вопрос без интернета. Текст восстановится после перезапуска на этом устройстве. Для отправки подключитесь к сети, при необходимости прикрепите файлы заново и нажмите «Отправить».": {"en": "You can type a support question offline. The text will be restored when you reopen the app on this device. To send it, go online, reattach any files if needed and press “Send”.", "de": "Sie können Ihre Frage im Support-Chat offline eingeben. Wenn Sie die App auf diesem Gerät erneut öffnen, wird der Text wiederhergestellt. Stellen Sie zum Senden eine Internetverbindung her, hängen Sie bei Bedarf Dateien erneut an und tippen Sie auf „Senden“."},
+  "Коллектив недоступен. Скачайте очередь, чтобы сохранить свои изменения.": {"en":"This group is unavailable. Download the queue to keep your changes.","de":"Diese Gruppe ist nicht verfügbar. Laden Sie die Warteschlange herunter, um Ihre Änderungen zu behalten."},
   "Общее пение": {
     "en": "Congregational singing",
     "de": "Gemeindegesang"
@@ -67,9 +73,9 @@
     "en": "“Performed repertoire” contains the choir’s pieces at rehearsals and services, conductors, the complete list of pieces and their statistics.",
     "de": "„Aufgeführtes Repertoire“ enthält die Chorwerke aus Proben und Gottesdiensten, die Chorleiter, das gesamte Werkverzeichnis und die zugehörigen Statistiken."
   },
-  "«Общее пение» — отдельный календарь песен общины, регенты, пианисты и отчёт «Что пели».": {
-    "en": "“Congregational singing” contains a separate calendar of congregational songs, song leaders, pianists and the “Songs sung” report.",
-    "de": "„Gemeindegesang“ enthält einen eigenen Kalender der Gemeindelieder, Vorsänger, Pianisten und den Bericht „Gesungene Lieder“."
+  "Вкладка «Общее пение» доступна только коллективам типа «Хор». Здесь ведут календарь песен общины и открывают отчёт «Что пели».": {
+    "en": "The Congregational singing tab is available only for choirs. It contains the calendar of congregational songs and the Songs sung report.",
+    "de": "Der Bereich „Gemeindegesang“ ist nur für Chöre verfügbar. Hier finden Sie den Kalender der Gemeindelieder und den Bericht „Gesungene Lieder“."
   },
   "«Статистика» в боковой панели показывает посещаемость, опоздания и графики. «Настройки» управляют коллективом, расписанием и доступом; там же находится «Выгрузка и печать». «Инструкции» открывают этот справочник.": {
     "en": "“Statistics” in the sidebar shows attendance, lateness and charts. “Settings” manages the choir, schedule and access; it also contains “Export and print”. “Instructions” opens this guide.",
@@ -699,9 +705,9 @@
     "en": "If an event simply did not take place, use “Cancel with a reason” in attendance. You need permission to edit attendance to do this.",
     "de": "Falls ein Termin einfach nicht stattgefunden hat, verwenden Sie in der Anwesenheit „Mit Begründung absagen“. Dafür benötigen Sie das entsprechende Bearbeitungsrecht."
   },
-  "В «Общем репертуаре» ранее сохранённое название может остаться даже после удаления из встреч: этот список хранит названия за всю историю.": {
-    "en": "In “Complete repertoire”, a previously saved title may remain even after it has been removed from events: this list keeps titles from the entire history.",
-    "de": "Im „Gesamtrepertoire“ kann ein früher gespeicherter Titel auch nach dem Entfernen aus Terminen bestehen bleiben: Diese Liste enthält Titel aus dem gesamten Verlauf."
+  "Название исчезает из общего репертуара, когда вы удаляете его из последней встречи.": {
+    "en": "A title disappears from the repertoire when you remove it from its last event.",
+    "de": "Ein Titel verschwindet aus dem Gesamtrepertoire, sobald Sie ihn aus seinem letzten Termin entfernen."
   },
   "Как смотреть статистику произведений и дирижёров?": {
     "en": "How do I view statistics for pieces and conductors?",
@@ -743,9 +749,9 @@
     "en": "For the full list, go to “Shared repertoire”: it shows every entered title, rehearsal and service counts over the entire history, and the last performance.",
     "de": "Öffnen Sie für die vollständige Liste das „Gemeinsames Repertoire“: Es zeigt alle eingetragenen Titel, die Proben- und Gottesdienstanzahlen über den gesamten Verlauf sowie die letzte Aufführung."
   },
-  "Названия, оставшиеся только в словаре, могут иметь нулевые счётчики. Для возвращения к датам нажмите «К календарю».": {
-    "en": "Titles that remain only in the dictionary may have zero counts. To return to dates, select “Back to calendar”.",
-    "de": "Titel, die nur noch im Wörterbuch stehen, können Zähler mit null haben. Wählen Sie „Zum Kalender“, um zu den Daten zurückzukehren."
+  "Чтобы вернуться к датам, нажмите «К календарю».": {
+    "en": "Select “Back to calendar” to return to the dates.",
+    "de": "Wählen Sie „Zum Kalender“, um zu den Terminen zurückzukehren."
   },
   "Служения, номера песен, регенты и пианисты": {
     "en": "Services, song numbers, song leaders and pianists",
@@ -1203,10 +1209,6 @@
     "en": "In “Settings”, open “Conductor's assistants” → “New invitation”. Enter the assistant’s name.",
     "de": "Öffnen Sie in den „Einstellungen“ „Assistenten des Chorleiters“ → „Neue Einladung“. Geben Sie den Namen des Assistenten ein."
   },
-  "Для посещаемости, состава, исполняемого репертуара и общего пения выберите «Нет доступа», «Только просмотр» или «Просмотр и редактирование». Для статистики можно разрешить просмотр или закрыть доступ.": {
-    "en": "For attendance, members, performed repertoire and congregational singing, choose “No access”, “View only” or “View and edit”. For statistics, you can allow viewing or deny access.",
-    "de": "Wählen Sie für Anwesenheit, Mitglieder, aufgeführtes Repertoire und Gemeindegesang „Kein Zugriff“, „Nur ansehen“ oder „Ansehen und bearbeiten“. Für die Statistik können Sie das Ansehen erlauben oder den Zugriff sperren."
-  },
   "Нажмите «Создать приглашение» и скопируйте ссылку. Помощник открывает её, входит в свой аккаунт и принимает приглашение. Ссылка подключает одного нового помощника.": {
     "en": "Select “Create invitation” and copy the link. The assistant opens it, signs in to their own account and accepts the invitation. The link connects one new assistant.",
     "de": "Wählen Sie „Einladung erstellen“ und kopieren Sie den Link. Der Assistent öffnet ihn, meldet sich mit seinem eigenen Konto an und nimmt die Einladung an. Der Link verbindet einen neuen Assistenten."
@@ -1242,14 +1244,6 @@
   "Как отключить приглашение или убрать помощника?": {
     "en": "How do I disable an invitation or remove an assistant?",
     "de": "Wie deaktiviere ich eine Einladung oder entferne einen Assistenten?"
-  },
-  "«Отключить приглашение» отменяет ещё не использованную ссылку. Создание новой ссылки также отменяет прежнюю.": {
-    "en": "“Disable invitation” cancels an unused link. Creating a new link also cancels the previous one.",
-    "de": "„Einladung deaktivieren“ macht einen noch unbenutzten Link ungültig. Das Erstellen eines neuen Links macht ebenfalls den vorherigen ungültig."
-  },
-  "Для действующего помощника раскройте его имя и нажмите «Убрать доступ». Удаление запрещает дальнейшие запросы к хору.": {
-    "en": "For an existing assistant, expand their name and select “Remove access”. Removal blocks further requests to the choir.",
-    "de": "Öffnen Sie bei einem bestehenden Assistenten dessen Namen und wählen Sie „Zugriff entziehen“. Dadurch werden weitere Anfragen an den Chor gesperrt."
   },
   "Изменение прав не может удалить файлы, которые помощник ранее скачал. Просмотр разрешает скачивание соответствующего раздела.": {
     "en": "Changing permissions cannot delete files an assistant has already downloaded. Viewing permission allows downloading the corresponding section.",
@@ -1454,5 +1448,113 @@
   "Для новых пользователей с английским языком системы сайт открывается на английском. У существующих аккаунтов язык остаётся прежним до ручного изменения.": {
     "en": "For new users whose system language is English, the site opens in English. Existing accounts keep their previous language until it is changed manually.",
     "de": "Für neue Nutzer mit Englisch als Systemsprache öffnet sich die Website auf Englisch. Bei bestehenden Konten bleibt die bisherige Sprache erhalten, bis sie manuell geändert wird."
+  },
+  "Раскройте имя помощника. Чтобы скрыть один коллектив, выберите для него «Нет доступа» и нажмите «Сохранить права». Кнопка «Убрать доступ везде» удаляет помощника из всех ваших коллективов.": {
+    "en": "Open the assistant’s name. To hide one ensemble, select “No access” for it and save the permissions. “Remove access everywhere” removes the assistant from all your ensembles.",
+    "de": "Öffnen Sie den Namen des Assistenten. Um ein Ensemble auszublenden, wählen Sie „Kein Zugriff“ und speichern Sie die Berechtigungen. „Zugriff überall entziehen“ entfernt den Assistenten aus allen Ihren Ensembles."
+  },
+  "В каждом коллективе задайте права на посещаемость, состав, репертуар, общее пение и статистику. Переключатель «Доступ к коллективу» позволяет скрыть коллектив и позднее восстановить те же права.": {
+    "en": "Set access to attendance, members, repertoire, congregational singing and statistics for each ensemble. Use the ensemble access switch to hide an ensemble and later restore the same permissions.",
+    "de": "Legen Sie für jedes Ensemble die Rechte für Anwesenheit, Mitglieder, Repertoire, Gemeindegesang und Statistik fest. Mit dem Schalter für den Ensemblezugriff können Sie ein Ensemble ausblenden und später dieselben Rechte wiederherstellen."
+  },
+  "У каждого помощника своя одноразовая ссылка. В списке «Ожидают принятия» можно изменить права для конкретной ссылки или нажать «Отключить приглашение». Остальные ссылки продолжат действовать.": {
+    "en": "Each assistant has a separate one-use link. Under Pending invitations you can edit permissions for a link or revoke that invitation. All other links stay active.",
+    "de": "Jeder Assistent erhält einen eigenen einmal verwendbaren Link. Unter Offene Einladungen können Sie die Rechte für einen Link ändern oder die Einladung widerrufen. Alle anderen Links bleiben gültig."
+  },
+  "Нажмите «Создать коллектив» или «Новый коллектив», выберите тип, введите название и сохраните.": {
+    "en": "Select “Create group” or “New group”, choose a group type, enter a name and save.",
+    "de": "Wählen Sie „Gruppe erstellen“ oder „Neue Gruppe“, wählen Sie den Gruppentyp, geben Sie einen Namen ein und speichern Sie."
+  },
+  "Нажмите «Новый коллектив», выберите тип и сохраните название. Для переключения используйте список коллективов над основным меню.": {
+    "en": "Select “New group”, choose the type and save the name. Use the group list above the main menu to switch groups.",
+    "de": "Wählen Sie „Neue Gruppe“, wählen Sie den Typ und speichern Sie den Namen. Über die Gruppenliste oberhalb des Hauptmenüs wechseln Sie die Gruppe."
+  },
+  "Как изменить тип коллектива, название или часовой пояс?": {
+    "en": "How do I change the group type, name or time zone?",
+    "de": "Wie ändere ich den Gruppentyp, den Namen oder die Zeitzone?"
+  },
+  "Откройте «Настройки» → «Коллектив». Владелец может выбрать другой тип и нажать «Сохранить». Подписи обновятся, а состав и история сохранятся.": {
+    "en": "Open Settings → Group. The owner can choose a different type and select Save. The labels will update and the roster and history will be preserved.",
+    "de": "Öffnen Sie Einstellungen → Gruppe. Als Eigentümer können Sie einen anderen Typ wählen und speichern. Die Bezeichnungen ändern sich, die Mitgliederliste und der Verlauf bleiben erhalten."
+  },
+  "Помощнику нужен интернет для проверки прав. Владелец может работать со своими коллективами на подготовленном устройстве.": {
+    "en": "Assistants need a connection so their permissions can be checked. Owners can work with their own groups on a prepared device.",
+    "de": "Für die Prüfung der Zugriffsrechte benötigen Assistenzen Internet. Eigentümer können auf einem vorbereiteten Gerät mit ihren eigenen Gruppen arbeiten."
+  },
+  "Дождитесь сохранения ввода. Без интернета владелец может скачать JSON и PDF из копии на устройстве, включая изменения в очереди. Помощник скачивает разрешённые разделы при подключении к серверу.": {
+    "en": "Wait for the editor to finish saving. Offline, owners can download JSON and PDF files from the device copy, including queued changes. Assistants download the sections they can access while connected to the server.",
+    "de": "Warten Sie, bis die Eingabe gespeichert ist. Offline können Eigentümer JSON und PDF aus der Gerätekopie samt ausstehenden Änderungen herunterladen. Assistenzen laden freigegebene Bereiche bei bestehender Serververbindung herunter."
+  },
+  "Работа без сети, очередь изменений и конфликты": {
+    "en": "Working offline, pending changes and conflicts",
+    "de": "Offline arbeiten, ausstehende Änderungen und Konflikte"
+  },
+  "Войдите с интернетом на своём устройстве. В «Настройках» откройте блок «Работа без интернета» и дождитесь готовности приложения и копий всех своих коллективов.": {
+    "en": "Sign in on your device while online. In Settings, check Working offline and wait until the app and copies of all your groups are ready.",
+    "de": "Melden Sie sich auf Ihrem Gerät mit Internet an. Prüfen Sie in den Einstellungen unter „Offline arbeiten“, ob die App und Kopien aller eigenen Gruppen bereit sind."
+  },
+  "Без сети владелец может менять состав, встречи, отметки, расписание, репертуар и общее пение. Сохранённые правки остаются на этом устройстве после закрытия приложения. Статистика учитывает их сразу.": {
+    "en": "Offline, owners can edit members, events, attendance, schedules, repertoire and congregational singing. Saved edits stay on this device when the app closes and appear in statistics immediately.",
+    "de": "Offline können Eigentümer Mitglieder, Termine, Anwesenheit, Zeitpläne, Repertoire und Gemeindegesang bearbeiten. Gespeicherte Änderungen bleiben beim Schließen auf diesem Gerät und fließen sofort in die Statistik ein."
+  },
+  "Когда связь вернётся, оставьте приложение открытым или запустите его снова. Изменения отправятся автоматически. Дождитесь исчезновения очереди перед переходом на другое устройство.": {
+    "en": "When the connection returns, leave the app open or reopen it. Changes will be sent automatically. Wait for the queue to clear before switching devices.",
+    "de": "Lassen Sie die App nach der Wiederverbindung geöffnet oder öffnen Sie sie erneut. Änderungen werden automatisch gesendet. Warten Sie vor einem Gerätewechsel, bis die Warteschlange leer ist."
+  },
+  "Подключение нужно для входа, смены языка аккаунта, создания и удаления коллектива, проверки прав помощника, приглашений, публичных ссылок, импорта и поддержки.": {
+    "en": "Signing in, changing the account language, creating or deleting a group, checking assistant permissions, invitations, public links, imports and support require a connection.",
+    "de": "Für Anmeldung, Änderung der Kontosprache, Erstellen und Löschen von Gruppen, Rechteprüfung, Einladungen, öffentliche Links, Import und Support ist eine Verbindung erforderlich."
+  },
+  "Работайте в обычном окне браузера или установленном приложении. Очистка данных сайта удаляет локальные копии и неотправленные правки. Перед закрытием редактора дождитесь окончания автосохранения.": {
+    "en": "Use a regular browser window or the installed app. Clearing site data removes local copies and unsent edits. Wait for autosave to finish before closing an editor.",
+    "de": "Verwenden Sie ein normales Browserfenster oder die installierte App. Beim Löschen der Websitedaten gehen lokale Kopien und ungesendete Änderungen verloren. Warten Sie vor dem Schließen eines Editors auf die automatische Speicherung."
+  },
+  "Что делать, если изменения остались в очереди?": {
+    "en": "What if changes are still in the queue?",
+    "de": "Was tun, wenn Änderungen in der Warteschlange bleiben?"
+  },
+  "Проверьте связь и нажмите «Синхронизировать». Если сервер обнаружил несовместимое изменение, в приложении появится сообщение об ошибке.": {
+    "en": "Check your connection and select Sync. If the server detects a conflicting change, the app displays an error.",
+    "de": "Prüfen Sie die Verbindung und wählen Sie „Synchronisieren“. Bei einem Konflikt zeigt die App eine Fehlermeldung an."
+  },
+  "Сохраните копию очереди перед разбором. В окне очереди можно убрать неотправленную правку. Если следующие правки зависят от неё, проверьте и их.": {
+    "en": "Download a copy of the queue before resolving it. You can remove an unsent edit from the queue. Check later edits that depend on it.",
+    "de": "Laden Sie vor der Bearbeitung eine Kopie der Warteschlange herunter. Ungesendete Änderungen lassen sich aus der Warteschlange entfernen. Prüfen Sie auch spätere, davon abhängige Änderungen."
+  },
+  "Откройте актуальные данные, внесите нужную правку и проверьте отправку. Для выхода из аккаунта сначала отправьте или разберите очередь.": {
+    "en": "Open the latest data, make the edit again and check it was sent. Send or resolve the queue before signing out.",
+    "de": "Öffnen Sie die aktuellen Daten, bearbeiten Sie den Eintrag erneut und prüfen Sie den Versand. Senden oder klären Sie ausstehende Änderungen vor der Abmeldung."
+  },
+  "Чтобы применить загруженное обновление, закройте все окна приложения и откройте его снова. Переходы и диалоги учитывают системную настройку уменьшения движения.": {
+    "en": "To apply a downloaded update, close all app windows and reopen the app. Transitions and dialogs respect your system’s reduced motion setting.",
+    "de": "Schließen Sie für ein heruntergeladenes Update alle App-Fenster und öffnen Sie die App erneut. Übergänge und Dialoge berücksichtigen die Systemeinstellung für reduzierte Bewegung."
+  },
+  "Не удалось обновить данные на устройстве.": {
+    "en": "Could not update the device copy.",
+    "de": "Die Gerätekopie konnte nicht aktualisiert werden."
+  },
+  "Работа без интернета": {
+    "en": "Working offline",
+    "de": "Offline arbeiten"
+  },
+  "Приложение готово к работе без сети.": {
+    "en": "The app is ready to use offline.",
+    "de": "Die App ist für die Offline-Nutzung bereit."
+  },
+  "Для подготовки откройте приложение с интернетом.": {
+    "en": "Keep the app open while connected to prepare it for offline use.",
+    "de": "Lassen Sie die App zur Vorbereitung mit Internetverbindung geöffnet."
+  },
+  "Коллективов на устройстве: {0} из {1}.": {
+    "en": "Groups on this device: {0} of {1}.",
+    "de": "Gruppen auf diesem Gerät: {0} von {1}."
+  },
+  "Перед выгрузкой дождитесь сохранения ввода.": {
+    "en": "Wait for your edits to finish saving before exporting.",
+    "de": "Warten Sie vor dem Export, bis Ihre Eingaben gespeichert sind."
+  },
+  "Архив формируется из данных на этом устройстве и включает изменения в очереди.": {
+    "en": "The archive uses the data on this device and includes queued edits.",
+    "de": "Das Archiv enthält die Daten auf diesem Gerät einschließlich ausstehender Änderungen."
   }
 }

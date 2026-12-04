@@ -11,7 +11,7 @@ assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Disposable
  page.setDefaultTimeout(12000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'date-add-'+type.name()+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,data){const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'Спевки по выбранной дате'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Спевки по выбранной дате'});
  const doc=()=>api('choirs/'+id);
  async function cmd(type,payload){const d=await doc();return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
  await cmd('member',{name:'Анна',voice:'Сопрано',from:'2020-01-01'});

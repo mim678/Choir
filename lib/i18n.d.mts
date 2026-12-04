@@ -1,4 +1,5 @@
 export type Language='ru'|'en'|'de';
+export type CollectiveType='choir'|'orchestra'|'children'|'youth'|'other';
 export const messages:Record<string,{en:string;de:string}>;
 export const LANGUAGES:Language[];
 export function validLanguage(value:unknown):value is Language;
@@ -8,7 +9,10 @@ export function setLocaleResolver(fn:()=>Language):void;
 export function uiLocale():string;
 export function deviceLanguage(languages?:readonly string[]):Language;
 export function subscribeLanguage(fn:()=>void):()=>void;
-export function tr(source:string,params?:readonly unknown[],selected?:Language):string;
+export function getCollectiveType():CollectiveType;
+export function setCollectiveType(value:unknown):void;
+export function withCollectiveType<T>(value:unknown,fn:()=>T):T;
+export function tr(source:string,params?:readonly unknown[],selected?:Language,type?:CollectiveType):string;
 export function translated<T>(value:T):T;
 export function voiceLabel(value:string):string;
 export function eventLabel(event:any):string;

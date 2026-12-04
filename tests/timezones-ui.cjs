@@ -17,7 +17,7 @@ assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Disposable
   async function open(){await page.goto(base);const dismiss=page.getByRole('button',{name:'Закрыть уведомление об установке'});await dismiss.click()}
   await open();await page.getByRole('button',{name:'Создать коллектив',exact:true}).click();
   const modal=page.getByRole('dialog');assert.equal(await modal.getByLabel('Часовой пояс',{exact:true}).inputValue(),'Asia/Novosibirsk');
-  await modal.getByLabel('Название хора').fill('Хор с поясом устройства');await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'});
+  await modal.getByLabel('Тип коллектива').selectOption('choir');await modal.getByLabel('Название хора').fill('Хор с поясом устройства');await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'});
   const {id}= (await api('choirs')).choirs[0];let doc=await api('choirs/'+id);assert.equal(doc.state.timezone,'Asia/Novosibirsk');
   const zone=page.getByLabel('Часовой пояс',{exact:true});
   async function save(){await page.getByRole('button',{name:'Сохранить',exact:true}).click();await page.getByText('Настройки сохранены',{exact:true}).waitFor();await page.waitForFunction(()=>document.querySelector('.connection')?.textContent.trim()==='Сохранено')}
@@ -36,10 +36,9 @@ assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Disposable
   await open();await nav('Настройки');assert.equal(await zone.inputValue(),'Asia/Novosibirsk');
   const fractional=await zone.locator('option').evaluateAll(options=>options.map(o=>o.value).find(v=>/^Asia\/Kat(h)?mandu$/.test(v)));assert.ok(fractional);await zone.selectOption(fractional);await save();await open();await nav('Настройки');assert.equal(await zone.inputValue(),fractional);
   // Second choir with a saved zone absent from the old eight-option list.
-  const second=await api('choirs',{name:'Второй хор',timezone:'America/Los_Angeles'});await open();await nav('Настройки');
+  const second=await api('choirs',{collectiveType:'choir',name:'Второй хор',timezone:'America/Los_Angeles'});await open();await nav('Настройки');
   if(await page.locator('.mobile-menu').isVisible())await page.getByRole('button',{name:'Открыть меню'}).click();
-  await page.getByLabel('Коллектив',{exact:true}).selectOption(second.id);
-  if(await page.locator('.mobile-menu').isVisible())await page.getByRole('button',{name:'Настройки',exact:true}).click();
+  await page.locator('.choir-list').getByRole('button',{name:'Второй хор',exact:true}).click();
   await page.waitForFunction(()=>document.querySelector('select[name=timezone]')?.value==='America/Los_Angeles');
   await save();assert.equal((await api('choirs/'+second.id)).state.timezone,'America/Los_Angeles');
   for(const width of [320,390,1440]){

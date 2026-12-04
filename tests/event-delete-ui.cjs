@@ -13,7 +13,7 @@ assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname),'Disposable
   await page.addLocatorHandler(page.getByRole('button',{name:'Закрыть уведомление об установке'}),l=>l.click());
   const auth=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'delete-'+engine.name()+Date.now()+'@example.test',password:'Delete-test-1770',action:'register'},maxRedirects:0});assert.equal(auth.status(),303);
   async function api(path,data){const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json()}
-  const {id}=await api('choirs',{name:'Проверка удаления',timezone:'UTC'}),doc=()=>api('choirs/'+id);
+  const {id}=await api('choirs',{collectiveType:'choir',name:'Проверка удаления',timezone:'UTC'}),doc=()=>api('choirs/'+id);
   async function cmd(type,payload){const d=await doc();return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
   const today=new Date().toISOString().slice(0,10),day=page.locator('.calendar-day[data-date="'+today+'"]'),modal=page.getByRole('dialog'),attendance=page.locator('.attendance');
   await cmd('member',{name:'Анна',from:'2020-01-01'});

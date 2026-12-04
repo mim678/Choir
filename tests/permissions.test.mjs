@@ -19,8 +19,13 @@ function fixture(access=permissionsAt('none')){
  const command=(type,payload={},user='helper',extra={})=>call('choirs/c/command',{id:crypto.randomUUID(),revision:row().revision,type,payload,...extra},user);
  return {db,s,row,call,command};
 }
-test('No-access projection and export omit protected content and secrets, stats route is denied',async()=>{
- const f=fixture();try{const before=f.row();for(const path of ['choirs/c','choirs/c/export']){const r=await f.call(path);assert.equal(r.status,200);const data=JSON.stringify(r.data);for(const text of ['Имя','Личная причина','Хоровая песня','Песня общины',f.s.share.token])assert.ok(!data.includes(text),text);assert.deepEqual(r.data.state?.marks||r.data.marks,{})}assert.equal((await f.call('choirs/c/stats')).status,403);assert.deepEqual(f.row(),before)}finally{f.db.close()}
+test('A fully closed collective is absent from the sidebar and denies every direct read',async()=>{
+ const f=fixture();try{
+  const before=f.row();
+  assert.deepEqual((await f.call('choirs')).data.choirs,[]);
+  for(const path of ['choirs/c','choirs/c/export','choirs/c/stats','choirs/c/assistants'])assert.equal((await f.call(path)).status,403,path);
+  assert.deepEqual(f.row(),before);
+ }finally{f.db.close()}
 });
 test('Each viewing grant reveals only its section and required calendar/roster context',async()=>{
  for(const section of ['attendance','members','repertoire','singing','statistics']){
@@ -78,7 +83,7 @@ test('Invitations freeze selected grants; join is one-use, existing helper canno
   const rights={...permissionsAt('view'),repertoire:'edit',singing:'edit',members:'none'};
   assert.equal((await f.command('invite',{enabled:true,permissions:rights,label:'Мария'},'owner')).status,200);
   let state=JSON.parse(f.row().state),token=state.invite;
-  assert.equal((await f.call('join',{token},'helper')).status,200);assert.deepEqual(JSON.parse(f.row().state).editorPermissions.helper,permissionsAt('none'));
+  assert.equal((await f.call('join',{token},'helper')).status,403);assert.deepEqual(JSON.parse(f.row().state).editorPermissions.helper,permissionsAt('none'));
   assert.equal((await f.call('join',{token},'new-helper')).status,200);state=JSON.parse(f.row().state);assert.deepEqual(state.editorPermissions['new-helper'],rights);assert.equal(state.editorLabels['new-helper'],'Мария');assert.equal(state.invite,null);
   assert.equal((await f.call('join',{token},'another')).status,404);
   assert.equal((await f.command('editorAccess',{userId:'helper',permissions:rights,label:'Иван'},'owner')).status,200);
@@ -92,4 +97,135 @@ test('Invitations freeze selected grants; join is one-use, existing helper canno
 test('Legacy helpers retain access; malformed grants fail closed and permission schema rejects unknown fields',async()=>{
  assert.deepEqual(accessFor({},'old'),permissionsAt('edit'));assert.deepEqual(accessFor({editorPermissions:{h:{attendance:'edit'}}},'h'),permissionsAt('none'));
  const f=fixture();try{assert.equal((await f.command('invite',{enabled:true,permissions:{...permissionsAt('view'),extra:'edit'}},'owner')).status,400);assert.equal((await f.command('editorAccess',{userId:'helper',permissions:{attendance:'edit'}},'owner')).status,400)}finally{f.db.close()}
+});
+
+test('One invitation joins only the selected owner collectives with independent permissions',async()=>{
+ const f=fixture(permissionsAt('view'));try{
+  const make=(name,user='owner')=>f.call('choirs',{collectiveType:'choir',name},user).then(r=>r.data.id);
+  const read=await make('Для просмотра'),write=await make('Для правки'),foreign=await make('Другой владелец','elsewhere');
+  const grants={[read]:permissionsAt('view'),[write]:{...permissionsAt('none'),members:'edit'}};
+  const invite=(collectives)=>f.command('invite',{enabled:true,label:'Нина',collectives},'owner');
+  for(const invalid of [{...grants,[foreign]:permissionsAt('view')},{[read]:{attendance:'edit'}},{}])assert.equal((await invite(invalid)).status,400);
+  assert.equal((await invite(grants)).status,200);
+  const token=JSON.parse(f.row().state).invite;
+  const joined=await f.call('join',{token},'nina');assert.equal(joined.status,200);assert.ok([read,write].includes(joined.data.id));
+  assert.equal((await f.call('join',{token},'another')).status,404);
+  const visible=await f.call('choirs',null,'nina');assert.deepEqual(visible.data.choirs.map(c=>c.id).sort(),[read,write].sort());
+  assert.equal((await f.call('choirs/c',null,'nina')).status,403);
+  const doc=id=>f.call('choirs/'+id,null,'nina').then(r=>r.data);
+  const member=async id=>f.call('choirs/'+id+'/command',{id:crypto.randomUUID(),type:'member',revision:(await doc(id)).revision,payload:{name:'Участник',voice:'Бас',from:'2026-11-25',level:'main'}},'nina');
+  assert.equal((await member(read)).status,403);assert.equal((await member(write)).status,200);
+  assert.deepEqual((await doc(read)).access,grants[read]);assert.deepEqual((await doc(write)).access,grants[write]);
+  assert.equal((await f.call('choirs/'+read+'/assistants',null,'nina')).status,403);
+ }finally{f.db.close()}
+});
+
+test('Owner can grant, close, reopen or remove a helper across collectives; other owners remain isolated',async()=>{
+ const f=fixture();try{
+  const other=(await f.call('choirs',{collectiveType:'choir',name:'Второй'},'owner')).data.id;
+  const foreign=(await f.call('choirs',{collectiveType:'choir',name:'Чужой'},'outsider')).data.id;
+  const path='choirs/'+other+'/assistants';
+  const directory=()=>f.call(path,null,'owner').then(r=>r.data);
+  const update=(before,grants,remove=false)=>f.call(path,{userId:'helper',before,grants,label:'Мария',remove},'owner');
+  const before=(await directory()).helpers[0];
+  assert.equal((await update(before,{[foreign]:permissionsAt('edit')})).status,400);
+  const grants={c:permissionsAt('view'),[other]:permissionsAt('edit')};
+  assert.equal((await update(before,grants)).status,200);
+  assert.equal((await update(before,{})).status,409);
+  assert.deepEqual((await f.call('choirs/'+other)).data.access,grants[other]);
+  assert.deepEqual((await f.call('choirs/c')).data.access,grants.c);
+  assert.equal((await update((await directory()).helpers[0],{})).status,200);
+  assert.deepEqual((await f.call('choirs')).data.choirs,[]);
+  assert.equal((await f.call('choirs/'+other+'/export')).status,403);
+  assert.equal((await update((await directory()).helpers[0],{[other]:permissionsAt('view')})).status,200);
+  assert.deepEqual((await f.call('choirs')).data.choirs.map(c=>c.id),[other]);
+  assert.equal((await update((await directory()).helpers[0],{},true)).status,200);
+  assert.deepEqual((await directory()).helpers,[]);
+  assert.equal((await f.call('choirs/'+other)).status,403);
+ }finally{f.db.close()}
+});
+
+test('A choir with more than twenty assistants accepts new helpers without changing existing roles',async()=>{
+ const f=fixture();try{
+  const existing=Array.from({length:25},(_,i)=>'h'+i);
+  const s=initial('Хор');s.editors=existing;s.editorPermissions={h0:{...permissionsAt('none'),singing:'edit'}};
+  f.db.prepare('UPDATE choirs SET state=? WHERE id=?').run(JSON.stringify(s),'c');
+  const rights={...permissionsAt('none'),repertoire:'view',attendance:'edit'};
+  await f.command('invite',{enabled:true,collectives:{c:rights}},'owner');
+  assert.equal((await f.call('join',{token:JSON.parse(f.row().state).invite},'new-helper')).status,200);
+  const state=JSON.parse(f.row().state);
+  assert.deepEqual(state.editors,[...existing,'new-helper']);
+  assert.deepEqual(state.editorPermissions,{...s.editorPermissions,'new-helper':rights});
+  assert.equal((await f.call('choirs/c/assistants',null,'owner')).data.helpers.length,26);
+ }finally{f.db.close()}
+});
+
+test('Independent outstanding links keep their roles through editing, cancellation and concurrent redemption',async()=>{
+ const f=fixture();try{
+  const other=(await f.call('choirs',{collectiveType:'choir',name:'Капелла'},'owner')).data.id;
+  const directory=async()=>(await f.call('choirs/'+other+'/assistants',null,'owner')).data;
+  const a={...permissionsAt('none'),repertoire:'view',singing:'edit'},b={...permissionsAt('none'),attendance:'edit'};
+  // First link predates the multi-collective format.
+  await f.command('invite',{enabled:true,label:'Анна',permissions:a},'owner');
+  await f.command('invite',{enabled:true,label:'Борис',collectives:{c:b,[other]:a}},'owner');
+  await f.command('invite',{enabled:true,label:'Отменить',collectives:{[other]:b}},'owner');
+  let {invites}=await directory();assert.equal(invites.length,3);
+  const [cancel,boris,anna]=invites;
+  assert.deepEqual(anna.grants,{c:a});
+  const edit=(before,enabled,collectives=before.grants)=>f.command('invite',{token:before.token,before,enabled,label:before.label,collectives},'owner');
+  assert.equal((await edit(boris,true,{c:a,[other]:b})).status,200);
+  assert.equal((await edit(boris,false)).status,409);
+  assert.equal((await edit(cancel,false)).status,200);
+  assert.equal((await f.call('join',{token:cancel.token},'third')).status,404);
+  invites=(await directory()).invites;assert.deepEqual(invites.map(i=>i.token),[boris.token,anna.token]);
+  const joined=await Promise.all([[anna,'anna'],[boris,'boris']].map(([i,id])=>f.call('join',{token:i.token},id)));
+  assert.deepEqual(joined.map(r=>r.status),[200,200]);assert.deepEqual((await directory()).invites,[]);
+  assert.deepEqual((await f.call('choirs/c',null,'anna')).data.access,a);
+  assert.equal((await f.call('choirs/'+other,null,'anna')).status,403);
+  assert.deepEqual((await f.call('choirs/c',null,'boris')).data.access,a);
+  assert.deepEqual((await f.call('choirs/'+other,null,'boris')).data.access,b);
+  assert.equal((await f.call('join',{token:anna.token},'third')).status,404);
+  assert.deepEqual((await f.call('choirs/c/assistants',null,'anna')).status,403);
+ }finally{f.db.close()}
+});
+
+test('Concurrent acceptances of one multi-collective invitation grant every collective to exactly one account',async()=>{
+ const f=fixture();try{
+  const other=(await f.call('choirs',{collectiveType:'choir',name:'Второй'},'owner')).data.id;
+  const grants={c:permissionsAt('view'),[other]:permissionsAt('edit')};
+  await f.command('invite',{enabled:true,collectives:grants},'owner');
+  const token=JSON.parse(f.row().state).invite,users=['one','two'];
+  const results=await Promise.all(users.map(user=>f.call('join',{token},user)));
+  const won=results.findIndex(r=>r.status===200);assert.notEqual(won,-1);
+  assert.ok([404,409].includes(results[1-won].status));
+  for(const [i,user] of users.entries())assert.equal((await f.call('choirs',null,user)).data.choirs.length,i===won?2:0);
+ }finally{f.db.close()}
+});
+
+
+test('Closing and reopening one choir preserves its section choices and other helpers across reloads',async()=>{
+ const f=fixture();try{
+  const id=(await f.call('choirs',{collectiveType:'choir',name:'Второй'},'owner')).data.id;
+  const none=permissionsAt('none'),roles={...none,repertoire:'edit',singing:'view'};
+  const visible={...none,attendance:'edit'};
+  await f.command('invite',{enabled:true,label:'Ирина',collectives:{c:visible,[id]:none},pausedGrants:{[id]:roles}},'owner');
+  assert.equal((await f.call('join',{token:JSON.parse(f.row().state).invite},'irina')).status,200);
+  const directory=()=>f.call('choirs/c/assistants',null,'owner').then(r=>r.data);
+  const update=async(grants,pausedGrants)=>{
+   const before=(await directory()).helpers.find(h=>h.id==='irina');
+   return f.call('choirs/'+id+'/assistants',{userId:'irina',label:'Ирина',before,grants,pausedGrants,remove:false},'owner');
+  };
+  assert.equal((await f.call('choirs/'+id,null,'irina')).status,403);
+  let helper=(await directory()).helpers.find(h=>h.id==='irina');
+  assert.deepEqual(helper.pausedGrants,{[id]:roles});
+  assert.equal((await update({...helper.grants,[id]:roles},{})).status,200);
+  assert.deepEqual((await f.call('choirs/'+id,null,'irina')).data.access,roles);
+  const third=(await f.call('choirs',{collectiveType:'choir',name:'Новый коллектив'},'owner')).data.id;
+  assert.equal((await f.call('choirs/'+third,null,'irina')).status,403);
+  assert.equal((await update({c:none,[id]:roles},{c:visible})).status,200);
+  helper=(await directory()).helpers.find(h=>h.id==='irina');
+  assert.deepEqual(helper.pausedGrants,{c:visible});assert.deepEqual(helper.grants[id],roles);
+  assert.deepEqual((await directory()).helpers.find(h=>h.id==='helper').grants,{c:none});
+  assert.equal((await update(helper.grants,{[third]:{attendance:'edit'}})).status,400);
+ }finally{f.db.close()}
 });

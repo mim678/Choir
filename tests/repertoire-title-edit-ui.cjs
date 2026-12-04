@@ -16,7 +16,7 @@ for(const engine of [chromium,webkit]){
   const request=async(path,data)=>context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});
   const api=async(path,data)=>{const r=await request(path,data);assert.ok(r.ok(),await r.text());return r.json()},doc=()=>api('choirs/'+id);
   if(live){await page.route('**/api/**',route=>{if(route.request().method()!=='GET'){writes.push(route.request().url());return route.abort()}const p=new URL(route.request().url()).pathname;return route.fulfill({contentType:'application/json',body:JSON.stringify(p==='/api/me'?{id:'qa'}:p==='/api/choirs'?{choirs:[{id:'qa',name:state.name}]}:{id:'qa',owner:true,revision:0,state,songTitles:['Личная песня']})})})}
-  else{const auth=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:`titles-${engine.name()}-${Date.now()}@example.test`,password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(auth.status(),303);({id}=await api('choirs',{name:state.name}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...state}}})}
+  else{const auth=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:`titles-${engine.name()}-${Date.now()}@example.test`,password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(auth.status(),303);({id}=await api('choirs',{collectiveType:'choir',name:state.name}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...state}}})}
   async function nav(name){if(page.viewportSize().width<=760&&!await page.locator('.sidebar').evaluate(e=>e.classList.contains('open')))await page.getByRole('button',{name:'Открыть меню',exact:true}).click();await page.locator('.sidebar').getByRole('button',{name,exact:true}).click();await page.waitForFunction(()=>innerWidth>760||document.querySelector('.sidebar').getBoundingClientRect().right<=0)}
   async function open(){await page.goto(base);await page.getByRole('button',{name:'Закрыть уведомление об установке'}).click();await page.locator('.month-calendar').waitFor();await nav('Исполняемый репертуар');await page.getByRole('navigation',{name:'Разделы репертуара'}).getByRole('button',{name:'Общий репертуар',exact:true}).click()}
   const dialog=page.getByRole('dialog',{name:'Изменить название'}),input=dialog.getByRole('combobox',{name:'Новое название произведения'});
@@ -48,11 +48,11 @@ for(const engine of [chromium,webkit]){
   if(!live){
    // Regression: saving in a long catalogue must preserve the user's filter and reading position.
    const longTitles=Array.from({length:100},(_,i)=>'Произведение '+String(i+1).padStart(3,'0'));
-   const longState={...state,repertoire:{titles:longTitles,meetings:[],imports:[]}};
+   const longState={...state,repertoire:{titles:longTitles,meetings:[{...state.repertoire.meetings[0],items:longTitles.map((title,i)=>piece(title,String(i)))}],imports:[]}};
    for(const width of [320,1440]){
     await page.setViewportSize({width,height:850});
     for(const scenario of ['rename','filtered','merge','cancel']){
-     ({id}=await api('choirs',{name:state.name+' '+width+' '+scenario}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...longState}}});await page.evaluate(id=>{for(const key of Object.keys(localStorage))if(key.startsWith('choir:selected:'))localStorage.setItem(key,id)},id);
+     ({id}=await api('choirs',{collectiveType:'choir',name:state.name+' '+width+' '+scenario}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...longState}}});await page.evaluate(id=>{for(const key of Object.keys(localStorage))if(key.startsWith('choir:selected:'))localStorage.setItem(key,id)},id);
      await open();const query=page.getByRole('searchbox',{name:'Найти произведение'}),filter=scenario==='filtered'?'Произведение':'';
      await query.fill(filter);
      const button=page.getByRole('button',{name:'Изменить название: Произведение 060',exact:true});

@@ -1,0 +1,437 @@
+{
+  "Исполняемый репертуар": {
+    "ru": "Участия в служениях",
+    "en": "Service participation",
+    "de": "Beteiligung an Gottesdiensten"
+  },
+  "Служение": {
+    "ru": "Служение",
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Завершить спевку": {
+    "ru": "Завершить молодёжное собрание",
+    "en": "Finish youth meeting",
+    "de": "Jugendtreffen abschließen"
+  },
+  "Действия со спевкой": {
+    "ru": "Действия с молодёжным собранием",
+    "en": "Youth meeting actions",
+    "de": "Aktionen für das Jugendtreffen"
+  },
+  "Выберите один или два дня недели — все спевки появятся в календаре автоматически.": {
+    "ru": "Выберите один или два дня недели — все молодёжные собрания появятся в календаре автоматически.",
+    "en": "Choose one or two weekdays — all youth meetings will appear in the calendar automatically.",
+    "de": "Wählen Sie einen oder zwei Wochentage — alle Jugendtreffen erscheinen automatisch im Kalender."
+  },
+  "Собрание": {
+    "ru": "Служение",
+    "en": "Service",
+    "de": "Gottesdienst"
+  },
+  "Отменить спевку": {
+    "ru": "Отменить молодёжное собрание",
+    "en": "Cancel youth meeting",
+    "de": "Jugendtreffen absagen"
+  },
+  "Например, сопрано": {
+    "ru": "Например, наставники",
+    "en": "For example, mentors",
+    "de": "Zum Beispiel das Mentoringteam"
+  },
+  "Например, праздничное служение вместо спевки": {
+    "ru": "Например, праздничное служение вместо молодёжного собрания",
+    "en": "For example, a special service instead of a youth meeting",
+    "de": "Zum Beispiel ein Festgottesdienst statt eines Jugendtreffens"
+  },
+  "Спевки, состав хора и посещаемость. Просто и по делу.": {
+    "ru": "Молодёжные собрания, состав коллектива и посещаемость. Просто и по делу.",
+    "en": "Youth meetings, members and attendance. Simple and practical.",
+    "de": "Jugendtreffen, Mitglieder und Anwesenheit. Einfach und übersichtlich."
+  },
+  "Месячный календарь спевок": {
+    "ru": "Месячный календарь молодёжных собраний",
+    "en": "Monthly youth meeting calendar",
+    "de": "Monatskalender der Jugendtreffen"
+  },
+  "Нажмите на дату, чтобы добавить спевку. На встречу — чтобы отметить посещаемость.": {
+    "ru": "Нажмите на дату, чтобы добавить молодёжное собрание. На встречу — чтобы отметить посещаемость.",
+    "en": "Tap a date to add a youth meeting. Tap an event to record attendance.",
+    "de": "Tippen Sie auf ein Datum, um ein Jugendtreffen hinzuzufügen. Tippen Sie auf einen Termin, um die Anwesenheit zu erfassen."
+  },
+  "Добавить собрание": {
+    "ru": "Добавить служение",
+    "en": "Add service",
+    "de": "Gottesdienst hinzufügen"
+  },
+  "Собрания": {
+    "ru": "Служения",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Счётчики — за всю историю. Исполнение — запись на собрании; спевки считаются отдельно.": {
+    "ru": "Участия подсчитываются за всё время. Каждая запись на служении учитывается один раз. Для молодёжных собраний ведётся отдельный счёт.",
+    "en": "Each activity at a service counts once across the full history. Youth meetings are counted separately.",
+    "de": "Jeder Beitrag bei einem Gottesdienst zählt einmal. Jugendtreffen werden getrennt gezählt."
+  },
+  "Собраний": {
+    "ru": "Служений",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Сначала произведения с наибольшим числом исполнений на собраниях. Спевки считаются отдельно.": {
+    "ru": "Сначала показаны названия, которые чаще всего встречаются на служениях. Для молодёжных собраний ведётся отдельный счёт.",
+    "en": "Activities recorded most often at services are shown first. Youth meetings are counted separately.",
+    "de": "Beiträge, die bei Gottesdiensten am häufigsten erfasst wurden, stehen oben. Jugendtreffen werden getrennt gezählt."
+  },
+  "На спевке": {
+    "ru": "На молодёжном собрании",
+    "en": "At a youth meeting",
+    "de": "Beim Jugendtreffen"
+  },
+  "Исполнения на собраниях": {
+    "ru": "Участия в служениях",
+    "en": "Participation at services",
+    "de": "Beteiligung an Gottesdiensten"
+  },
+  "Исполнений на собраниях": {
+    "ru": "Участий в служениях",
+    "en": "Contributions at services",
+    "de": "Beiträge bei Gottesdiensten"
+  },
+  "Служения": {
+    "ru": "Служения",
+    "en": "Services",
+    "de": "Gottesdienste"
+  },
+  "Исполнено на собраниях": {
+    "ru": "Участий в служениях",
+    "en": "Contributions at services",
+    "de": "Beiträge bei Gottesdiensten"
+  },
+  "10 произведений с наибольшим числом исполнений на собраниях за выбранный период.": {
+    "ru": "Десять названий, которые чаще всего отмечали на служениях за выбранный период.",
+    "en": "The ten activities recorded most often at services in the selected period.",
+    "de": "Die zehn Beiträge, die im gewählten Zeitraum bei Gottesdiensten am häufigsten erfasst wurden."
+  },
+  "Выберите другой год или период. Новая спевка попадёт в отчёт после нажатия «Завершить спевку».": {
+    "ru": "Выберите другой год или период. Новое молодёжное собрание попадёт в отчёт после нажатия «Завершить молодёжное собрание».",
+    "en": "Choose another year or period. A new youth meeting will appear in the report after you click “Finish youth meeting”.",
+    "de": "Wählen Sie ein anderes Jahr oder einen anderen Zeitraum. Ein neues Jugendtreffen erscheint im Bericht, sobald Sie auf „Jugendtreffen abschließen“ klicken."
+  },
+  "Сохраните заголовки, полные имена, названия произведений, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка хористов укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.": {
+    "ru": "Сохраните заголовки, полные имена, названия участий, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка участников укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.",
+    "en": "Keep headers, full names, activity titles, dates including the year and sheet names. In your notes, explain symbols and colours, abbreviations, event types, songbooks, and morning and evening services. For a member list, specify the date from which that membership was valid. If the date is unknown, the agent will ask.",
+    "de": "Behalten Sie Überschriften, vollständige Namen, Titel, Datumsangaben mit Jahr und Blattnamen bei. Erklären Sie in Ihren Hinweisen Symbole und Farben, Abkürzungen, Terminarten, Liederbücher sowie Morgen- und Abendgottesdienste. Geben Sie bei einer Mitgliederliste an, ab welchem Datum diese Zusammensetzung galt. Ist das Datum unbekannt, fragt der Agent nach."
+  },
+  "Спевка": {
+    "ru": "Молодёжное собрание",
+    "en": "Youth meeting",
+    "de": "Jugendtreffen"
+  },
+  "Расписание спевок, простые отметки и понятная статистика — в одном месте.": {
+    "ru": "Расписание молодёжных собраний, простые отметки и понятная статистика — в одном месте.",
+    "en": "Youth meeting schedules, simple attendance tracking and clear statistics — all in one place.",
+    "de": "Terminpläne, einfache Anwesenheitserfassung und übersichtliche Statistiken – alles an einem Ort."
+  },
+  "Создайте коллектив, добавьте участников и выберите день спевок.": {
+    "ru": "Создайте коллектив, добавьте участников и выберите день молодёжных собраний.",
+    "en": "Create a group, add members and choose a youth meeting day.",
+    "de": "Erstellen Sie ein Team, fügen Sie Mitglieder hinzu und wählen Sie einen Wochentag."
+  },
+  "Здесь появятся ваши спевки": {
+    "ru": "Здесь появятся ваши молодёжные собрания",
+    "en": "Your youth meetings will appear here",
+    "de": "Hier erscheinen Ihre Jugendtreffen"
+  },
+  "Восстановить спевку": {
+    "ru": "Восстановить молодёжное собрание",
+    "en": "Restore youth meeting",
+    "de": "Jugendtreffen wiederherstellen"
+  },
+  "Спевка отменена": {
+    "ru": "Молодёжное собрание отменено",
+    "en": "Youth meeting cancelled",
+    "de": "Jugendtreffen abgesagt"
+  },
+  "Отметки откроются в день спевки.": {
+    "ru": "Отметки откроются в день молодёжного собрания.",
+    "en": "Attendance recording opens on the day of the youth meeting.",
+    "de": "Die Anwesenheitserfassung ist am Tag des Jugendtreffens verfügbar."
+  },
+  "Добавьте хористов во вкладке «Состав». Здесь показываются участники, активные сейчас и на дату спевки.": {
+    "ru": "Добавьте участников во вкладке «Участники». Здесь показываются участники, активные сейчас и на дату молодёжного собрания.",
+    "en": "Add members in the Members tab. This view shows members who are active now and on the youth meeting date.",
+    "de": "Fügen Sie unter „Mitglieder“ Einträge hinzu. Hier sehen Sie, wer aktuell und am ausgewählten Termin zur Gruppe gehört."
+  },
+  "Регулярные спевки": {
+    "ru": "Регулярные молодёжные собрания",
+    "en": "Regular youth meetings",
+    "de": "Regelmäßige Jugendtreffen"
+  },
+  "Расписание спевок": {
+    "ru": "Расписание молодёжных собраний",
+    "en": "Youth meeting schedule",
+    "de": "Terminplan"
+  },
+  "Добавить спевку": {
+    "ru": "Добавить молодёжное собрание",
+    "en": "Add youth meeting",
+    "de": "Jugendtreffen hinzufügen"
+  },
+  "Спевка останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.": {
+    "ru": "Молодёжное собрание останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.",
+    "en": "The youth meeting will remain in the calendar. Cancelling it will not lower attendance; records are kept in case you restore it.",
+    "de": "Das Jugendtreffen bleibt im Kalender. Eine Absage senkt die Anwesenheitsquote nicht; die Einträge bleiben für eine mögliche Wiederherstellung erhalten."
+  },
+  "Все участники отмечены. Спевка появится в статистике.": {
+    "ru": "Все участники отмечены. Молодёжное собрание появится в статистике.",
+    "en": "All members have been marked. The youth meeting will appear in Statistics.",
+    "de": "Alle Mitglieder sind erfasst. Das Jugendtreffen erscheint in der Statistik."
+  },
+  "Созвучие — учёт хора": {
+    "ru": "Созвучие — учёт молодёжной группы",
+    "en": "Sozvuchie — youth group attendance",
+    "de": "Sozvuchie — Jugendgruppenverwaltung"
+  },
+  "Добавить спевку: {0}": {
+    "ru": "Добавить молодёжное собрание: {0}",
+    "en": "Add youth meeting: {0}",
+    "de": "Jugendtreffen hinzufügen: {0}"
+  },
+  "Спевки": {
+    "ru": "Молодёжные собрания",
+    "en": "Youth meetings",
+    "de": "Jugendtreffen"
+  },
+  "Спевок": {
+    "ru": "Молодёжных собраний",
+    "en": "Youth meetings",
+    "de": "Jugendtreffen"
+  },
+  "На спевках": {
+    "ru": "На молодёжных собраниях",
+    "en": "At youth meetings",
+    "de": "Bei Jugendtreffen"
+  },
+  "На собраниях": {
+    "ru": "На служениях",
+    "en": "At services",
+    "de": "Bei Gottesdiensten"
+  },
+  "Проведено спевок": {
+    "ru": "Проведено молодёжных собраний",
+    "en": "Youth meetings held",
+    "de": "Durchgeführte Jugendtreffen"
+  },
+  "Спевки, служения и выступления со статусом «Завершена». Планы не учитываются.": {
+    "ru": "Молодёжные собрания, служения и другие события со статусом «Завершена». Планы не учитываются.",
+    "en": "Completed youth meetings, services and other events. Planned events are excluded.",
+    "de": "Abgeschlossene Jugendtreffen, Gottesdienste und sonstige Termine. Geplante Termine zählen nicht."
+  },
+  "Число произведений на собраниях и спевках. Одинаковое произведение в одной встрече считается один раз.": {
+    "ru": "Число участий на служениях и молодёжных собраниях. Одинаковое участие в одной встрече считается один раз.",
+    "en": "Number of activities at services and youth meetings. The same activity is counted once per event.",
+    "de": "Anzahl der Beiträge bei Gottesdiensten und Jugendtreffen. Derselbe Beitrag wird pro Termin einmal gezählt."
+  },
+  "Разучивали на спевках": {
+    "ru": "Подготовка на молодёжных собраниях",
+    "en": "Prepared at youth meetings",
+    "de": "Vorbereitung bei Jugendtreffen"
+  },
+  "Сколько разных произведений прозвучало на собраниях в каждом периоде.": {
+    "ru": "Число разных названий, отмеченных на служениях в каждом периоде.",
+    "en": "The number of distinct activities recorded at services in each period.",
+    "de": "Anzahl unterschiedlicher Beiträge bei Gottesdiensten in jedem Zeitraum."
+  },
+  "Испытательный срок · только спевки": {
+    "ru": "Испытательный срок · только молодёжные собрания",
+    "en": "Probation · youth meetings only",
+    "de": "Probezeit · nur Jugendtreffen"
+  },
+  "Исполненный репертуар": {
+    "ru": "Участия в служениях",
+    "en": "Service participation",
+    "de": "Beteiligung an Gottesdiensten"
+  },
+  "Общий для всего коллектива. Время спевок не пересчитывается.": {
+    "ru": "Общий для всего коллектива. Время молодёжных собраний не пересчитывается.",
+    "en": "Shared by the whole group. Youth meeting times are not recalculated.",
+    "de": "Gilt für das gesamte Team. Die Uhrzeiten werden nicht umgerechnet."
+  },
+  "В «Составе» добавьте хористов, а в «Настройках» задайте дни и время регулярных спевок. После этого можно вести посещаемость и репертуар.": {
+    "ru": "Откройте раздел «Участники» и добавьте участников. В настройках задайте дни и время молодёжных собраний, чтобы они появились в календаре.",
+    "en": "Open Members and add the members. In Settings, choose the days and times for your youth meetings so they appear in the calendar.",
+    "de": "Öffnen Sie „Mitglieder“ und tragen Sie die Mitglieder ein. Legen Sie in den Einstellungen die Wochentage und Uhrzeiten für die Jugendtreffen fest. Die Termine erscheinen dann im Kalender."
+  },
+  "«Исполняемый репертуар» — произведения хора на спевках и собраниях, дирижёры, общий список произведений и их статистика.": {
+    "ru": "В разделе «Участия в служениях» можно записать, чем занималась группа на молодёжных собраниях и на служениях, кто отвечал за каждую запись, и посмотреть статистику.",
+    "en": "Open Service participation to record activities at youth meetings and services, name the leader for each activity and view the statistics.",
+    "de": "Unter „Beteiligung an Gottesdiensten“ können Sie Aktivitäten bei Jugendtreffen und Gottesdiensten eintragen, für jede Aktivität eine Leitung angeben und die Statistik ansehen."
+  },
+  "Участник на испытательном сроке включается в спевки, но не в служения и выступления. Его кнопка «Активный» выделена жёлтым.": {
+    "ru": "Участник на испытательном сроке включается в молодёжные собрания, но не в служения и другие события. Его кнопка «Активный» выделена жёлтым.",
+    "en": "A member in a trial period is included in youth meetings, but not in services or other events. Their “Active” button is highlighted in yellow.",
+    "de": "Ein Mitglied in der Probezeit wird bei Jugendtreffen berücksichtigt, jedoch nicht bei Gottesdiensten oder sonstigen Terminen. Seine Schaltfläche „Aktiv“ ist gelb hervorgehoben."
+  },
+  "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре старой спевки; их прежние отметки смотрите в «Статистике».": {
+    "ru": "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре прошлого молодёжного собрания; их прежние отметки смотрите в «Статистике».",
+    "en": "The attendance screen shows people who are active now and were members on the event date. Members currently on a break or who have left are hidden even when viewing an old youth meeting; see their previous marks in “Statistics”.",
+    "de": "Die Anwesenheitsansicht zeigt Personen, die derzeit aktiv sind und am Datum des Termins zur Besetzung gehörten. Personen, die aktuell pausieren oder ausgeschieden sind, bleiben auch bei einem früheren Jugendtreffen ausgeblendet; frühere Markierungen finden Sie unter „Statistik“."
+  },
+  "Список дирижёров не даёт доступа к кабинету. Помощников приглашают отдельно в настройках. Чтобы помощник управлял дирижёрами, ему нужны просмотр «Состава» и редактирование «Исполняемого репертуара». Регенты и пианисты общего пения имеют свои списки.": {
+    "ru": "Чтобы помощник мог управлять списком руководителей, дайте ему доступ на просмотр раздела «Участники» и редактирование раздела «Участия в служениях». Помощников приглашают в настройках. Регенты и пианисты общего пения ведутся отдельно.",
+    "en": "To let an assistant manage leaders, grant view access to Members and edit access to Service participation. Invite assistants in Settings. Congregational singing has separate lists of song leaders and pianists.",
+    "de": "Damit Assistenten die Liste der Gruppenleiter pflegen können, brauchen sie Leserechte für „Mitglieder“ und Bearbeitungsrechte für „Beteiligung an Gottesdiensten“. Assistenten werden in den Einstellungen eingeladen. Vorsänger und Pianisten werden im Gemeindegesang separat geführt."
+  },
+  "Как настроить регулярные спевки один или два раза в неделю?": {
+    "ru": "Как настроить регулярные молодёжные собрания один или два раза в неделю?",
+    "en": "How do I schedule regular youth meetings once or twice a week?",
+    "de": "Wie plane ich regelmäßige Jugendtreffen einmal oder zweimal pro Woche?"
+  },
+  "Владелец коллектива открывает «Настройки» → «Регулярные спевки» → «Выбрать дни недели» или «Изменить расписание».": {
+    "ru": "Владелец коллектива открывает «Настройки» → «Регулярные молодёжные собрания» → «Выбрать дни недели» или «Изменить расписание».",
+    "en": "The group owner opens “Settings” → “Regular youth meetings” → “Choose weekdays” or “Edit schedule”.",
+    "de": "Der Teaminhaber öffnet „Einstellungen“ → „Regelmäßige Jugendtreffen“ → „Wochentage auswählen“ oder „Zeitplan ändern“."
+  },
+  "Выберите первый день и, если нужно, второй. Для одной спевки оставьте «Один раз в неделю» во втором поле.": {
+    "ru": "Выберите первый день и, если нужно, второй. Для одного молодёжного собрания оставьте «Один раз в неделю» во втором поле.",
+    "en": "Choose the first day and, if needed, a second. For one youth meeting, leave “Once a week” in the second field.",
+    "de": "Wählen Sie den ersten Tag und bei Bedarf einen zweiten. Lassen Sie für ein Jugendtreffen im zweiten Feld „Einmal pro Woche“ ausgewählt."
+  },
+  "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Спевки появятся автоматически.": {
+    "ru": "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Молодёжные собрания появятся автоматически.",
+    "en": "Set the shared time and a start date of today or later, then save. Youth meetings will appear automatically.",
+    "de": "Legen Sie die gemeinsame Uhrzeit und ein Startdatum ab heute fest und speichern Sie. Die Jugendtreffen erscheinen automatisch."
+  },
+  "Как добавить разовую спевку, собрание или выступление?": {
+    "ru": "Как добавить разовое молодёжное собрание, служение или другое событие?",
+    "en": "How do I add a one-off youth meeting, service or other event?",
+    "de": "Wie füge ich ein einmaliges Jugendtreffen, einen Gottesdienst oder einen sonstigen Termin hinzu?"
+  },
+  "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Спевка» или «Собрание». Нажатие на число или свободное место календарной ячейки также открывает форму спевки с этой датой.": {
+    "ru": "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Молодёжное собрание» или «Служение». Нажатие на число или свободное место календарной ячейки также открывает форму молодёжного собрания с этой датой.",
+    "en": "In “Attendance”, select the plus next to the month and choose “Youth meeting” or “Service”. Selecting a day number or an empty area of a calendar cell also opens the youth meeting form with that date.",
+    "de": "Wählen Sie unter „Anwesenheit“ das Plus neben dem Monat und anschließend „Jugendtreffen“ oder „Gottesdienst“. Ein Tippen auf die Tageszahl oder einen freien Bereich des Kalenderfelds öffnet ebenfalls das Terminformular mit diesem Datum."
+  },
+  "Спевку или собрание можно добавить и из «Исполняемого репертуара»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись репертуара, не меняя отметки посещаемости.": {
+    "ru": "Молодёжное собрание или служение можно добавить и из раздела «Участия в служениях»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись журнала участий, не меняя отметки посещаемости.",
+    "en": "You can also add a youth meeting or service from “Service participation”, using the buttons above the calendar or the plus beside the selected date. For owners and assistants allowed to edit attendance, this creates a shared event; an assistant without that permission adds an activity log entry without changing attendance marks.",
+    "de": "Sie können ein Jugendtreffen oder einen Gottesdienst auch unter „Beteiligung an Gottesdiensten“ hinzufügen: mit den Schaltflächen über dem Kalender oder dem Plus am ausgewählten Datum. Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit entsteht ein gemeinsamer Termin; Assistenten ohne dieses Recht fügen einen Programmeintrag hinzu, ohne Anwesenheitsmarkierungen zu ändern."
+  },
+  "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами партий и завершением спевки": {
+    "ru": "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами подгрупп и завершением молодёжного собрания",
+    "en": "Example attendance cards with “Present” and “Absent” buttons, subgroup filters and youth meeting completion",
+    "de": "Beispiel für Anwesenheitskarten mit „Anwesend“ und „Abwesend“, Untergruppenfiltern und Terminabschluss"
+  },
+  "Зачем завершать спевку и можно ли исправлять её позже?": {
+    "ru": "Зачем завершать молодёжное собрание и можно ли исправлять его позже?",
+    "en": "Why complete a youth meeting, and can I correct it later?",
+    "de": "Warum sollte ich ein Jugendtreffen abschließen und kann ich es später korrigieren?"
+  },
+  "После проверки отметок нажмите «Завершить спевку» в карточке встречи.": {
+    "ru": "После проверки отметок нажмите «Завершить молодёжное собрание» в карточке встречи.",
+    "en": "After checking the marks, select “Finish youth meeting” on the event card.",
+    "de": "Wählen Sie nach Prüfung der Markierungen „Jugendtreffen abschließen“ auf der Terminkarte."
+  },
+  "Для восстановления откройте ту же встречу → «⋯» → «Восстановить спевку». Старые отметки сохранятся.": {
+    "ru": "Для восстановления откройте ту же встречу → «⋯» → «Восстановить молодёжное собрание». Старые отметки сохранятся.",
+    "en": "To restore it, open the same event → “⋯” → “Restore youth meeting”. Previous marks are preserved.",
+    "de": "Öffnen Sie zur Wiederherstellung denselben Termin → „⋯“ → „Jugendtreffen wiederherstellen“. Frühere Markierungen bleiben erhalten."
+  },
+  "Откройте «Исполняемый репертуар». На телефоне показан один месяц, на компьютере — два последовательных месяца.": {
+    "ru": "Откройте «Участия в служениях». На телефоне показан один месяц, на компьютере — два последовательных месяца.",
+    "en": "Open “Service participation”. A phone shows one month; a computer shows two consecutive months.",
+    "de": "Öffnen Sie „Beteiligung an Gottesdiensten“. Auf dem Smartphone wird ein Monat angezeigt, am Computer zwei aufeinanderfolgende Monate."
+  },
+  "В календаре показаны воскресенья, дни спевок и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.": {
+    "ru": "В календаре показаны воскресенья, дни молодёжных собраний и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.",
+    "en": "The calendar shows Sundays, youth meeting days and saved events outside the schedule. Select a date to open the editor below the calendar.",
+    "de": "Der Kalender zeigt Sonntage, Wochentage und gespeicherte Termine außerhalb des Terminplans. Wählen Sie ein Datum, um den Editor unter dem Kalender zu öffnen."
+  },
+  "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить спевку» / «Добавить собрание» над календарём.": {
+    "ru": "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить молодёжное собрание» / «Добавить служение» над календарём.",
+    "en": "Choose a date and event. If the event does not exist yet, select the plus beside the date or “Add youth meeting” / “Add service” above the calendar.",
+    "de": "Wählen Sie Datum und Termin. Falls es den Termin noch nicht gibt, wählen Sie das Plus am Datum oder „Jugendtreffen hinzufügen“ / „Gottesdienst hinzufügen“ über dem Kalender."
+  },
+  "В «Исполняемом репертуаре» откройте вкладку «Общий репертуар» и найдите произведение.": {
+    "ru": "В разделе «Участия в служениях» откройте вкладку «Список участий» и найдите участие.",
+    "en": "In “Service participation”, open the “Activity list” tab and find the activity.",
+    "de": "Öffnen Sie unter „Beteiligung an Gottesdiensten“ den Reiter „Aktivitätenliste“ und suchen Sie den Beitrag."
+  },
+  "Откройте «Исполняемый репертуар» → «Статистика». Выберите «Произведения» или «Дирижёры», затем год.": {
+    "ru": "Откройте «Участия в служениях» → «Статистика». Выберите «Участия в служениях» или «Руководители», затем год.",
+    "en": "Open “Service participation” → “Statistics”. Choose “Activities” or “Leaders”, then the year.",
+    "de": "Öffnen Sie „Beteiligung an Gottesdiensten“ → „Statistik“. Wählen Sie „Beiträge“ oder „Gruppenleiter“ und danach das Jahr."
+  },
+  "«Произведения» показывает число собраний и спевок по каждой песне. Встречи считаются отдельно, а повтор песни внутри одной встречи — один раз.": {
+    "ru": "Для каждого названия видно, сколько раз оно встречалось на молодёжных собраниях и на служениях. Повтор названия в одной встрече учитывается один раз.",
+    "en": "For each activity, you can see how often it was recorded at youth meetings and services. Repeated entries for the same activity in one event count once.",
+    "de": "Für jede Aktivität sehen Sie, wie oft sie bei Jugendtreffen und Gottesdiensten eingetragen wurde. Mehrfache Einträge derselben Aktivität an einem Termin zählen einmal."
+  },
+  "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «хор не участвовал» исключаются. Спевки и исполнения на собраниях показаны раздельно.": {
+    "ru": "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «коллектив не участвовал» исключаются. Молодёжные собрания и участия в служениях показаны раздельно.",
+    "en": "Entries up to and including today are counted. Future and cancelled events, as well as archived “group did not participate” entries, are excluded. Youth meetings and contributions at services are shown separately.",
+    "de": "Einträge bis einschließlich heute werden berücksichtigt. Zukünftige und abgesagte Termine sowie Archiveinträge „Gruppe hat nicht teilgenommen“ sind ausgeschlossen. Jugendtreffen und Beteiligungen in Gottesdiensten werden getrennt angezeigt."
+  },
+  "В статистике репертуара выберите «Давно не пели». Здесь показаны произведения, последнее исполнение которых на собрании было больше полугода назад.": {
+    "ru": "В статистике откройте список редких участий. В нём собраны названия, у которых последняя дата участия на служениях была больше полугода назад.",
+    "en": "Open the list of activities with no recent entries. It shows activities last recorded at services more than six months ago.",
+    "de": "Die Liste der länger zurückliegenden Aktivitäten in der Statistik zeigt Titel, die vor mehr als sechs Monaten zum letzten Mal bei Gottesdiensten eingetragen wurden."
+  },
+  "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее исполнение и последняя спевка.": {
+    "ru": "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее участие и последнее молодёжное собрание.",
+    "en": "This list uses the entire history, not the selected year. It shows the last participation and last youth meeting side by side.",
+    "de": "Diese Liste verwendet den gesamten Verlauf statt des ausgewählten Jahres. Sie zeigt die letzte Beteiligung und das letzte Jugendtreffen nebeneinander."
+  },
+  "Служения, номера песен, регенты и пианисты": {
+    "ru": "Служения, номера песен, регенты и пианисты",
+    "en": "Services, song numbers, song leaders and pianists",
+    "de": "Gottesdienste, Liednummern, Vorsänger und Pianisten"
+  },
+  "Если встреч не видно, проверьте период и завершение спевок. Запланированная встреча не войдёт в посещаемость до «Завершить спевку».": {
+    "ru": "Если встреч не видно, проверьте период и завершение молодёжных собраний. Запланированная встреча не войдёт в посещаемость до «Завершить молодёжное собрание».",
+    "en": "If events are missing, check the period and whether youth meetings are complete. A planned event is not included in attendance statistics until you select “Finish youth meeting”.",
+    "de": "Falls Termine fehlen, prüfen Sie den Zeitraum und den Abschluss der Jugendtreffen. Ein geplanter Termin zählt erst nach „Jugendtreffen abschließen“ zur Anwesenheitsstatistik."
+  },
+  "При доступе к соответствующим разделам в кабинете дополнительно видны исполнения на собраниях, произведения на спевках, разнообразие и самые частые произведения, встречи с записанным репертуаром и отдельный график общего пения. Повтор одного хорового произведения в одной встрече считается один раз. Запись на спевке показывает, что произведение разучивали, а не подтверждает, что его уже выучили.": {
+    "ru": "При доступе к журналу участий графики показывают, что группа готовила на молодёжных собраниях, с чем участвовала на служениях и какие названия повторялись чаще. Одно название учитывается один раз за встречу. Для общего пения есть отдельный график.",
+    "en": "With access to the activity log, you can see activities prepared at youth meetings, contributions at services and the activities recorded most often. Each title counts once per event. Congregational singing has its own chart.",
+    "de": "Mit Zugriff auf das Aktivitätenprotokoll sehen Sie, was bei Jugendtreffen vorbereitet wurde, welche Beiträge es bei Gottesdiensten gab und welche Aktivitäten am häufigsten eingetragen wurden. Jeder Titel zählt pro Termin einmal. Für den Gemeindegesang gibt es ein eigenes Diagramm."
+  },
+  "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время спевок остаётся указанным при создании.": {
+    "ru": "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время молодёжных собраний остаётся указанным при создании.",
+    "en": "The time zone is shared by the group. Once saved, it does not change when people travel or use assistants’ devices; youth meeting times remain as entered when created.",
+    "de": "Die Zeitzone gilt für das gesamte Team. Nach dem Speichern ändert sie sich weder durch Reisen noch durch Geräte der Assistenten; Uhrzeiten bleiben wie bei der Erstellung angegeben."
+  },
+  "Выберите один или два дня спевок": {
+    "ru": "Выберите один или два дня молодёжных собраний",
+    "en": "Select one or two youth meeting days",
+    "de": "Wählen Sie einen oder zwei Wochentage"
+  },
+  "Будущую спевку пока нельзя завершить": {
+    "ru": "Будущее молодёжное собрание пока нельзя завершить",
+    "en": "A future youth meeting cannot be completed yet",
+    "de": "Ein zukünftiges Jugendtreffen kann noch nicht abgeschlossen werden"
+  },
+  "Спевка отменена. Сначала восстановите её.": {
+    "ru": "Молодёжное собрание отменено. Сначала восстановите его.",
+    "en": "This youth meeting is cancelled. Restore it first.",
+    "de": "Dieses Jugendtreffen ist abgesagt. Stellen Sie es zuerst wieder her."
+  },
+  "Отмечать посещаемость можно в день спевки или позже": {
+    "ru": "Отмечать посещаемость можно в день молодёжного собрания или позже",
+    "en": "Attendance can be recorded on the youth meeting day or later",
+    "de": "Anwesenheit kann am Wochentag oder später erfasst werden"
+  },
+  "По истории отметок: {0} спевок без отметок, {1} дней с последней отметки.": {
+    "ru": "По истории отметок: {0} молодёжных собраний без отметок, {1} дней с последней отметки.",
+    "en": "Based on attendance history: {0} youth meetings without records, {1} days since the last record.",
+    "de": "Laut Anwesenheitsverlauf: {0} Jugendtreffen ohne Eintrag, {1} Tage seit dem letzten Eintrag."
+  },
+  "Выберите собрание или спевку": {
+    "ru": "Выберите служение или молодёжное собрание",
+    "en": "Select a service or youth meeting",
+    "de": "Wählen Sie einen Gottesdienst oder ein Jugendtreffen"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Сначала сохраните изменения во вкладке «Общее пение».": {
+    "en": "Save your changes in Congregational singing first.",
+    "de": "Speichern Sie zuerst Ihre Änderungen unter „Gemeindegesang“."
+  },
+  "Детская группа": {
+    "en": "Children’s group",
+    "de": "Kindergruppe"
+  },
+  "Молодёжная группа": {
+    "en": "Youth group",
+    "de": "Jugendgruppe"
+  },
+  "Другое": {
+    "en": "Other",
+    "de": "Sonstige"
+  },
+  "Ваш первый коллектив": {
+    "en": "Your first group",
+    "de": "Ihre erste Gruppe"
+  },
+  "Выберите тип коллектива, затем добавьте участников и настройте расписание.": {
+    "en": "Choose a group type, then add members and set up your schedule.",
+    "de": "Wählen Sie einen Gruppentyp, fügen Sie Mitglieder hinzu und legen Sie den Terminplan fest."
+  },
+  "Удалить коллектив": {
+    "en": "Delete group",
+    "de": "Gruppe löschen"
+  },
+  "Подтверждение {0} из 3": {
+    "en": "Confirmation {0} of 3",
+    "de": "Bestätigung {0} von 3"
+  },
+  "Удалить коллектив «{0}»?": {
+    "en": "Delete the group “{0}”?",
+    "de": "Gruppe „{0}“ löschen?"
+  },
+  "Все заполненные данные этого коллектива будут удалены.": {
+    "en": "All data entered for this group will be deleted.",
+    "de": "Alle für diese Gruppe eingetragenen Daten werden gelöscht."
+  },
+  "Карточки участников, расписание, отметки и вся история коллектива будут удалены. Продолжить?": {
+    "en": "Member records, the schedule, attendance marks and the entire group history will be deleted. Continue?",
+    "de": "Mitgliederdaten, Termine, Anwesenheitseinträge und der gesamte Gruppenverlauf werden gelöscht. Fortfahren?"
+  },
+  "Это последнее подтверждение. После удаления восстановить коллектив и его данные в приложении будет невозможно.": {
+    "en": "This is the final confirmation. Once deleted, the group and its data cannot be restored in the app.",
+    "de": "Dies ist die letzte Bestätigung. Nach dem Löschen können die Gruppe und ihre Daten in der App nicht wiederhergestellt werden."
+  },
+  "Да, продолжить": {
+    "en": "Yes, continue",
+    "de": "Ja, fortfahren"
+  },
+  "Да, подтверждаю": {
+    "en": "Yes, I confirm",
+    "de": "Ja, ich bestätige"
+  },
+  "Удалить навсегда": {
+    "en": "Delete permanently",
+    "de": "Endgültig löschen"
+  },
+  "Коллектив «{0}» удалён.": {
+    "en": "The group “{0}” has been deleted.",
+    "de": "Die Gruppe „{0}“ wurde gelöscht."
+  }
+}

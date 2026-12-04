@@ -6,7 +6,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18734';
  async function account(prefix){const c=await request.newContext();contexts.push(c);const r=await c.post(base+'/auth/login',{headers:{Origin:process.env.API_ORIGIN||'http://localhost:18610'},form:{email:prefix+Date.now()+'@example.test',password:'Disposable-test-1734',action:'register'},maxRedirects:0});assert.equal(r.status(),303);return c}
  const owner=await account('owner'),helper=await account('helper'),other=await account('other');
  const call=async(c,path,body)=>{const r=await c.fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Origin:process.env.API_ORIGIN||'http://localhost:18610'},...(body?{data:body}:{})});return {status:r.status(),data:await r.json()}};
- const c=await call(owner,'choirs',{name:'Проверка архива 1734'});assert.equal(c.status,201);const id=c.data.id,path='choirs/'+id;
+ const c=await call(owner,'choirs',{collectiveType:'choir',name:'Проверка архива 1734'});assert.equal(c.status,201);const id=c.data.id,path='choirs/'+id;
  const cmd=async(ctx,type,payload)=>{const d=await call(owner,path),command={id:crypto.randomUUID(),revision:d.data.revision,type,payload};return {...await call(ctx,path+'/command',command),command}};
  const fixture=sample(8,12);assert.equal((await cmd(owner,'import',{data:{format:'choir-import-v1',members:fixture.members,events:fixture.events,marks:fixture.marks,repertoire:fixture.repertoire,singing:fixture.singing}})).status,200);
  const rights={...permissionsAt('none'),attendance:'view',repertoire:'edit',singing:'edit'};

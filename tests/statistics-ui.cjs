@@ -8,7 +8,7 @@ const base=process.env.BASE_URL||'http://localhost:18610';
  const page=await context.newPage();global.debugPage=page;page.setDefaultTimeout(15000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'stats-'+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,body,request=context.request){const r=await request.fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Origin:base},data:body});assert.ok(r.ok(),await r.text());return r.json();}
- const {id}=await api('choirs',{name:'Проверочный хор'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Проверочный хор'});
  async function cmd(type,payload){const d=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload});}
  const names=['Александра Константинопольская','Мария Примерова','Алексей Тестовый','Иван Примеров','Екатерина Александрова','Сергей Тестовый'];
  const members=names.map((name,i)=>({id:'m'+i,name,voice:i%2?'Тенор':'Сопрано',history:[{from:i===5?'2025-01-15':'2025-01-01',status:'active',level:'main',reason:'PRIVATE NOTE'}]}));

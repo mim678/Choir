@@ -7,7 +7,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';assert.ok(['127.0.0.1'
  const context=await browser.newContext({viewport:{width:390,height:1000},serviceWorkers:'block'}),page=await context.newPage();page.setDefaultTimeout(12000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const auth=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'linked-'+type.name()+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(auth.status(),303);
  const api=async(path,data)=>{const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json()};
- const {id}=await api('choirs',{name:'Связанные календари'}),doc=()=>api('choirs/'+id),cmd=async(type,payload)=>api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:(await doc()).revision,type,payload});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Связанные календари'}),doc=()=>api('choirs/'+id),cmd=async(type,payload)=>api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:(await doc()).revision,type,payload});
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'}),month=today.slice(0,7),extra=month+'-02';
  await cmd('member',{name:'Анна',from:'2020-01-01'});
  const m=(id,date,kind,title,name)=>({id,date,kind,label:'',participation:'yes',notes:'',items:[{id:'song',title,rehearsedBy:name,conductedBy:''}]});
@@ -36,7 +36,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';assert.ok(['127.0.0.1'
  // Opposite direction: attendance creates an editable repertoire meeting without duplicates.
  await page.locator('.calendar-day[data-date="'+extra+'"] .calendar-add-date').click({position:{x:10,y:10}});await modal.getByRole('button',{name:'Добавить',exact:true}).click();await modal.waitFor({state:'hidden'});await nav('Исполняемый репертуар');await day(extra).click();await song('Из посещаемости','Дирижёр Четвёртый');
  assert.equal((await doc()).state.events.filter(e=>e.date===extra&&!e.deleted).length,1);
- // Reports include retained names after deletion and distinguish service counts/conductors.
+ // Reports exclude titles removed from every meeting and distinguish service counts/conductors.
  await bottom.getByRole('button',{name:'Статистика',exact:true}).click();await page.getByRole('heading',{name:'Статистика репертуара',exact:true}).waitFor();
  await page.getByRole('tab',{name:'Давно не пели',exact:true}).click();
  assert.ok(await page.getByRole('region',{name:'Давно не исполнялись'}).getByText('Старинная песня',{exact:true}).count());
@@ -45,7 +45,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';assert.ok(['127.0.0.1'
  await page.getByRole('tab',{name:'Дирижёры',exact:true}).click();
  assert.equal(await page.getByRole('region',{name:'Статистика дирижёров'}).getByText('Дирижёр Полный',{exact:true}).count(),1);
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});await page.waitForTimeout(300);if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)){await page.screenshot({path:'/work/outputs/linked-overflow-'+type.name()+'-'+width+'.png',fullPage:true});console.log('overflow',width,await page.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,25).map(e=>[e.tagName,e.className,e.getBoundingClientRect().width,e.getBoundingClientRect().right])))}assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);if(width!==320)await page.screenshot({path:'/work/outputs/linked-statistics-'+type.name()+'-'+width+'.png',fullPage:true})}
- await bottom.getByRole('button',{name:'Общий репертуар',exact:true}).click();await page.getByLabel('Найти произведение').fill('Новое собрание');assert.equal(await rep.locator('tbody tr').count(),1);assert.ok(await rep.getByText('Новое собрание',{exact:true}).count());
+ await bottom.getByRole('button',{name:'Общий репертуар',exact:true}).click();await page.getByLabel('Найти произведение').fill('Новое собрание');assert.equal(await rep.locator('tbody tr').count(),0);
  // Roster names persist through reload and enter repertoire datalist.
  await nav('Состав');await page.getByLabel('Имя дирижёра').fill('Павел');await page.getByRole('button',{name:'Добавить дирижёра',exact:true}).click();await page.getByText('Дирижёр добавлен',{exact:true}).waitFor();assert.equal((await doc()).state.conductors.includes('Павел'),true);
  await open();await nav('Состав');assert.equal(await page.locator('.conductor-list').getByText('Павел',{exact:true}).count(),1);
@@ -56,6 +56,6 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18610';assert.ok(['127.0.0.1'
  await song('Песня для календаря','Павел');
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});await page.waitForTimeout(300);if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)){await page.screenshot({path:'/work/outputs/linked-overflow-'+type.name()+'-'+width+'.png',fullPage:true});console.log('overflow',width,await page.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,25).map(e=>[e.tagName,e.className,e.getBoundingClientRect().width,e.getBoundingClientRect().right])))}assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.equal(await rep.locator('.calendar-repertoire-piece').first().evaluate(e=>getComputedStyle(e).borderTopWidth),'0px');if(width!==320)await rep.screenshot({path:'/work/outputs/linked-calendar-'+type.name()+'-'+width+'.png'})}
  await open();await nav('Исполняемый репертуар');assert.equal(await day(extra).count(),1);assert.ok(await day(extra).getByText('Песня для календаря',{exact:false}).count());assert.deepEqual(errors,[]);
- fs.writeFileSync('/work/outputs/linked-'+type.name()+'.json',JSON.stringify({passed:true,bothDirections:true,sameDayDistinct:true,cancelVisible:true,deleteHidden:true,marksPreserved:true,reload:true,statistics:true,retainedCatalog:true,conductors:true,failureRetry:true,viewports:[320,390,1440]}));console.log('PASS '+type.name());
+ fs.writeFileSync('/work/outputs/linked-'+type.name()+'.json',JSON.stringify({passed:true,bothDirections:true,sameDayDistinct:true,cancelVisible:true,deleteHidden:true,marksPreserved:true,reload:true,statistics:true,calendarCatalog:true,conductors:true,failureRetry:true,viewports:[320,390,1440]}));console.log('PASS '+type.name());
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});

@@ -9,18 +9,20 @@ import {useLanguage} from './language';
 import {helpSections, matchesHelp} from './help-content';
 import './help.css';
 
-const total = helpSections.reduce((count, section) => count + section.articles.length, 0);
+const groupHelpSections = helpSections.filter(section => section.id !== 'singing' && section.id !== 'singing-report');
 
-export function HelpPage() {
+export function HelpPage({collectiveType='choir'}:{collectiveType?:string}) {
   const language=useLanguage();
+  const availableSections=collectiveType==='choir'?helpSections:groupHelpSections;
+  const total=availableSections.reduce((count,section)=>count+section.articles.length,0);
   const imagePath=(src:string)=>language==='ru'?src:src.replace('/help/','/help/'+language+'/');
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('all');
   const [opened, setOpened] = useState<Set<string>>(() => new Set());
-  const sections = useMemo(() => helpSections
+  const sections = useMemo(() => availableSections
     .filter(section => category === 'all' || section.id === category)
     .map(section => ({...section, articles: section.articles.filter(article => matchesHelp(article, section, query))}))
-    .filter(section => section.articles.length), [category, query, language]);
+    .filter(section => section.articles.length), [category, query, language, availableSections, collectiveType]);
   const count = sections.reduce((sum, section) => sum + section.articles.length, 0);
   const anyOpen = sections.some(section => section.articles.some(article => opened.has(article.id)));
 
@@ -40,10 +42,10 @@ export function HelpPage() {
     <div className="help-tools panel">
       <label className="help-search"><Search size={20} aria-hidden="true"/><input type="search" aria-label={tr("Поиск по инструкциям")} placeholder={tr("Например, опоздание или название песни")} value={query} onChange={event => setQuery(event.target.value)}/>{query&&<button className="icon-button" aria-label={tr("Очистить поиск инструкций")} onClick={() => setQuery('')}><X size={18}/></button>}</label>
       <p className="help-search-note">{tr("Поиск по вопросам и полному тексту ответов.")}</p>
-      <label className="help-category-select"><span>{tr("Тема")}</span><select aria-label={tr("Тема инструкций")} value={category} onChange={event => setCategory(event.target.value)}><option value="all">{tr("Все темы · ")}{total}</option>{helpSections.map(section => <option key={section.id} value={section.id}>{section.title} · {section.articles.length}</option>)}</select></label>
+      <label className="help-category-select"><span>{tr("Тема")}</span><select aria-label={tr("Тема инструкций")} value={category} onChange={event => setCategory(event.target.value)}><option value="all">{tr("Все темы · ")}{total}</option>{availableSections.map(section => <option key={section.id} value={section.id}>{section.title} · {section.articles.length}</option>)}</select></label>
       <div className="help-categories" role="group" aria-label={tr("Темы инструкций")}>
         <button aria-pressed={category === 'all'} onClick={() => setCategory('all')}>{tr("Все темы ")}<span>{total}</span></button>
-        {helpSections.map(section => <button key={section.id} aria-pressed={category === section.id} onClick={() => setCategory(section.id)}>{section.title} <span>{section.articles.length}</span></button>)}
+        {availableSections.map(section => <button key={section.id} aria-pressed={category === section.id} onClick={() => setCategory(section.id)}>{section.title} <span>{section.articles.length}</span></button>)}
       </div>
     </div>
     <div className="help-results-bar"><p role="status" aria-live="polite">{tr("Вопросов: ")}{count} {tr(" из ")}{total}</p>{count>0&&<button className="text-button" onClick={() => setOpened(anyOpen ? new Set() : new Set(sections.flatMap(section => section.articles.map(article => article.id))))}>{anyOpen ? tr("Свернуть ответы") : tr("Развернуть ответы")}</button>}</div>
@@ -54,7 +56,7 @@ export function HelpPage() {
         <div className="help-answer" aria-labelledby={'help-question-'+article.id}>
           <ol>{article.steps.map((step, index) => <li key={index}>{step}</li>)}</ol>
           {article.note&&<p className="help-note">{article.note}</p>}
-          {article.image&&<figure><img src={imagePath(article.image.src)} alt={article.image.alt} loading="lazy"/><figcaption>{article.image.caption}</figcaption><a className="help-image-link" href={imagePath(article.image.src)} target="_blank" rel="noreferrer">{tr("Открыть скриншот крупнее ")}<span className="help-new-window">{tr("(в новой вкладке)")}</span></a></figure>}
+          {article.image&&collectiveType==='choir'&&<figure><img src={imagePath(article.image.src)} alt={article.image.alt} loading="lazy"/><figcaption>{article.image.caption}</figcaption><a className="help-image-link" href={imagePath(article.image.src)} target="_blank" rel="noreferrer">{tr("Открыть скриншот крупнее ")}<span className="help-new-window">{tr("(в новой вкладке)")}</span></a></figure>}
         </div>
       </details>)}</div>
     </section>)}

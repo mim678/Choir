@@ -3,7 +3,7 @@ import {tr,translated,uiLocale,voiceLabel,eventLabel} from '@/lib/i18n.mjs';
 
 
 import React, {useEffect, useRef, useState, lazy, Suspense} from 'react';
-import {useDesktopTransition} from './desktop-motion';
+import {useViewTransition} from './view-motion';
 import {AttendancePercent,PercentScale,percentStyle} from './attendance-percent';
 import {AttendanceMatrix} from './attendance-matrix';
 import {MembershipTimeline} from './membership-timeline';
@@ -53,7 +53,7 @@ function Counts({event:e}:{event:Any}) {
 }
 export function StatisticsReport({stats, analytics, names=true, lateEnabled=false}:{stats:Any;analytics?:Any;names?:boolean;lateEnabled?:boolean}) {
  const [view,setView]=useState(names?'table':'dates'),[query,setQuery]=useState(''),[page,setPage]=useState(0),[member,setMember]=useState<number|null>(null);
- const viewMotion=useDesktopTransition<HTMLElement>(view);
+ const viewMotion=useViewTransition<HTMLElement>(view);
  useEffect(()=>{setPage(0);setMember(null)},[stats.from,stats.to]);
  const events=stats.events||[], perPage=12, pages=Math.max(1,Math.ceil(events.length/perPage)), current=Math.min(page,pages-1);
  const shown=events.slice(current*perPage,(current+1)*perPage);

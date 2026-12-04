@@ -25,11 +25,11 @@ test('Creation accepts device timezone, keeps legacy default and rejects invalid
   const adapter=sqliteAdapter(db);
   const create=body=>handleApi(new Request('https://choir.test/api/choirs',{method:'POST',body:JSON.stringify(body)}),adapter,async()=>({userId:'owner'}));
   for(const timezone of ['Asia/Kathmandu','America/New_York','Pacific/Kiritimati',undefined]){
-   const r=await create({name:'Хор',timezone});assert.equal(r.status,201);const {id}=await r.json();
+   const r=await create({name:'Хор',timezone,collectiveType:'choir'});assert.equal(r.status,201);const {id}=await r.json();
    assert.equal(JSON.parse(db.prepare('SELECT state FROM choirs WHERE id=?').get(id).state).timezone,timezone||'Europe/Moscow');
   }
   for(const timezone of ['',null,[],{},23,'Mars/Base']){
-   const r=await create({name:'Хор',timezone});assert.equal(r.status,400);
+   const r=await create({name:'Хор',timezone,collectiveType:'choir'});assert.equal(r.status,400);
    assert.equal((await r.json()).error,'Неизвестный часовой пояс');
   }
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM choirs').get().n,4);

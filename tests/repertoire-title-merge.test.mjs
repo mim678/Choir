@@ -8,7 +8,7 @@ import {mergeTitles,run,sha} from '../scripts/merge-repertoire-titles.mjs';
 import {initial,applyCommand} from '../lib/domain.mjs';
 
 test('Exact title merge keeps repeated performances and source, rebuilds suggestions and rejects stale editors',()=>{
- const s=initial('Choir');s.repertoire={imports:['sheet'],titles:['Old title','New title','Different work'],meetings:[{id:'m',date:'2026-01-01',kind:'service',participation:'yes',label:'',notes:'original note',version:4,source:{rows:[{cell:'A1',text:'Old title'}]},items:[{id:'i1',title:'Old title',rehearsedBy:'A',conductedBy:'B'},{id:'i2',title:'New title',rehearsedBy:'C',conductedBy:'D'}]},{id:'untouched',date:'2026-01-02',version:2,items:[{id:'other',title:'Different work'}]}]};
+ const s=initial('Choir');s.repertoire={imports:['sheet'],titles:['Old title','New title','Different work'],meetings:[{id:'m',date:'2026-01-01',kind:'service',participation:'yes',label:'',notes:'original note',version:4,source:{rows:[{cell:'A1',text:'Old title'}]},items:[{id:'i1',title:'Old title',rehearsedBy:'A',conductedBy:'B'},{id:'i2',title:'New title',rehearsedBy:'C',conductedBy:'D'}]},{id:'untouched',date:'2026-01-02',kind:'service',version:2,items:[{id:'other',title:'Different work'}]}]};
  const plan={format:'choir-title-merge-v1',request:'test',groups:[{canonical:'New title',variants:['Old title','New title'],reason:'Owner confirmation'}]};
  const {next,report}=mergeTitles(s,plan);
  assert.equal(report.renamed,1);assert.equal(report.performances,3);assert.equal(next.repertoire.meetings[0].version,5);
@@ -26,7 +26,7 @@ test('SQLite dry run, revision and SHA guards, backup, other choirs and replay p
  try{
   const file=join(dir,'test.sqlite'),backup=join(dir,'before.sqlite'),db=new DatabaseSync(file);
   db.exec('CREATE TABLE choirs(id TEXT PRIMARY KEY,revision INTEGER,state TEXT)');
-  const s=initial('Choir');s.repertoire={meetings:[{id:'m',version:1,items:[{id:'a',title:'Old title'},{id:'b',title:'New title'}]}],imports:[]};const original=JSON.stringify(s);
+  const s=initial('Choir');s.repertoire={meetings:[{id:'m',date:'2026-01-02',kind:'service',version:1,items:[{id:'a',title:'Old title'},{id:'b',title:'New title'}]}],imports:[]};const original=JSON.stringify(s);
   db.prepare('INSERT INTO choirs VALUES(?,?,?)').run('target',7,original);db.prepare('INSERT INTO choirs VALUES(?,?,?)').run('other',2,original);
   const plan={format:'choir-title-merge-v1',choirId:'target',revision:7,stateSha256:sha(original),request:'test',groups:[{canonical:'New title',variants:['Old title','New title'],reason:'Owner confirmation'}]};
   assert.equal(run(file,plan).applied,false);assert.equal(db.prepare("SELECT state FROM choirs WHERE id='target'").get().state,original);

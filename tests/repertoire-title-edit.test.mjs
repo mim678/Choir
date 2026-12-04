@@ -28,7 +28,7 @@ test('Global merge updates every year, future/nonparticipating entries, catalog 
  assert.deepEqual(next.repertoire.meetings.map(m=>m.version),[4,3,2,6,7]);
  for(let i=0;i<4;i++){const m=next.repertoire.meetings[i];assert.equal(m.items.at(-1).title,target);assert.equal(m.items.at(-1).conductedBy,'Дирижёр Первый');assert.equal(m.date,s.repertoire.meetings[i].date)}
  assert.deepEqual(next.repertoire.meetings[0].source,s.repertoire.meetings[0].source);
- assert.deepEqual(next.repertoire.titles.sort(),['Другое','Только в словаре',target].sort());assert.equal(next.repertoire.titleVersion,1);
+ assert.deepEqual(next.repertoire.titles.sort(),['Другое',target].sort());assert.equal(next.repertoire.titleVersion,1);
  const report=repertoireStatistics(next,'2024','2026-11-22'),song=report.songs.find(s=>s.title===target);
  assert.equal(report.songs.some(s=>s.title===old),false);assert.equal(song.totalService,2);assert.equal(song.service,1);
  assert.equal(report.conductors.find(c=>c.name==='Дирижёр Первый').serviceSongs,1);
@@ -36,9 +36,8 @@ test('Global merge updates every year, future/nonparticipating entries, catalog 
  assert.throws(()=>applyCommand(next,{id:'stale-meeting',type:'repertoireSave',payload:{meeting:s.repertoire.meetings[0],beforeVersion:3}},'owner'),e=>e.status===409);
 });
 test('Plain rename, catalog-only entry, spelling normalization and formatted legacy references use the visible song identity',()=>{
- let s=applyCommand(fixture(),cmd('Только в словаре','Новое название'),'helper',false);
- assert.ok(s.repertoire.titles.includes('Новое название'));assert.deepEqual(s.repertoire.meetings,fixture().repertoire.meetings);
- s=applyCommand(s,cmd(old,'  Новое   название  ',1),'owner');assert.equal(s.repertoire.titles.filter(t=>t==='Новое название').length,1);
+ assert.throws(()=>applyCommand(fixture(),cmd('Только в словаре','Новое название'),'helper',false),e=>e.status===409);
+ const s=applyCommand(fixture(),cmd(old,'  Новое   название  ',0),'owner');assert.equal(s.repertoire.titles.filter(t=>t==='Новое название').length,1);
  const legacy=fixture();legacy.repertoire.titles=['Песня 1 том №1'];legacy.repertoire.meetings[0].items=[piece('Песня (1 том 1)','legacy')];
  const next=applyCommand(legacy,cmd('Песня (т.1 №1)','Ёлка'),'owner');assert.equal(next.repertoire.meetings[0].items[0].title,'Ёлка');
  const updated=applyCommand(next,cmd('елка','Елка',1),'owner');assert.equal(updated.repertoire.meetings[0].items[0].title,'Елка');
