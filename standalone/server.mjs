@@ -35,7 +35,21 @@ const adapter=sqliteAdapter(db);
 const SECURE=process.env.COOKIE_SECURE!=='false',ORIGIN=process.env.APP_ORIGIN||'http://localhost:18610',rates=new Map();
 const hash=t=>createHash('sha256').update(t).digest('hex');
 const cookie=(token,age=2592000)=>`choir_session=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${SECURE?'; Secure':''}`;
-function current(req){const token=(req.headers.cookie||'').split(';').map(x=>x.trim()).find(x=>x.startsWith('choir_session='))?.slice(14);if(!token)return null;return db.prepare('SELECT user_id AS userId FROM sessions WHERE token=? AND expires>?').get(hash(token),Date.now())||null;}
+function current(req){
+ const cookies=(req.headers.cookie||'').split(';').map(value=>value.trim());
+ const token=cookies.find(value=>value.startsWith('choir_session='))?.slice(14);
+ if(!token)return null;
+ const digest=hash(token);
+ const session=db.prepare('SELECT user_id AS userId FROM sessions WHERE token=? AND expires>?').get(digest,Date.now());
+ if(!session)return null;
+ if(cookies.includes('choir_offline_account=local-signout.'+encodeURIComponent(session.userId))){
+  // Expire only the session that was explicitly closed on this device.
+  support.logout(req);
+  db.prepare('DELETE FROM sessions WHERE token=? AND user_id=?').run(digest,session.userId);
+  return null;
+ }
+ return session;
+}
 // The readable marker can veto an offline fallback after a login switch. Only
 // the HttpOnly session token is used to authenticate API requests.
 function sessionResponse(userId,token,back){

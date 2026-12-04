@@ -1074,16 +1074,6 @@
     "en": "While online, open the ensemble in advance on the device and in the browser you will use.",
     "de": "Öffnen Sie das gewünschte Ensemble im Voraus mit Internetverbindung auf dem Gerät und in dem Browser, mit denen Sie arbeiten werden."
   },
-  "В хоровом репертуаре также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.": {
-    "ru": "В репертуаре коллектива также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.",
-    "en": "Ensemble repertoire also offers “Retry” and “Load saved data”. On an error, moving to another date is stopped to prevent losing your input.",
-    "de": "Auch im Repertoire gibt es „Erneut versuchen“ und „Gespeicherte Daten laden“. Bei einem Fehler wird der Wechsel zu einem anderen Datum angehalten, damit Ihre Eingaben erhalten bleiben."
-  },
-  "Сначала дождитесь «Сохранено автоматически» в хоровом репертуаре и общем пении, а также отправки офлайн-очереди.": {
-    "ru": "Сначала дождитесь «Сохранено автоматически» в репертуаре коллектива и общем пении, а также отправки офлайн-очереди.",
-    "en": "First wait for “Saved automatically” in ensemble repertoire and congregational singing, and for the offline queue to be sent.",
-    "de": "Warten Sie zunächst auf „Automatisch gespeichert“ im Repertoire und Gemeindegesang sowie auf das Senden der Offline-Warteschlange."
-  },
   "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.": {
     "ru": "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.",
     "en": "If an entry is missing, check the account, selected ensemble, month or period, and filters.",

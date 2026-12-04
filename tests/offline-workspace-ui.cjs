@@ -47,9 +47,18 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
    await page.locator('.workspace').waitFor({timeout:12000}).catch(async e=>{console.error(await page.locator('body').innerText(),errors);throw e;});
   }
   const nav = name=>page.locator('.sidebar').getByRole('button',{name,exact:true}).click();
-  const queue = ()=>page.locator('.queue-banner');
-  await open();await nav('Настройки');
-  await page.getByText(/Приложение готово к работе без сети.*2 из 2/).waitFor();
+  const pending = n => page.waitForFunction(count =>
+   Object.keys(localStorage).filter(key => key.startsWith('choir:outbox:')).length === count, n);
+  await open();
+  // Normal launch prepares all groups. No settings interaction or storage prompt.
+  await page.waitForFunction(async () => {
+   if (!navigator.serviceWorker.controller) return false;
+   const db=await new Promise(resolve=>{const r=indexedDB.open('choir-offline');r.onsuccess=()=>resolve(r.result)});
+   if(!db.objectStoreNames.contains('documents')){db.close();return false;}
+   const count=await new Promise(resolve=>{const r=db.transaction('documents').objectStore('documents').count();r.onsuccess=()=>resolve(r.result)});
+   db.close();return count===2;
+  });
+  assert.equal(await page.getByRole('button',{name:/Разобрать очередь|Синхронизировать/}).count(),0);
   connected=false;
   await page.evaluate(()=>{localStorage.setItem('test-offline','1');dispatchEvent(new Event('offline'));});
   // Cold start offline, including a group that has never been visited.
@@ -59,10 +68,10 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
   const modal=page.getByRole('dialog');
   await modal.getByLabel('Имя и фамилия').fill('Локальная запись');
   await modal.getByRole('button',{name:'Сохранить',exact:true}).click();
-  await queue().waitFor();await page.reload();await queue().waitFor();
+  await pending(1);await page.close();page=await context.newPage();await open();await pending(1);
   await nav('Состав');await page.getByRole('button',{name:'Редактировать Локальная запись'}).waitFor();
   await page.evaluate(()=>localStorage.removeItem('test-offline'));
-  await page.reload();await queue().waitFor();
+  await page.reload();await pending(1);
   await nav('Настройки');await page.getByRole('button',{name:'Выгрузка и печать',exact:true}).click();
   async function download(label){
    const got=page.waitForEvent('download');await page.getByRole('button',{name:label,exact:true}).click();
@@ -71,9 +80,34 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
   const archive=JSON.parse(await download('Скачать все данные JSON'));
   assert.deepEqual(archive.members.map(m=>m.name),['Локальная запись']);
   const pdf=await download('Скачать PDF: Состав');assert.equal(pdf.subarray(0,4).toString(),'%PDF');
+  // Switch away from the edited group and close every app window. Chromium's
+  // scheduler can now run the site's real sync event with no application page.
+  await page.locator('.choir-list button').filter({hasText:'Первый учебный хор'}).click();
+  await page.locator('.topbar').getByText('Первый учебный хор',{exact:true}).waitFor();
+  let cdp, registrationId;
+  if(engine===chromium) {
+   const observer=await context.newPage();
+   cdp=await context.newCDPSession(observer);
+   const registration=new Promise(resolve=>cdp.on('ServiceWorker.workerRegistrationUpdated',event=>{
+    const row=event.registrations.find(r=>r.scopeURL===base+'/');if(row)resolve(row.registrationId);
+   }));
+   await cdp.send('ServiceWorker.enable');
+   registrationId=await registration;
+  }
+  await page.close();
   connected=true;
-  await page.evaluate(()=>{localStorage.removeItem('test-offline');dispatchEvent(new Event('online'));});
-  await queue().waitFor({state:'hidden',timeout:45000});
+  if(cdp) {
+   await cdp.send('ServiceWorker.dispatchSyncEvent',{origin:base,registrationId,tag:'choir-send-changes',lastChance:false});
+   await require('node:timers/promises').setTimeout(100);
+   const deadline=Date.now()+10000;
+   while(true){
+    const doc=await (await context.request.get(base+'/api/choirs/'+second)).json();
+    if(doc.revision===1)break;
+    assert.ok(Date.now()<deadline,'Background sync must reach the server with every app window closed');
+    await require('node:timers/promises').setTimeout(100);
+   }
+  }
+  page=await context.newPage();await open();await pending(0);
   const read = async ()=>(await context.request.get(base+'/api/choirs/'+second)).json();
   assert.deepEqual((await read()).state.members.map(m=>m.name),['Локальная запись']);
   assert.equal((await read()).revision,1);

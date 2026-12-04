@@ -1774,16 +1774,6 @@
     "en": "Adding members and events, changing settings, importing, exporting, and saving activity log or congregational singing require internet. If automatic saving fails, your input remains in the open editor, but there is no separate offline song queue.",
     "de": "Das Hinzufügen von Mitgliedern und Terminen, Einstellungen, Import, Export sowie das Speichern von Programm und Gemeindegesang erfordern Internet. Bei einem Fehler beim automatischen Speichern bleiben die Eingaben im geöffneten Editor erhalten; eine separate Offline-Warteschlange für Lieder gibt es nicht."
   },
-  "В хоровом репертуаре также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.": {
-    "ru": "В журнале участий коллектива также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.",
-    "en": "Activity log also offers “Retry” and “Load saved data”. On an error, moving to another date is stopped to prevent losing your input.",
-    "de": "Auch im Programm gibt es „Erneut versuchen“ und „Gespeicherte Daten laden“. Bei einem Fehler wird der Wechsel zu einem anderen Datum angehalten, damit Ihre Eingaben erhalten bleiben."
-  },
-  "Сначала дождитесь «Сохранено автоматически» в хоровом репертуаре и общем пении, а также отправки офлайн-очереди.": {
-    "ru": "Сначала дождитесь «Сохранено автоматически» в журнале участий коллектива и общем пении, а также отправки офлайн-очереди.",
-    "en": "First wait for “Saved automatically” in activity log and congregational singing, and for the offline queue to be sent.",
-    "de": "Warten Sie zunächst auf „Automatisch gespeichert“ im Programm und Gemeindegesang sowie auf das Senden der Offline-Warteschlange."
-  },
   "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.": {
     "ru": "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.",
     "en": "If an entry is missing, check the account, selected group, month or period, and filters.",

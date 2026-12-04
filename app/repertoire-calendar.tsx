@@ -14,6 +14,7 @@ import {repertoireMonth,repertoirePeriod} from '@/lib/repertoire-calendar.mjs';
 import {formatSongTitle} from '@/lib/song-title-format.mjs';
 import {calendarStatusLabels,calendarStatusSymbols} from './rehearsal-calendar';
 
+import type {EditorScope} from './editor-draft';
 import {useRepertoireAutosave,type Piece,type Meeting} from './repertoire-autosave';
 type Repertoire={meetings:Meeting[];imports:string[];titles?:string[]};
 const kindName=translated({service:'Собрание',rehearsal:'Спевка'});
@@ -23,14 +24,16 @@ const uid=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toStrin
 const format=(d:string)=>new Date(d+'T12:00:00').toLocaleDateString(uiLocale(),{day:'numeric',month:'long',year:'numeric'});
 const blank=(date:string,kind:Meeting['kind']):Meeting=>({id:uid(),date,kind,label:'',participation:'unknown',notes:'',items:[]});
 
-export function RepertoireCalendar({readOnly=false,manageEvents=true,today,state,personalTitles=[],busy,error,command,onDirtyChange}:{readOnly?:boolean;manageEvents?:boolean;onDirtyChange:(dirty:boolean)=>void;today:string;personalTitles?:string[];state:{repertoire?:Repertoire;conductors?:string[];events:any[];schedules:any[]};busy:boolean;error:string;command:(type:string,payload:any)=>Promise<boolean>}) {
+export function RepertoireCalendar({editorScope,readOnly=false,manageEvents=true,today,state,personalTitles=[],busy,error,command,onDirtyChange }:{editorScope?:EditorScope;readOnly?:boolean;manageEvents?:boolean;onDirtyChange:(dirty:boolean)=>void;today:string;personalTitles?:string[];state:{repertoire?:Repertoire;conductors?:string[];events:any[];schedules:any[]};busy:boolean;error:string;command:(type:string,payload:any)=>Promise<boolean>}) {
  const repertoire=state.repertoire;
  const [view,setView]=useState('calendar'),[adding,setAdding]=useState<{kind:Meeting['kind'];date:string;error?:string}|null>(null);
  const [month,setMonth]=useState(today.slice(0,7)),[selected,setSelected]=useState('');
  const viewMotion=useViewTransition<HTMLDivElement>(view),calendarMotion=useViewTransition<HTMLDivElement>(month);
  const [mobile,setMobile]=useState(false);
  useEffect(()=>{const query=window.matchMedia('(max-width: 760px)'),update=()=>setMobile(query.matches);update();query.addEventListener('change',update);return()=>query.removeEventListener('change',update)},[]);
- const {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit:editDraft,flush,remove:deleteMeeting}=useRepertoireAutosave(command,busy,onDirtyChange);
+ const {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit:editDraft,flush,remove:deleteMeeting}=useRepertoireAutosave(command,busy,onDirtyChange,editorScope,
+  value=>state.repertoire?.meetings.find(m=>m.id===value.id&&m.version===value.version)||null,
+  value=>{setSelected(value.date);setMonth(value.date.slice(0,7))});
  const [remove,setRemove]=useState(false),[opening,setOpening]=useState(false),navigating=useRef(false);
  const editor=useRef<HTMLElement>(null);
  const [pickerOpen,setPickerOpen]=useState(false),[pickerYear,setPickerYear]=useState(Number(today.slice(0,4)));
@@ -53,6 +56,17 @@ export function RepertoireCalendar({readOnly=false,manageEvents=true,today,state
  const conductors=useMemo(()=>conductorNames(state),[state]);
  const titles=useMemo(()=>suggestionTitles([...songTitles(repertoire),...personalTitles].map(formatSongTitle),catalogTitles),[personalTitles,repertoire]);
  const latestMeetings=useRef(meetings);latestMeetings.current=meetings;
+ // A conflict choice or a merge on another device can change a clean editor.
+ // Preserve empty input rows while the saved fields still match the draft.
+ useEffect(()=>{
+  if(!editorScope||dirty||saving||!draft||draft.version===undefined)return;
+  const saved=meetings.find(m=>m.id===draft.id);
+  if(!saved){replace(null);return;}
+  const fields=(m:Meeting)=>[m.notes,m.label,m.participation,m.items.filter(i=>i.title.trim())
+   .map(i=>[i.id,formatSongTitle(i.title),i.conductedBy.trim(),i.rehearsedBy.trim()])];
+  if(JSON.stringify(fields(draft))!==JSON.stringify(fields(saved)))replace(structuredClone(saved));
+  else if(saved.version!==draft.version)replace({...draft,version:saved.version});
+ },[meetings,draft,dirty,saving]);
  async function guard(action:()=>void){
   if(navigating.current||deleting)return;
   navigating.current=true;setOpening(true);
