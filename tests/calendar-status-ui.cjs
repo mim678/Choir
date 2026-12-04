@@ -10,7 +10,7 @@ assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Disposable
  page.setDefaultTimeout(15000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'calendar-status-'+browserType.name()+'-'+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,body){const r=await context.request.fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Origin:base},data:body});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'Сверка двух календарей'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Сверка двух календарей'});
  async function cmd(type,payload){const d=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'}),month=today.slice(0,7);
  const events=[['held-empty','01','held','18:00'],['cancelled-song','02','cancelled','18:00'],['held-no','02','held','20:00'],['planned-song','03','planned','18:00']].map(([id,day,status,time])=>({id,date:month+'-'+day,time,status,title:id,kind:'rehearsal',source:'extra',reason:status==='cancelled'?'Отмена':''}));

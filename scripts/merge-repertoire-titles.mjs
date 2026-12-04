@@ -5,7 +5,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {createHash} from 'node:crypto';
 import {readFileSync,existsSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
-import {songTitles} from '../lib/repertoire.mjs';
+import {calendarSongTitles} from '../lib/repertoire.mjs';
 
 export const sha=value=>createHash('sha256').update(value).digest('hex');
 export function mergeTitles(state,plan){
@@ -28,7 +28,7 @@ export function mergeTitles(state,plan){
   if(changed){assert(Number.isSafeInteger(meeting.version)&&meeting.version>=1);meeting.version++;changedMeetings++;}
  }
  assert(renamed>0,'No performance titles to change');
- next.repertoire.titles=songTitles({...next.repertoire,titles:(state.repertoire.titles||[]).map(t=>replacements.get(t)??t)});
+ next.repertoire.titles=calendarSongTitles(next);
  // Restore the only allowed changes and compare the entire document. This also
  // proves dates, item IDs/order, source cells, conductors and attendance survive.
  const restored=structuredClone(next);

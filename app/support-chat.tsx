@@ -3,10 +3,12 @@ import {tr,translated,uiLocale} from '@/lib/i18n.mjs';
 
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {MessageCircle,Paperclip,Send,Mic,Square,X,Download,Bell,LoaderCircle,Volume2} from 'lucide-react';
-import {accountFetch} from '@/lib/browser-session.mjs';
+import {accountFetch,currentAccount} from '@/lib/browser-session.mjs';
+import {restoreDraft,persistDraft,acknowledgeDraft,supportDraftPrefix} from '@/lib/support-draft.mjs';
 import './support-chat.css';
 type Attachment={id:string;name:string;mime:string;kind:string;size:number};
 type Message={id:number;role:'user'|'admin';text:string;createdAt:number;delivery:string;files:Attachment[]};
+type TextDraft={id:string;text:string;at:number};
 type Draft={id:string;file:File;kind:string;uploaded?:Attachment};
 const MAX_FILE=20*1024*1024;
 const uuid=()=>crypto.randomUUID();
@@ -29,8 +31,28 @@ function FileView({file,user}:{file:Attachment;user:string}){
  </div>;
 }
 export function SupportChat({user}:{user:string}){
- const [open,setOpen]=useState(false),[status,setStatus]=useState<{unread:number;latest:number;publicKey:string;enabled:boolean}|null>(null),[messages,setMessages]=useState<Message[]>([]),[hasMore,setHasMore]=useState(false),[loaded,setLoaded]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState(false),[text,setText]=useState(''),[drafts,setDrafts]=useState<Draft[]>([]),[sending,setSending]=useState(false),[progress,setProgress]=useState(''),[recording,setRecording]=useState(false),[recordSeconds,setRecordSeconds]=useState(0),[micPending,setMicPending]=useState(false),[pushState,setPushState]=useState(''),[pushBusy,setPushBusy]=useState(false),[online,setOnline]=useState(true);
+ const [open,setOpen]=useState(false),[status,setStatus]=useState<{unread:number;latest:number;publicKey:string;enabled:boolean}|null>(null),[messages,setMessages]=useState<Message[]>([]),[hasMore,setHasMore]=useState(false),[loaded,setLoaded]=useState(false),[loading,setLoading]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState(false),[drafts,setDrafts]=useState<Draft[]>([]),[sending,setSending]=useState(false),[progress,setProgress]=useState(''),[recording,setRecording]=useState(false),[recordSeconds,setRecordSeconds]=useState(0),[micPending,setMicPending]=useState(false),[pushState,setPushState]=useState(''),[pushBusy,setPushBusy]=useState(false),[online,setOnline]=useState(true);
  const dialog=useRef<HTMLDialogElement>(null),log=useRef<HTMLDivElement>(null),input=useRef<HTMLInputElement>(null),textarea=useRef<HTMLTextAreaElement>(null),recorder=useRef<MediaRecorder|null>(null),stream=useRef<MediaStream|null>(null),alive=useRef(true),draftRef=useRef<Draft[]>([]),nearBottom=useRef(true),pending=useRef<{id:string;key:string}|null>(null),lastStatus=useRef(0),sendingRef=useRef(false),openingElement=useRef<HTMLElement|null>(null),recordTimer=useRef<ReturnType<typeof setInterval>|null>(null),readThrough=useRef(0);
+ const [textDraft,setTextDraft]=useState<TextDraft|null>(()=>{try{return restoreDraft(user)}catch{return null}});
+ const latestDraft=useRef(textDraft),text=textDraft?.text||'';
+ const storageError=()=>setError(tr("Текст остался в форме. Сохранить черновик на устройстве не удалось."));
+ function editText(value:string){
+  if(currentAccount()!==user)return;
+  const next=value?{id:uuid(),text:value,at:Date.now()}:null;
+  try{persistDraft(user,latestDraft.current,next)}catch{storageError()}
+  latestDraft.current=next;
+  setTextDraft(next);
+ }
+ useEffect(()=>{
+  function changed(e:StorageEvent){
+   const draft=latestDraft.current;
+   if(currentAccount()!==user||!draft||e.storageArea!==localStorage||e.newValue!==null)return;
+   if(e.key!==null&&e.key!==supportDraftPrefix(user)+draft.id)return;
+   try{const next=restoreDraft(user);latestDraft.current=next;setTextDraft(next)}catch{storageError()}
+  }
+  window.addEventListener('storage',changed);
+  return ()=>window.removeEventListener('storage',changed);
+ },[user]);
  useEffect(()=>{draftRef.current=drafts},[drafts]);
  const refreshStatus=useCallback(async()=>{if(!navigator.onLine)return;try{const data=await api('status');if(!alive.current)return;setStatus(data);if(data.unread&&data.latest>lastStatus.current)setNotice(true);lastStatus.current=data.latest;}catch{}},[]);
  useEffect(()=>{
@@ -77,6 +99,7 @@ export function SupportChat({user}:{user:string}){
  }
  async function send(){
   if(sendingRef.current||recording||!online||(!text.trim()&&!drafts.length))return;
+  const sentDraft=latestDraft.current;
   sendingRef.current=true;setSending(true);setError('');
   try{
    const files=[];
@@ -85,9 +108,12 @@ export function SupportChat({user}:{user:string}){
     if(!attached){setProgress(tr("Загрузка файла {0} из {1}…",[n+1,drafts.length]));const params=new URLSearchParams({id:draft.id,name:draft.file.name,kind:draft.kind});const r=await accountFetch('/api/support/uploads?'+params,{method:'POST',body:draft.file,headers:{'Content-Type':'application/octet-stream'}});const data:any=await r.json().catch(()=>({error:r.status===413?tr("Файл превышает разрешённый размер."):tr("Ошибка загрузки файла.")}));if(!r.ok)throw Error(data.error);attached=data.file;draft.uploaded=attached;setDrafts(old=>old.map(d=>d.id===draft.id?{...d,uploaded:attached}:d));}
     files.push(attached!.id);
    }
-   setProgress(tr("Отправка…"));const key=JSON.stringify([text.trim(),files]);if(pending.current?.key!==key)pending.current={id:uuid(),key};
+   setProgress(tr("Отправка…"));const key=JSON.stringify([text.trim(),files]);if(pending.current?.key!==key)pending.current={id:!files.length&&sentDraft?sentDraft.id:uuid(),key};
    const result=await api('messages',{id:pending.current.id,text:text.trim(),files});
-   if(!alive.current)return;nearBottom.current=true;merge([result.message]);setText('');setDrafts([]);pending.current=null;void refreshStatus();textarea.current?.focus();
+   if(!alive.current||currentAccount()!==user)return;
+   try{acknowledgeDraft(user,sentDraft)}catch{setError(tr("Сообщение отправлено. Удалить локальный черновик не удалось."))}
+   if(latestDraft.current?.id===sentDraft?.id){latestDraft.current=null;setTextDraft(null)}
+   nearBottom.current=true;merge([result.message]);setDrafts([]);pending.current=null;void refreshStatus();textarea.current?.focus();
   }catch(e:any){if(alive.current)setError(e.message+tr(" Сообщение сохранено в форме — повторите отправку."));}finally{sendingRef.current=false;if(alive.current){setSending(false);setProgress('')}}
  }
  async function startRecording(){
@@ -120,11 +146,11 @@ export function SupportChat({user}:{user:string}){
     {messages.map(m=><article key={m.id} className={'support-message '+m.role}><strong>{m.role==='user'?tr("Вы"):tr("Поддержка")}</strong>{m.text&&<MessageText text={m.text}/>}{m.files.map(f=><FileView key={f.id} file={f} user={user}/>)}<footer><time dateTime={new Date(m.createdAt).toISOString()}>{date(m.createdAt)}</time>{m.role==='user'&&<span>{m.delivery==='pending'?tr("Ожидает доставки"):tr("Доставлено")}</span>}</footer></article>)}
    </div>
    <div className="support-composer">
-    {!online&&<p className="support-warning" role="status">{tr("Нет интернета. Написанный текст сохранится, пока вы не закроете приложение.")}</p>}
+    {!online&&<p className="support-warning" role="status">{tr("Текст можно сохранить без интернета. Для отправки сообщения и вложений подключитесь к сети.")}</p>}
     {status?.enabled===false&&<p className="support-warning">{tr("Поддержка временно недоступна. Попробуйте позже.")}</p>}
     {error&&<div className="support-error" role="alert"><span>{tr(error)}</span><button aria-label={tr("Скрыть ошибку")} onClick={()=>setError('')}><X size={16}/></button></div>}
     {!!drafts.length&&<div className="support-drafts">{drafts.map(d=><div key={d.id} className="support-draft"><div><Paperclip size={16}/><span>{d.kind==='voice'?tr("Голосовое сообщение"):d.file.name}<small>{size(d.file.size)}</small></span><button aria-label={tr("Удалить вложение ")+d.file.name} disabled={sending} onClick={()=>{setDrafts(old=>old.filter(f=>f.id!==d.id));if(d.uploaded)void api('uploads/remove',{id:d.uploaded.id}).catch(()=>{})}}><X size={17}/></button></div>{d.kind==='voice'&&<DraftVoice file={d.file}/>}</div>)}</div>}
-    {recording?<div className="support-recording" role="status"><Volume2 size={20}/><span>{tr("Запись ")}{Math.floor(recordSeconds/60)}:{String(recordSeconds%60).padStart(2,'0')}</span><button onClick={()=>recorder.current?.stop()}><Square size={16}/> {tr(" Закончить запись")}</button></div>:<label className="support-text-label"><span className="support-sr">{tr("Сообщение в поддержку")}</span><textarea ref={textarea} placeholder={tr("Напишите сообщение…")} aria-label={tr("Сообщение в поддержку")} rows={2} maxLength={12000} value={text} disabled={sending} onChange={e=>setText(e.target.value)} onKeyDown={e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();void send()}}}/></label>}
+    {recording?<div className="support-recording" role="status"><Volume2 size={20}/><span>{tr("Запись ")}{Math.floor(recordSeconds/60)}:{String(recordSeconds%60).padStart(2,'0')}</span><button onClick={()=>recorder.current?.stop()}><Square size={16}/> {tr(" Закончить запись")}</button></div>:<label className="support-text-label"><span className="support-sr">{tr("Сообщение в поддержку")}</span><textarea ref={textarea} placeholder={tr("Напишите сообщение…")} aria-label={tr("Сообщение в поддержку")} rows={2} maxLength={12000} value={text} disabled={sending} onChange={e=>editText(e.target.value)} onKeyDown={e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();void send()}}}/></label>}
     <div className="support-actions"><input ref={input} className="support-sr" type="file" multiple aria-label={tr("Файлы для поддержки")} disabled={sending||recording} onChange={e=>{addFiles(Array.from(e.target.files||[]));e.target.value=''}}/><button className="icon-button" title={tr("Прикрепить файлы")} aria-label={tr("Прикрепить файлы")} disabled={sending||recording||drafts.length>=5} onClick={()=>input.current?.click()}><Paperclip size={21}/></button>{canRecord&&<button className="icon-button" title={tr("Записать голосовое")} aria-label={tr("Записать голосовое")} disabled={sending||recording||micPending} onClick={startRecording}><Mic size={21}/></button>}<small>{sending?progress:tr("Любые файлы до 20 МБ")}</small><button className="support-send" disabled={sending||recording||micPending||!online||status?.enabled===false||!text.trim()&&!drafts.length} onClick={send}>{sending?<LoaderCircle className="support-spinner" size={18}/>:<Send size={18}/>}<span>{sending?tr("Отправка"):tr("Отправить")}</span></button></div>
    </div>
   </dialog>

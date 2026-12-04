@@ -16,7 +16,7 @@ const state=JSON.parse(fs.readFileSync('/work/outputs/roster-1697-state.json'));
     });
    }else{
     const auth=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:`roster-${engine.name()}-${Date.now()}@example.test`,password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(auth.status(),303);
-    ({id}=await api('choirs',{name:state.name}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...state}}});
+    ({id}=await api('choirs',{collectiveType:'choir',name:state.name}));await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...state}}});
    }
    async function open(){await page.goto(base);await page.getByRole('button',{name:'Закрыть уведомление об установке'}).click();await page.locator('.month-calendar').waitFor()}
    async function nav(name){if(page.viewportSize().width<=760&&!await page.locator('.sidebar').evaluate(e=>e.classList.contains('open')))await page.getByRole('button',{name:'Открыть меню',exact:true}).click();await page.locator('.sidebar').getByRole('button',{name,exact:true}).click();await page.waitForFunction(()=>innerWidth>760||document.querySelector('.sidebar').getBoundingClientRect().right<=0)}

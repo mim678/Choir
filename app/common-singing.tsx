@@ -1,7 +1,7 @@
 import {tr,translated,uiLocale} from '@/lib/i18n.mjs';
 import React,{useMemo,useRef,useState} from 'react';
 import {ChevronLeft,ChevronRight,Plus,Search,Trash2,X} from 'lucide-react';
-import {useDesktopTransition} from './desktop-motion';
+import {scrollBehavior,useViewTransition} from './view-motion';
 import {singingSong,singingKey,singingReport,singingSummary,searchSinging,singingServices} from '@/lib/common-singing.mjs';
 import {SongTitleInput} from './song-title-input';
 import {singingFrequency} from '@/lib/singing-frequency.mjs';
@@ -25,7 +25,7 @@ export function CommonSinging({readOnly=false,state,personalTitles=[],today,busy
  const [period,setPeriod]=useState('all');
  const [view,setView]=useState('calendar'),[month,setMonth]=useState(today.slice(0,7)),[opening,setOpening]=useState(false),[query,setQuery]=useState(''),[sort,setSort]=useState('popular'),[keyboard,setKeyboard]=useState<'numeric'|'text'>('numeric');
  const editor=useRef<HTMLElement>(null);
- const viewMotion=useDesktopTransition<HTMLDivElement>(view),calendarMotion=useDesktopTransition<HTMLDivElement>(view+month);
+ const viewMotion=useViewTransition<HTMLDivElement>(view),calendarMotion=useViewTransition<HTMLDivElement>(month);
  const report=useMemo(()=>singingReport(singing,today),[singing,today]);
  const years=[...new Set([today.slice(0,4),...services.map(d=>d.date.slice(0,4))])].sort().reverse();
  const range=useMemo(()=>period==='month'?{from:today.slice(0,7)+'-01',to:today.slice(0,7)+'-31'}:period==='all'?{}:{from:period+'-01-01',to:period+'-12-31'},[period,today]);
@@ -53,7 +53,7 @@ export function CommonSinging({readOnly=false,state,personalTitles=[],today,busy
    const next=padded(structuredClone(selected||{id:crypto.randomUUID(),date,regent:'',pianist:'',items:[]}));
    replace(next);
    if(add){edit(next);void flush()}
-   requestAnimationFrame(()=>{editor.current?.focus({preventScroll:true});if(window.innerWidth<1100)editor.current?.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+   requestAnimationFrame(()=>{editor.current?.focus({preventScroll:true});if(window.innerWidth<1100)editor.current?.scrollIntoView({block:'start',behavior:scrollBehavior()})});
    return true;
   }finally{navigating.current=false;setOpening(false)}
  }

@@ -11,7 +11,7 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'columns-'+engine.name()+Date.now()+'@example.test',password:'password-test-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
   async function api(path,data){const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json();}
-  const {id}=await api('choirs',{name:'Репертуар по месяцам'});
+  const {id}=await api('choirs',{collectiveType:'choir',name:'Репертуар по месяцам'});
   async function cmd(type,payload){const doc=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:doc.revision,type,payload});}
   const scheduleFrom=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'});
   await cmd('schedule',{from:scheduleFrom,weekday:4,time:'19:00'});

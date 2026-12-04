@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
+import {tr} from '../lib/i18n.mjs';
 import {initial,statistics} from '../lib/domain.mjs';
 import {applyTablePlan,importContext} from '../lib/table-import.mjs';
 import {createTableImports} from '../standalone/table-import-service.mjs';
@@ -20,6 +21,25 @@ test('All four categories added, existing settings/other sections intact and usa
  assert.deepEqual(r.state.share,s.share);assert.deepEqual(r.state.schedules,s.schedules);assert.equal(r.state.repertoire.meetings[0].items[0].conductedBy,'');assert.equal(r.state.singing.days[0].items[0].value,'1');assert.equal(statistics(r.state,'2025-01-01','2025-12-31').present,1);
  const repeated=apply(r.state,complete(),{receipts:new Set(r.receipts)});assert.equal(repeated.changed,false);assert.equal(repeated.skipped,4);assert.deepEqual(repeated.state,r.state);
  const otherFile=apply(r.state,complete());assert.equal(otherFile.changed,false);assert.equal(otherFile.skipped,4);
+});
+test('import context, generated headings and reports follow the group terminology; source labels are preserved',()=>{
+ for(const type of ['children','youth','other'])for(const language of ['ru','en','de']){
+  const state=initial('Название владельца',undefined,type);
+  const label=source=>tr(source,[],language,type);
+  const context=importContext(state,options.categories,language);
+  assert.equal(context.terminology.rehearsal,label('Спевка'));
+  const plan=complete();
+  const result=apply(state,plan,{language});
+  assert.equal(result.state.events[0].title,label('Спевка'));
+  assert.ok(result.report.includes(label('Состав хористов')));
+  plan.attendance[0].label='Спевка';
+  assert.equal(apply(state,plan,{language}).state.events[0].title,'Спевка');
+ }
+ for(const type of ['choir','orchestra']){
+  const state=initial('Архив',undefined,type);
+  assert.equal(importContext(state,options.categories).terminology,undefined);
+  assert.equal(apply(state,complete()).state.events[0].title,'Спевка');
+ }
 });
 test('Source receipts survive reupload under a new file id',()=>{const r=apply(initial('Тест'),complete());const f=structuredClone(files);f[0].id='file-67890';const p=complete();for(const k of options.categories)for(const row of p[k])row.source=row.source.replace('file-12345','file-67890');const next=apply(r.state,p,{files:f,receipts:new Set(r.receipts)});assert.equal(next.skipped,4);assert.equal(next.changed,false)});
 test('Unselected category and invented source never write, known rows import partially',()=>{const p=complete();p.repertoire.push({...repertoire(),source:'forged'});const r=apply(initial('Тест'),p,{categories:['repertoire']});assert.equal(r.counts.repertoire,1);assert.equal(r.questions.length,4);assert.equal(r.state.members.length,0);assert.equal(r.state.events.length,0)});

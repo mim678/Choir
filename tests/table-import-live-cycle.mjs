@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';import {writeFileSync} from 'node:fs';im
 const base='http://choir-import-preview-1762:18610';
 const login=await fetch(base+'/auth/login',{method:'POST',redirect:'manual',headers:{Origin:base},body:new URLSearchParams({email:`live-${Date.now()}@example.test`,password:'Synthetic-live-password',action:'register'})});assert.equal(login.status,303);const cookie=login.headers.get('set-cookie').split(';')[0];
 async function api(path,body,raw=false){const r=await fetch(base+path,{method:body?'POST':'GET',headers:{Origin:base,Cookie:cookie,'Content-Type':raw?'application/octet-stream':'application/json'},body:body?(raw?body:JSON.stringify(body)):undefined});const data=await r.json();if(!r.ok)throw Error(r.status+' '+JSON.stringify(data));return data}
-const {id:choirId}=await api('/api/choirs',{name:'Изолированный полный цикл Codex'});
+const {id:choirId}=await api('/api/choirs',{collectiveType:'choir',name:'Изолированный полный цикл Codex'});
 const tables={
  'Состав.csv':'Имя;Партия;В составе с;Статус;Состав\nАнна Примерова;Сопрано;2025-01-01;Активный;Основной\n',
  'Посещаемость спевок.csv':'Имя;2025-02-02\nАнна Примерова;+\nЛегенда;Плюс означает присутствовала. Спевка в 19:00.\n',

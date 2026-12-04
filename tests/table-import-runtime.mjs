@@ -5,7 +5,7 @@ async function signup(email){const r=await fetch(base+'/auth/login',{method:'POS
 const cookie=await signup(`owner-${suffix}@example.test`),other=await signup(`other-${suffix}@example.test`);
 async function request(path,body,{auth=cookie,origin=base,method=body?'POST':'GET',raw=false}={}){const r=await fetch(base+path,{method,headers:{Origin:origin,Cookie:auth,'Content-Type':raw?'application/octet-stream':'application/json'},body:body?(raw?body:JSON.stringify(body)):undefined});let data;try{data=await r.json()}catch{data={}}return {http:r.status,...data}}
 async function internal(action,data){const r=await fetch(base+'/internal/table-import/'+action,{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(data)});return {http:r.status,...await r.json()}}
-const choir=(await request('/api/choirs',{name:'Тестовый изолированный импорт'})).id;
+const choir=(await request('/api/choirs',{collectiveType:'choir',name:'Тестовый изолированный импорт'})).id;
 assert.equal((await request('/api/table-import?choir='+choir,null,{auth:other})).http,403);
 assert.equal((await request('/api/table-import/uploads?choir='+choir+'&name=bad.csv',Buffer.from('a,b'),{raw:true,origin:'https://wrong.test'})).http,403);
 assert.equal((await request('/api/table-import/uploads?choir='+choir+'&name=bad.exe',Buffer.from('a,b'),{raw:true})).http,400);

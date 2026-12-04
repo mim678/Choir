@@ -11,7 +11,7 @@ assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Disposable
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'quarter-'+browserType.name()+Date.now()+'@example.test',password:'password-test-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,data){const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'Проверка квартального репертуара'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Проверка квартального репертуара'});
  async function cmd(type,payload){const doc=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:doc.revision,type,payload})}
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'}),month=today.slice(0,7);
  const members=['Анна','Мария','Иван','Павел','Ольга','Петр'].map((name,i)=>({id:'m'+i,name,voice:['Сопрано','Альт','Тенор','Бас','Сопрано','Бас'][i],history:[{from:'2020-01-01',status:i===4?'paused':i===5?'left':'active',level:i===1?'trial':'main'}]}));

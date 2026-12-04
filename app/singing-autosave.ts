@@ -69,7 +69,7 @@ export function useSingingAutosave(command:Command,busy:boolean,onDirtyChange:(v
   const hidden=()=>{if(document.visibilityState==='hidden')void flushRef.current()};
   const warn=(e:BeforeUnloadEvent)=>{if(changed.current){void flushRef.current();e.preventDefault();e.returnValue=''}};
   window.addEventListener('online',online);window.addEventListener('beforeunload',warn);document.addEventListener('visibilitychange',hidden);
-  return()=>{window.removeEventListener('online',online);window.removeEventListener('beforeunload',warn);document.removeEventListener('visibilitychange',hidden)};
+  return()=>{window.removeEventListener('online',online);window.removeEventListener('beforeunload',warn);document.removeEventListener('visibilitychange',hidden);if(changed.current)context.current.onDirtyChange(false)};
  },[]);
  return {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit,flush,remove};
 }

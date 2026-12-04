@@ -1,0 +1,10 @@
+/* Used by the standalone sign-in, recovery and Telegram account forms. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes auth-enter {
+    from { opacity: .7; }
+    to { opacity: 1; }
+  }
+  main { animation: auth-enter 180ms ease-out; }
+  :is(button, .button) { transition: scale 140ms ease-out; }
+  :is(button, .button):active:not(:disabled) { scale: .98; }
+}

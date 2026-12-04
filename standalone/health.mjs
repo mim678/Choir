@@ -20,8 +20,8 @@ export function createHealth({db, root, polling, notifications, telegramConfigur
   backupStatus = () => true, now = Date.now}) {
   db.exec('CREATE TABLE IF NOT EXISTS health_probe(id INTEGER PRIMARY KEY CHECK(id=1), checked_at INTEGER NOT NULL)');
   let checked = -Infinity, storage = false, assets = false;
-  return () => {
-    if (now() - checked >= 20000) {
+  return ({fresh = false} = {}) => {
+    if (fresh || now() - checked >= 20000) {
       checked = now(); storage = false; assets = false;
       try {
         // Exercises the real DB, including writes and WAL, without touching user records.

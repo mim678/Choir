@@ -1,10 +1,10 @@
-import {tr,translated,uiLocale,voiceLabel,eventLabel} from '@/lib/i18n.mjs';
+import {tr,translated,uiLocale,voiceLabel,eventLabel,getCollectiveType} from '@/lib/i18n.mjs';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {ChevronLeft,ChevronRight,Plus} from 'lucide-react';
 
-import {useDesktopTransition} from './desktop-motion';
+import {scrollBehavior,useViewTransition} from './view-motion';
 import {RepertoireReports} from './repertoire-reports';
-import {calendarMeetings} from '@/lib/meeting-links.mjs';
+import {calendarMeetings,defaultEventTitle} from '@/lib/meeting-links.mjs';
 import {conductorNames} from '@/lib/repertoire-statistics.mjs';
 import {EventAddMenu} from './event-add-menu';
 import {SongTitleInput} from './song-title-input';
@@ -27,7 +27,7 @@ export function RepertoireCalendar({readOnly=false,manageEvents=true,today,state
  const repertoire=state.repertoire;
  const [view,setView]=useState('calendar'),[adding,setAdding]=useState<{kind:Meeting['kind'];date:string;error?:string}|null>(null);
  const [month,setMonth]=useState(today.slice(0,7)),[selected,setSelected]=useState('');
- const viewMotion=useDesktopTransition<HTMLDivElement>(view),calendarMotion=useDesktopTransition<HTMLDivElement>(view+month);
+ const viewMotion=useViewTransition<HTMLDivElement>(view),calendarMotion=useViewTransition<HTMLDivElement>(month);
  const [mobile,setMobile]=useState(false);
  useEffect(()=>{const query=window.matchMedia('(max-width: 760px)'),update=()=>setMobile(query.matches);update();query.addEventListener('change',update);return()=>query.removeEventListener('change',update)},[]);
  const {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit:editDraft,flush,remove:deleteMeeting}=useRepertoireAutosave(command,busy,onDirtyChange);
@@ -65,7 +65,7 @@ export function RepertoireCalendar({readOnly=false,manageEvents=true,today,state
   }
   setSelected(date);replace(m?{...structuredClone(m),items:m.items.map(i=>({...i,title:formatSongTitle(i.title)}))}:null);setRemove(false);
  }
- function scrollToEditor(){requestAnimationFrame(()=>editor.current?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}))}
+ function scrollToEditor(){requestAnimationFrame(()=>editor.current?.scrollIntoView({behavior:scrollBehavior(),block:'start'}))}
  function select(date:string){guard(()=>{open(meetings.find(m=>m.date===date)||null,date);scrollToEditor()})}
  function changeMonth(next:string){setPickerOpen(false);guard(()=>{setMonth(next);open(null,'')})}
  function move(delta:number){const d=new Date(month+'-15T12:00:00');d.setMonth(d.getMonth()+delta);changeMonth(d.toLocaleDateString('en-CA').slice(0,7))}
@@ -129,7 +129,7 @@ export function RepertoireCalendar({readOnly=false,manageEvents=true,today,state
    </form>}
   </section>}
   </>:<RepertoireReports readOnly={readOnly} state={state} today={today} view={view} titles={titles} busy={busy} error={error} command={command}/>}
-  {adding&&<div className="modal-backdrop"><section className="modal" role="dialog" aria-modal="true" aria-labelledby="repertoire-add-title"><h2 id="repertoire-add-title">{adding.kind==='service'?tr("Добавить собрание"):tr("Добавить спевку")}</h2><form onSubmit={async e=>{e.preventDefault();const values=new FormData(e.currentTarget),date=String(values.get('date')),time=String(values.get('time')),eventId=uid(),kind=adding.kind,next={...blank(date,kind),time};const ok=manageEvents?await command('event',{eventId,date,time,kind,title:kindName[kind]}):await command('repertoireSave',{meeting:next,beforeVersion:null});if(ok){setAdding(null);setMonth(date.slice(0,7));open(manageEvents?{...next,id:'event:'+eventId,eventId}:{...next,eventId:'repertoire:'+next.id,version:1},date);scrollToEditor()}else setAdding({...adding,error:tr("Не удалось добавить встречу. Проверьте соединение и повторите.")})}}>{adding.error&&<p role="alert" className="alert">{adding.error}</p>}<label className="field"><span>{tr("Дата")}</span><input name="date" type="date" required defaultValue={adding.date}/></label><label className="field"><span>{tr("Время")}</span><input name="time" type="time" required defaultValue={adding.kind==='service'?'10:00':'19:00'}/></label><div className="modal-actions"><button type="button" disabled={busy||readOnly} onClick={()=>setAdding(null)}>{tr("Назад")}</button><button className="primary" disabled={busy||readOnly}>{busy?tr("Сохраняем…"):tr("Добавить")}</button></div></form></section></div>}
+  {adding&&<div className="modal-backdrop"><section className="modal" role="dialog" aria-modal="true" aria-labelledby="repertoire-add-title"><h2 id="repertoire-add-title">{adding.kind==='service'?tr("Добавить собрание"):tr("Добавить спевку")}</h2><form onSubmit={async e=>{e.preventDefault();const values=new FormData(e.currentTarget),date=String(values.get('date')),time=String(values.get('time')),eventId=uid(),kind=adding.kind,next={...blank(date,kind),time};const type=getCollectiveType();const systemTitle=type==='choir'||type==='orchestra'?undefined:defaultEventTitle(kind);const ok=manageEvents?await command('event',{eventId,date,time,kind,title:kindName[kind],systemTitle}):await command('repertoireSave',{meeting:next,beforeVersion:null});if(ok){setAdding(null);setMonth(date.slice(0,7));open(manageEvents?{...next,id:'event:'+eventId,eventId}:{...next,eventId:'repertoire:'+next.id,version:1},date);scrollToEditor()}else setAdding({...adding,error:tr("Не удалось добавить встречу. Проверьте соединение и повторите.")})}}>{adding.error&&<p role="alert" className="alert">{adding.error}</p>}<label className="field"><span>{tr("Дата")}</span><input name="date" type="date" required defaultValue={adding.date}/></label><label className="field"><span>{tr("Время")}</span><input name="time" type="time" required defaultValue={adding.kind==='service'?'10:00':'19:00'}/></label><div className="modal-actions"><button type="button" disabled={busy||readOnly} onClick={()=>setAdding(null)}>{tr("Назад")}</button><button className="primary" disabled={busy||readOnly}>{busy?tr("Сохраняем…"):tr("Добавить")}</button></div></form></section></div>}
 
  </div>;
 }

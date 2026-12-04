@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
-import {tr,setLanguage,getLanguage,deviceLanguage,translated,messages,voiceLabel} from '../lib/i18n.mjs';
+import {tr,setLanguage,getLanguage,deviceLanguage,translated,messages,voiceLabel,withCollectiveType,canonicalVoice} from '../lib/i18n.mjs';
 import {initializeLanguages,accountLanguage,requestLanguage,saveLanguage,inLanguage} from '../standalone/languages.mjs';
 import fs from 'node:fs';
 import ts from 'typescript';
@@ -30,6 +30,30 @@ test('catalog entries have both languages and preserve every interpolation slot'
  const slots=s=>[...s.matchAll(/\{(\d+)\}/g)].map(m=>m[1]).sort();
  for(const [key,value]of Object.entries(messages))for(const lang of ['en','de']){assert.ok(value[lang],`${lang}: ${key}`);assert.deepEqual(slots(value[lang]),slots(key),`${lang}: ${key}`);}
 });
+test('group dictionaries keep all parameters and localize fixed text without changing subgroup names',()=>{
+ const groups={children:['children','Занятие','Lesson','Gruppenstunde'],youth:['youth','Молодёжное собрание','Youth meeting','Jugendtreffen'],other:['other-group','Встреча','Meeting','Treffen']};
+ const languageOrder=['ru','en','de'];
+ const slots=text=>[...text.matchAll(/\{(\d+)\}/g)].map(match=>match[1]).sort();
+ for(const [type,[file,...labels]] of Object.entries(groups)){
+  const entries=JSON.parse(fs.readFileSync('lib/locales/'+file+'.json','utf8'));
+  withCollectiveType(type,()=>{
+   for(const [i,language] of languageOrder.entries()){
+    assert.equal(tr('Спевка',[],language),labels[i]);
+    for(const [key,value] of Object.entries(entries)){
+     assert.ok(messages[key],key);
+     assert.ok(value[language]?.trim(),key);
+     assert.deepEqual(slots(value[language]),slots(key),key);
+     assert.equal(tr(key,[],language),value[language],key);
+    }
+    inLanguage(language,()=>{
+     assert.equal(canonicalVoice('Alto'),'Alto');
+     assert.equal(voiceLabel('Альт'),'Альт');
+    });
+   }
+  });
+ }
+});
+
 test('every explicit translation call and fixed UI configuration is covered',()=>{
  const files=['app','lib','standalone'].flatMap(dir=>fs.readdirSync(dir).filter(f=>/\.(tsx?|mjs)$/.test(f)).map(f=>dir+'/'+f));
  const missing=new Set();

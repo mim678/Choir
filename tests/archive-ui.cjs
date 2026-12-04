@@ -2,15 +2,24 @@ const {chromium,webkit}=require('playwright'),assert=require('node:assert/strict
 const base=process.env.BASE_URL||'http://127.0.0.1:18611',stage=process.env.STAGE||'preview',out='outputs/compact-pdf-1736';
 (async()=>{
  const {sample}=await import('./archive-fixture.mjs'),{permissionsAt,visibleState,commandAllowed}=await import('../lib/permissions.mjs'),{exportArchive}=await import('../lib/archive-data.mjs'),{applyCommand,statistics}=await import('../lib/domain.mjs'),{choirAnalytics}=await import('../lib/choir-analytics.mjs');
+ const {assistantDirectory}=await import('../lib/assistant-collectives.mjs');
  const results=[];
  for(const engine of [chromium,webkit]){const browser=await engine.launch({args:engine===chromium?['--no-sandbox']:[]});try{for(const width of [390,1440]){
   let state=sample(35,12),owner=true,access=permissionsAt('edit'),revision=1;const writes=[];state.editors=['helper'];state.editorPermissions={helper:permissionsAt('view')};state.editorLabels={helper:'Иван'};
   console.log('scenario',engine.name(),width);
   const context=await browser.newContext({viewport:{width,height:1000},serviceWorkers:'block',acceptDownloads:true,reducedMotion:'reduce'}),page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);await page.clock.setFixedTime(new Date('2026-01-05T12:00:00Z'));
+  await context.addInitScript(()=>Object.defineProperty(navigator,'onLine',{get:()=>true}));
   await context.route('**/api/**',async route=>{
    const req=route.request(),u=new URL(req.url()),path=u.pathname,actor=owner?'owner':'helper';
    const doc=()=>({id:'c',revision,owner,access,state:visibleState(state,access,owner),songTitles:[],singingTitles:[]});
+   if(path==='/api/choirs/c/assistants'){
+    if(!owner)return route.fulfill({status:403,json:{error:'Нет доступа'}});
+    if(req.method()==='POST'){const p=req.postDataJSON();state=applyCommand(state,{id:crypto.randomUUID(),type:'editorAccess',payload:{userId:p.userId,permissions:p.grants.c,label:p.label}},actor,true);revision++;}
+    return route.fulfill({json:{...assistantDirectory([{...state,id:'c',revision}],'c'),invite:state.invite?{token:state.invite,label:state.inviteLabel,grants:state.inviteCollectives}:null}});
+   }
    if(req.method()==='GET'){
+    if(path==='/api/support/status')return route.fulfill({json:{unread:0,enabled:false}});
+    if(path==='/api/table-import/notifications')return route.fulfill({json:{notifications:[]}});
     if(path==='/api/me')return route.fulfill({json:{id:actor}});
     if(path==='/api/choirs')return route.fulfill({json:{choirs:[{id:'c',name:state.name}]}});
     if(path==='/api/choirs/c')return route.fulfill({json:doc()});
@@ -25,6 +34,7 @@ const base=process.env.BASE_URL||'http://127.0.0.1:18611',stage=process.env.STAG
   const reload=async()=>{await page.goto(base);await page.locator('.sidebar').waitFor({state:'attached'});await page.getByRole('button',{name:'Закрыть уведомление об установке',exact:true}).click()};
   const nav=async name=>{if(width<761)await page.getByRole('button',{name:'Открыть меню',exact:true}).click();await page.locator('.sidebar').getByRole('button',{name,exact:true}).click()};
   await reload();await nav('Настройки');
+  await page.getByRole('button',{name:'Помощники',exact:true}).click();
   const helpers=page.locator('section').filter({has:page.getByRole('heading',{name:'Помощники дирижёра',exact:true})}).first();
   await helpers.getByText('Новое приглашение',{exact:true}).click();const invite=helpers.locator('details').filter({has:page.getByText('Новое приглашение',{exact:true})});
   await invite.getByLabel('Имя для списка помощников').fill('Мария');await invite.getByLabel('Доступ: Посещаемость',{exact:true}).selectOption('view');await invite.getByLabel('Доступ: Исполняемый репертуар',{exact:true}).selectOption('edit');await invite.getByLabel('Доступ: Общее пение',{exact:true}).selectOption('edit');await invite.getByLabel('Доступ: Состав',{exact:true}).selectOption('none');await invite.getByRole('button',{name:'Создать приглашение',exact:true}).click();await helpers.getByLabel('Ссылка приглашения').waitFor();assert.equal(state.invitePermissions.repertoire,'edit');assert.equal(state.invitePermissions.attendance,'view');

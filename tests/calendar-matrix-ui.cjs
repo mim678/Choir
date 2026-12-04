@@ -9,7 +9,7 @@ const base=process.env.BASE_URL||'http://localhost:18610';
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'calendar-'+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,body){const r=await context.request.fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{Origin:base},data:body});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'Календарь и просторная таблица'});
+ const {id}=await api('choirs',{collectiveType:'choir',name:'Календарь и просторная таблица'});
  async function cmd(type,payload){const d=await api('choirs/'+id);return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'}),month=today.slice(0,7);
  const previous=new Date(month+'-15T12:00:00Z');previous.setUTCMonth(previous.getUTCMonth()-1);const prev=previous.toISOString().slice(0,7);

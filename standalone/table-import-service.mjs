@@ -34,7 +34,13 @@ export function createTableImports({db,current,workerToken,send,origin,now=Date.
  id TEXT PRIMARY KEY,account_id TEXT NOT NULL,choir_id TEXT NOT NULL,job_id TEXT NOT NULL,round INTEGER NOT NULL,
  title TEXT NOT NULL,body TEXT NOT NULL,created_at INTEGER NOT NULL,read_at INTEGER,chat_id TEXT,sent_at INTEGER,attempts INTEGER NOT NULL DEFAULT 0,next_attempt_at INTEGER NOT NULL DEFAULT 0,
  UNIQUE(job_id,round));
- CREATE TABLE IF NOT EXISTS table_import_worker(id INTEGER PRIMARY KEY CHECK(id=1),heartbeat INTEGER NOT NULL);`);
+ CREATE TABLE IF NOT EXISTS table_import_worker(id INTEGER PRIMARY KEY CHECK(id=1),heartbeat INTEGER NOT NULL);
+ CREATE TRIGGER IF NOT EXISTS delete_collective_imports BEFORE DELETE ON choirs BEGIN
+  DELETE FROM table_import_uploads WHERE choir_id=OLD.id;
+  DELETE FROM table_import_notifications WHERE choir_id=OLD.id;
+  DELETE FROM table_import_receipts WHERE choir_id=OLD.id;
+  DELETE FROM table_import_jobs WHERE choir_id=OLD.id;
+ END;`);
  const transaction=fn=>{db.exec('BEGIN IMMEDIATE');try{const result=fn();db.exec('COMMIT');return result}catch(e){db.exec('ROLLBACK');throw e}};
  const owner=(user,choirId)=>{const row=db.prepare('SELECT * FROM choirs WHERE id=? AND owner=?').get(choirId,user);if(!row)fail('Импорт доступен только владельцу этого хора.',403);return row};
  const ownedJob=(user,jobId)=>{const row=db.prepare('SELECT * FROM table_import_jobs WHERE id=? AND account_id=?').get(jobId,user);if(!row)fail('Запрос не найден.',404);owner(user,row.choir_id);return row};
@@ -64,8 +70,8 @@ export function createTableImports({db,current,workerToken,send,origin,now=Date.
    const j=db.prepare("SELECT * FROM table_import_jobs WHERE status='queued' ORDER BY updated_at LIMIT 1").get();if(!j)return null;
    const choir=owner(j.account_id,j.choir_id),files=filesFor(j);if(!files.length||files.some(f=>!f.parsed))fail('Исходные файлы недоступны.');
    const lease=randomBytes(32).toString('hex');db.prepare("UPDATE table_import_jobs SET status='processing',lease=?,lease_until=?,started_at=?,attempts=attempts+1,updated_at=? WHERE id=?").run(lease,now()+180000,now(),now(),j.id);
-   const categories=JSON.parse(j.categories);
-   return {id:j.id,round:j.round,lease,language:languageFor(j.account_id),categories,messages:JSON.parse(j.messages),counts:JSON.parse(j.counts),files,context:importContext(JSON.parse(choir.state),categories)};
+   const categories=JSON.parse(j.categories),language=languageFor(j.account_id);
+   return {id:j.id,round:j.round,lease,language,categories,messages:JSON.parse(j.messages),counts:JSON.parse(j.counts),files,context:importContext(JSON.parse(choir.state),categories,language)};
   });
  }
  function active(payload){const j=db.prepare("SELECT * FROM table_import_jobs WHERE id=? AND status='processing' AND round=?").get(payload.id,payload.round);if(!j||!safeToken(payload.lease,j.lease)||j.lease_until<now())fail('Задание уже изменилось.',409);return j}
@@ -145,7 +151,7 @@ export function createTableImports({db,current,workerToken,send,origin,now=Date.
  async function flush(){if(delivering||!send)return;delivering=true;try{
   const rows=db.prepare('SELECT * FROM table_import_notifications WHERE sent_at IS NULL AND chat_id IS NOT NULL AND attempts<8 AND next_attempt_at<=? ORDER BY created_at LIMIT 10').all(now());
   for(const n of rows){
-   const currentChat=hasLinkTable()?db.prepare('SELECT chat_id FROM telegram_links WHERE account_id=?').get(n.account_id)?.chat_id:null;
+   const currentChat=hasLinkTable()?db.prepare('SELECT l.chat_id FROM telegram_links l JOIN table_import_notifications pending ON pending.account_id=l.account_id WHERE pending.id=?').get(n.id)?.chat_id:null;
    if(currentChat!==n.chat_id){db.prepare('UPDATE table_import_notifications SET chat_id=NULL WHERE id=?').run(n.id);continue;}
    try{const link=`${origin}/?tab=imports&choir=${encodeURIComponent(n.choir_id)}&import=${encodeURIComponent(n.job_id)}`;
     const message=await send('sendMessage',{chat_id:n.chat_id,text:`${n.title}\n\n${n.body.length>2700?n.body.slice(0,2700)+'\n\nПолный ответ и все вопросы — на странице импорта.':n.body}`,reply_markup:{inline_keyboard:[[{text:'Открыть импорт',url:link}]]},link_preview_options:{is_disabled:true}});if(!Number.isSafeInteger(message?.message_id))throw Error('No receipt');

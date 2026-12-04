@@ -1,4 +1,48 @@
 {
+  "Текст остался в форме. Сохранить черновик на устройстве не удалось.": {"en": "Your text is still in the form. The draft could not be saved on this device.", "de": "Der Text steht noch im Eingabefeld. Der Entwurf konnte auf diesem Gerät nicht gespeichert werden."},
+  "Сообщение отправлено. Удалить локальный черновик не удалось.": {"en": "Message sent. The local draft could not be removed.", "de": "Die Nachricht wurde gesendet. Der lokale Entwurf konnte nicht gelöscht werden."},
+  "Текст можно сохранить без интернета. Для отправки сообщения и вложений подключитесь к сети.": {"en": "You can save text offline. Connect to the internet to send your message and attachments.", "de": "Text lässt sich offline speichern. Zum Senden der Nachricht und der Anhänge wird eine Internetverbindung benötigt."},
+  "Данные изменились на другом устройстве. Проверьте очередь перед повторным вводом.": {"en": "The data changed on another device. Review the queue before entering this change again.", "de": "Die Daten wurden auf einem anderen Gerät geändert. Prüfen Sie die Warteschlange vor der erneuten Eingabe."},
+  "Не удалось сохранить копию коллектива на устройстве.": {"en": "The group could not be saved on this device.", "de": "Die Gruppe konnte nicht auf diesem Gerät gespeichert werden."},
+  "Изменения синхронизированы": {"en": "Changes synced", "de": "Änderungen synchronisiert"},
+  "Сначала разберите очередь этого коллектива.": {"en": "Review the pending changes for this group first.", "de": "Prüfen Sie zuerst die ausstehenden Änderungen dieser Gruppe."},
+  "Изменение сохранено на устройстве": {"en": "Change saved on this device", "de": "Änderung auf diesem Gerät gespeichert"},
+  "Для этого действия нужен интернет.": {"en": "This action requires an internet connection.", "de": "Für diese Aktion ist eine Internetverbindung erforderlich."},
+  "Хранилище устройства заполнено. Изменение не сохранено.": {"en": "Device storage is full. Your change was not saved.", "de": "Der Gerätespeicher ist voll. Ihre Änderung wurde nicht gespeichert."},
+  "Перед выходом синхронизируйте изменения или удалите их из очереди.": {"en": "Sync your changes or remove them from the queue before signing out.", "de": "Synchronisieren Sie vor der Abmeldung Ihre Änderungen oder entfernen Sie diese aus der Warteschlange."},
+  "Изменения отправляются по порядку. При конфликте скачайте очередь, проверьте данные и повторите нужную правку.": {"en": "Changes are sent in order. If a change conflicts, download the queue, check the data and re-enter the change you need.", "de": "Änderungen werden der Reihe nach gesendet. Laden Sie bei einem Konflikt die Warteschlange herunter, prüfen Sie die Daten und geben Sie die gewünschte Änderung erneut ein."},
+  "Изменение": {"en": "Change", "de": "Änderung"},
+  "Добавить мероприятие": {"en": "Add event", "de": "Termin hinzufügen"},
+  "Статус мероприятия": {"en": "Event status", "de": "Terminstatus"},
+  "День рождения": {"en": "Birthday", "de": "Geburtstag"},
+  "Телефон": {"en": "Phone", "de": "Telefon"},
+  "Позвонить": {"en": "Call", "de": "Anrufen"},
+  "Введите номер с кодом страны.": {"en": "Enter the number with its country code.", "de": "Geben Sie die Nummer mit Ländervorwahl ein."},
+  "Карточка изменилась. Откройте её заново.": {"en": "The member details have changed. Reopen the card.", "de": "Die Mitgliedsdaten haben sich geändert. Öffnen Sie die Karte erneut."},
+  "Такой участник уже добавлен в состав": {
+    "en": "This member is already on the roster",
+    "de": "Dieses Mitglied ist bereits in der Besetzung"
+  },
+  "Для удаления участника с отметками нужно право редактирования посещаемости.": {
+    "en": "You need permission to edit attendance to delete a member with attendance records.",
+    "de": "Zum Löschen eines Mitglieds mit Anwesenheitseinträgen benötigen Sie Bearbeitungsrechte für die Anwesenheit."
+  },
+  "Карточка или отметки изменились. Откройте карточку заново.": {
+    "en": "The member details or attendance records have changed. Reopen the member card.",
+    "de": "Die Mitgliedsdaten oder Anwesenheitseinträge haben sich geändert. Öffnen Sie die Mitgliedskarte erneut."
+  },
+  "Удалить участника «{0}»? Его история участия и отметки посещаемости будут удалены безвозвратно.": {
+    "en": "Delete “{0}”? Their membership history and attendance records will be permanently deleted.",
+    "de": "„{0}“ löschen? Der Mitgliedschaftsverlauf und die Anwesenheitseinträge werden endgültig gelöscht."
+  },
+  "Удалить участника": {
+    "en": "Delete member",
+    "de": "Mitglied löschen"
+  },
+  "Участник удалён": {
+    "en": "Member deleted",
+    "de": "Mitglied gelöscht"
+  },
   "Язык приложения": {
     "en": "App language",
     "de": "Sprache der App"
@@ -62,5 +106,101 @@
   "На главную": {
     "en": "Home",
     "de": "Zur Startseite"
+  },
+  "Тип коллектива": {
+    "en": "Ensemble type",
+    "de": "Art des Ensembles"
+  },
+  "Хор": {
+    "en": "Choir",
+    "de": "Chor"
+  },
+  "Оркестр": {
+    "en": "Orchestra",
+    "de": "Orchester"
+  },
+  "Название коллектива": {
+    "en": "Ensemble name",
+    "de": "Name des Ensembles"
+  },
+  "Например, Молодёжный оркестр": {
+    "en": "For example, Youth Orchestra",
+    "de": "Zum Beispiel Jugendorchester"
+  },
+  "Выберите тип коллектива": {
+    "en": "Choose an ensemble type",
+    "de": "Wählen Sie eine Art des Ensembles"
+  },
+  "По разделам": {
+    "en": "By section",
+    "de": "Nach Bereich"
+  },
+  "Выберите доступ к каждому коллективу. Режим «По разделам» позволяет отдельно настроить посещаемость, состав, репертуар, общее пение и статистику.": {
+    "en": "Choose access for each ensemble. Select “By section” to set separate permissions for attendance, members, repertoire, group singing and statistics.",
+    "de": "Wählen Sie den Zugriff für jedes Ensemble. Mit „Nach Bereich“ können Sie Anwesenheit, Mitglieder, Repertoire, Gemeindegesang und Statistik einzeln einstellen."
+  },
+  "Убрать доступ везде": {
+    "en": "Remove access everywhere",
+    "de": "Zugriff überall entziehen"
+  },
+  "Убрать доступ помощника ко всем вашим коллективам?": {
+    "en": "Remove this assistant’s access to all your ensembles?",
+    "de": "Diesem Assistenten den Zugriff auf alle Ihre Ensembles entziehen?"
+  },
+  "Доступ помощника закрыт": {
+    "en": "Assistant access removed",
+    "de": "Zugriff des Assistenten entzogen"
+  },
+  "Обновить настройки": {
+    "en": "Reload settings",
+    "de": "Einstellungen neu laden"
+  },
+  "Проверьте коллективы и права разделов": {
+    "en": "Check the ensembles and section permissions",
+    "de": "Prüfen Sie die Ensembles und Bereichsberechtigungen"
+  },
+  "Права изменились. Обновите настройки и повторите.": {
+    "en": "Permissions changed. Reload the settings and try again.",
+    "de": "Die Berechtigungen haben sich geändert. Laden Sie die Einstellungen neu und versuchen Sie es erneut."
+  },
+  "Проверьте параметры помощника": {
+    "en": "Check the assistant settings",
+    "de": "Prüfen Sie die Einstellungen des Assistenten"
+  },
+  "Нет доступа к настройкам": {
+    "en": "You do not have access to these settings",
+    "de": "Sie haben keinen Zugriff auf diese Einstellungen"
+  },
+  "Выберите хотя бы один коллектив": {
+    "en": "Select at least one ensemble",
+    "de": "Wählen Sie mindestens ein Ensemble aus"
+  },
+  "Все разделы": {
+    "en": "All sections",
+    "de": "Alle Bereiche"
+  },
+  "Помощники": {
+    "en": "Assistants",
+    "de": "Assistenten"
+  },
+  "Здесь появятся помощники, которые приняли приглашение.": {
+    "en": "Assistants who accept an invitation will appear here.",
+    "de": "Hier erscheinen Assistenten, die eine Einladung angenommen haben."
+  },
+  "Ожидают принятия": {
+    "en": "Pending invitations",
+    "de": "Offene Einladungen"
+  },
+  "Приглашение отключено": {
+    "en": "Invitation revoked",
+    "de": "Einladung widerrufen"
+  },
+  "Доступ к коллективу": {
+    "en": "Ensemble access",
+    "de": "Zugriff auf das Ensemble"
+  },
+  "Доступ закрыт. При включении восстановятся указанные ниже права.": {
+    "en": "Access is off. Turning it on restores the permissions shown below.",
+    "de": "Der Zugriff ist deaktiviert. Beim Aktivieren werden die unten angezeigten Rechte wiederhergestellt."
   }
 }

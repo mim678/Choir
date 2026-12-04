@@ -13,8 +13,8 @@ const base=process.env.BASE_URL||'http://choir-dictionary-test:18610';
   for(const [context,name]of [[alice,'alice'],[bob,'bob']]){
    const r=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:`dictionary-${browserType.name()}-${name}-${Date.now()}@example.test`,password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(r.status(),303);
   }
-  const first=(await api(alice,'choirs',{name:'Первый хор'})).id,second=(await api(alice,'choirs',{name:'Другой хор'})).id;
-  const other=(await api(bob,'choirs',{name:'Чужой хор'})).id;
+  const first=(await api(alice,'choirs',{collectiveType:'choir',name:'Первый хор'})).id,second=(await api(alice,'choirs',{collectiveType:'choir',name:'Другой хор'})).id;
+  const other=(await api(bob,'choirs',{collectiveType:'choir',name:'Чужой хор'})).id;
   const pa=await alice.newPage(),pb=await bob.newPage();
   for(const page of [pa,pb]){page.setDefaultTimeout(15000);page.on('pageerror',e=>errors.push(e.message));}
   async function nav(page){if(page.viewportSize().width<=760&&!await page.locator('.sidebar').evaluate(e=>e.classList.contains('open')))await page.getByRole('button',{name:'Открыть меню'}).click();await page.getByRole('button',{name:'Исполняемый репертуар',exact:true}).click();await page.getByRole('region',{name:'Календарь исполняемого репертуара'}).waitFor();}
@@ -36,7 +36,7 @@ const base=process.env.BASE_URL||'http://choir-dictionary-test:18610';
   await input.fill('Личная песня Алисы');await save(pa);
   await input.fill('Другое название Алисы');await save(pa);
   await pa.getByRole('button',{name:'Удалить встречу',exact:true}).click();await pa.getByRole('button',{name:'Подтвердить удаление',exact:true}).click();await pa.getByRole('combobox',{name:'Произведение 1',exact:true}).waitFor({state:'detached'});assert.equal((await api(alice,'choirs/'+first)).state.repertoire.meetings.length,0);
-  await pa.reload();await pa.locator('.calendar-toolbar').waitFor();await pa.locator('#choir').selectOption(second);await nav(pa);input=await openBlank(pa);await input.fill('Личная');await pa.getByRole('option',{name:'Личная песня Алисы',exact:true}).waitFor();
+  await pa.reload();await pa.locator('.calendar-toolbar').waitFor();await pa.locator('.choir-list').getByRole('button',{name:'Другой хор',exact:true}).click();await nav(pa);input=await openBlank(pa);await input.fill('Личная');await pa.getByRole('option',{name:'Личная песня Алисы',exact:true}).waitFor();
   // Pointer selection must work on a phone as well as keyboard selection.
   await input.fill('Отче наш');assert.equal(await pa.locator('.song-title-options [role=option]').count(),6);await pa.getByRole('option',{name:'Отче наш (Г. Давидовский) (т.2 №40)',exact:true}).tap();assert.equal(await input.inputValue(),'Отче наш (Г. Давидовский) (т.2 №40)');
   await input.fill('О, дивный день');assert.equal(await pa.locator('.song-title-options [role=option]').count(),3);await input.press('Escape');

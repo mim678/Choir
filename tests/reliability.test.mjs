@@ -8,6 +8,8 @@ import {createProgress, createHealth} from '../standalone/health.mjs';
 import {makeBackup} from '../standalone/backups.mjs';
 import {recoveryDecision} from '../standalone/watchdog.mjs';
 import {pollTelegram} from '../standalone/telegram-polling.mjs';
+import {handleMonitorUpdate as routeObserver} from '../standalone/telegram-monitor.mjs';
+const handleMonitorUpdate = (update, health, send) => routeObserver(update, health, send, 700001);
 
 function fixture(t) {
   const root = mkdtempSync(path.join(tmpdir(), 'choir-health-'));
@@ -109,4 +111,45 @@ test('Observer rate limits survive serialization and reject foreign containers /
   assert.equal(recoveryDecision({...failed, Config: {Labels: {}}}, state, now), 'identity-mismatch');
   assert.equal(recoveryDecision(container({Paused: true}), state), 'wait');
   assert.equal(recoveryDecision(container({Restarting: true}), state), 'wait');
+});
+
+test('Telegram observer checks fresh readiness and echoes the exact nonce', async t => {
+  const f = fixture(t);
+  const from = {id: 700001, is_bot: true};
+  const incoming = nonce => ({message: {from, chat: {id: from.id, type: 'private'}, text: '/health ' + nonce}});
+  const replies = [];
+  const send = async (method, body) => {
+    assert.equal(method, 'sendMessage'); assert.equal(body.chat_id, from.id); replies.push(body.text);
+  };
+  f.polling.mark(true);
+  for (const nonce of ['-_ZA09', 'X'.repeat(64), 'a6b3d029e3c1072b']) {
+    assert.equal(await handleMonitorUpdate(incoming(nonce), f.health, send), true);
+    assert.equal(replies.pop(), 'HEALTH_OK ' + nonce);
+  }
+  f.db.exec('PRAGMA query_only=ON');
+  await handleMonitorUpdate(incoming('brokenDB'), f.health, send);
+  assert.equal(replies.pop(), 'HEALTH_ERROR brokenDB');
+  f.db.exec('PRAGMA query_only=OFF');
+  f.polling.stop();
+  await handleMonitorUpdate(incoming('pollingDown'), f.health, send);
+  assert.equal(replies.pop(), 'HEALTH_ERROR pollingDown');
+  await handleMonitorUpdate(incoming('dbClosed'), () => { throw Error('closed'); }, send);
+  assert.equal(replies.pop(), 'HEALTH_ERROR dbClosed');
+  assert.equal(f.db.prepare('SELECT count(*) AS n FROM accounts').get().n, 1);
+});
+
+test('Observer traffic, foreign probes and bot callbacks are isolated from normal handlers', async () => {
+  const id = 700001;
+  const observer = {id, is_bot: true}, human = {id: 42, is_bot: false};
+  const msg = (text, from = observer, chat = {id: from.id, type: 'private'}) => ({message: {text, from, chat}});
+  let checks = 0, sends = 0;
+  const route = update => handleMonitorUpdate(update, () => {checks++; return {ok: true};}, () => {sends++;});
+  for (const update of [
+    ...['/health', '/health abc12', '/health ' + 'X'.repeat(65), '/health абвгде', '/health abcDEF\n', '/health  abcDEF', '/health abcDEF x', '/start', 'HEALTH_OK abcDEF', 'HEALTH_ERROR abcDEF'].map(text => msg(text)),
+    msg('/health abcDEF', human), msg('/health abcDEF', {id, is_bot: false}), msg('/start', {id: 10, is_bot: true}),
+    msg('/health abcDEF', {id: 10, is_bot: true}), msg('/health abcDEF', observer, {id: 10, type: 'private'}),
+    msg('/health abcDEF', observer, {id: -123, type: 'group'}), {callback_query: {from: observer, data: 'admin'}},
+  ]) assert.equal(await route(update), true);
+  assert.equal(checks, 0); assert.equal(sends, 0);
+  assert.equal(await route(msg('/start', human)), false);
 });

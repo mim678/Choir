@@ -1,0 +1,2107 @@
+{
+  "Исполняемый репертуар": {
+    "ru": "Участия",
+    "en": "Participation",
+    "de": "Beteiligungen"
+  },
+  "A4 · вертикально · расписание и права": {
+    "ru": "A4 · вертикально · расписание и права",
+    "en": "A4 · portrait · schedule and permissions",
+    "de": "A4 · Hochformat · Terminplan und Berechtigungen"
+  },
+  "JSON сохраняет исходные данные, включая технические связи и удалённые встречи. PDF предназначен для чтения и печати. Храните оба формата. Импорт в пустой хор переносит состав, отметки, репертуар и общее пение; настройки и права проверяйте отдельно.": {
+    "ru": "JSON сохраняет исходные данные, включая технические связи и удалённые встречи. PDF предназначен для чтения и печати. Храните оба формата. Импорт в пустой коллектив переносит состав, отметки, журнал участий и общее пение; настройки и права проверяйте отдельно.",
+    "en": "JSON preserves the original data, including technical links and deleted events. PDF is for reading and printing. Keep both formats. Importing into an empty group transfers members, attendance records, activity log and congregational singing; check settings and permissions separately.",
+    "de": "JSON bewahrt die Originaldaten einschließlich technischer Verknüpfungen und gelöschter Termine. PDF ist zum Lesen und Drucken gedacht. Bewahren Sie beide Formate auf. Beim Import in ein leeres Team werden Mitglieder, Anwesenheitseinträge, Programm und Gemeindegesang übernommen; prüfen Sie Einstellungen und Berechtigungen gesondert."
+  },
+  "Убрать доступ этого помощника к хору?": {
+    "ru": "Убрать доступ этого помощника к коллективу?",
+    "en": "Remove this assistant's access to the group?",
+    "de": "Diesem Assistenten den Zugriff auf das Team entziehen?"
+  },
+  "Помощники дирижёра": {
+    "ru": "Помощники руководителя",
+    "en": "Leader's assistants",
+    "de": "Assistenten des Gruppenleiters"
+  },
+  "Имя или партия": {
+    "ru": "Имя или подгруппа",
+    "en": "Name or subgroup",
+    "de": "Name oder Untergruppe"
+  },
+  "Все даты выбранного периода. Процент участника — за весь период. Итоги включают весь хор и не меняются при поиске имени.": {
+    "ru": "Все даты выбранного периода. Процент участника — за весь период. Итоги включают весь коллектив и не меняются при поиске имени.",
+    "en": "All dates in the selected period. Each member's percentage covers the entire period. Totals include the whole group and do not change when you search for a name.",
+    "de": "Alle Termine des ausgewählten Zeitraums. Die Quote eines Mitglieds bezieht sich auf den gesamten Zeitraum. Die Gesamtwerte umfassen das ganze Team und ändern sich bei der Namenssuche nicht."
+  },
+  "Выбыл": {
+    "ru": "Выбыл",
+    "en": "Left the group",
+    "de": "Ausgeschieden"
+  },
+  "Служение": {
+    "ru": "Мероприятие",
+    "en": "Event",
+    "de": "Termin"
+  },
+  "Жизнь вашего хора": {
+    "ru": "Жизнь вашего коллектива",
+    "en": "Your group's life",
+    "de": "Das Leben Ihres Teams"
+  },
+  "Статистика хора": {
+    "ru": "Статистика коллектива",
+    "en": "Group statistics",
+    "de": "Teamstatistik"
+  },
+  "Меньше таблиц. Больше музыки.": {
+    "ru": "Вся группа в одном месте",
+    "en": "Your group in one place",
+    "de": "Die ganze Gruppe im Überblick"
+  },
+  "У каждого дирижёра — свой отдельный кабинет.": {
+    "ru": "У каждого руководителя — свой отдельный кабинет.",
+    "en": "Every leader has their own private workspace.",
+    "de": "Jeder Gruppenleiter hat seinen eigenen geschützten Arbeitsbereich."
+  },
+  "Выберите хор": {
+    "ru": "Выберите коллектив",
+    "en": "Choose a group",
+    "de": "Team auswählen"
+  },
+  "Для тех, кто собирает голоса вместе.": {
+    "ru": "Для тех, кто собирает людей вместе.",
+    "en": "For people who bring others together.",
+    "de": "Für alle, die Menschen zusammenbringen."
+  },
+  "Кабинет дирижёра": {
+    "ru": "Кабинет руководителя",
+    "en": "Leader's workspace",
+    "de": "Arbeitsbereich des Gruppenleiters"
+  },
+  "Соберём ваш хор": {
+    "ru": "Соберём ваш коллектив",
+    "en": "Let's bring your group together",
+    "de": "Stellen Sie Ihr Team zusammen"
+  },
+  "Встречаемся, чтобы звучать вместе": {
+    "ru": "Календарь группы",
+    "en": "Group calendar",
+    "de": "Gruppenkalender"
+  },
+  "Выберите день недели в расписании или добавьте разовую встречу.": {
+    "ru": "Выберите день недели в расписании или добавьте разовую встречу.",
+    "en": "Choose a weekday in the schedule or add a one-off event.",
+    "de": "Wählen Sie einen Wochentag im Terminplan oder fügen Sie einen Einzeltermin hinzu."
+  },
+  "Завершить спевку": {
+    "ru": "Завершить встречу",
+    "en": "Finish meeting",
+    "de": "Treffen abschließen"
+  },
+  "Действия со спевкой": {
+    "ru": "Действия с встречей",
+    "en": "Meeting actions",
+    "de": "Aktionen für das Treffen"
+  },
+  "В этой партии нет участников": {
+    "ru": "В этой подгруппе нет участников",
+    "en": "No members in this subgroup",
+    "de": "Keine Mitglieder in dieser Untergruppe"
+  },
+  "Выберите другую партию.": {
+    "ru": "Выберите другую подгруппу.",
+    "en": "Choose another subgroup.",
+    "de": "Wählen Sie eine andere Untergruppe."
+  },
+  "Участники, партии и история участия.": {
+    "ru": "Участники, подгруппы и история участия.",
+    "en": "Members, subgroups and membership history.",
+    "de": "Mitglieder, Untergruppen und Mitgliedschaftsverlauf."
+  },
+  "· Все партии": {
+    "ru": "· Все подгруппы",
+    "en": "· All subgroups",
+    "de": "· Alle Untergruppen"
+  },
+  "Знакомство с коллективом": {
+    "ru": "Знакомство с коллективом",
+    "en": "Meet your group",
+    "de": "Lernen Sie Ihr Team kennen"
+  },
+  "Добавьте первого участника. Партию можно указать сейчас или позже.": {
+    "ru": "Добавьте первого участника. Подгруппу можно указать сейчас или позже.",
+    "en": "Add your first member. You can assign a subgroup now or later.",
+    "de": "Fügen Sie das erste Mitglied hinzu. Eine Untergruppe können Sie jetzt oder später zuweisen."
+  },
+  "Самое необходимое для работы дирижёра.": {
+    "ru": "Самое необходимое для работы руководителя.",
+    "en": "The essentials for a leader's work.",
+    "de": "Das Wichtigste für die Arbeit des Gruppenleiters."
+  },
+  "Выберите один или два дня недели — все спевки появятся в календаре автоматически.": {
+    "ru": "Выберите один или два дня недели — все встречи появятся в календаре автоматически.",
+    "en": "Choose one or two weekdays — all meetings will appear in the calendar automatically.",
+    "de": "Wählen Sie einen oder zwei Wochentage — alle Treffen erscheinen automatisch im Kalender."
+  },
+  "Откройте нужный хор с интернетом заранее. Без сети доступны отметки; очередь отправится при возвращении связи.": {
+    "ru": "Откройте нужный коллектив с интернетом заранее. Без сети доступны отметки; очередь отправится при возвращении связи.",
+    "en": "Open the group you need while online in advance. You can record attendance offline; queued changes will be sent when the connection returns.",
+    "de": "Öffnen Sie das benötigte Team vorab mit Internetverbindung. Offline können Sie Anwesenheit erfassen; die Warteschlange wird bei erneuter Verbindung übertragen."
+  },
+  "Собрание": {
+    "ru": "Мероприятие",
+    "en": "Event",
+    "de": "Termin"
+  },
+  "Отменить спевку": {
+    "ru": "Отменить встречу",
+    "en": "Cancel meeting",
+    "de": "Treffen absagen"
+  },
+  "Название хора": {
+    "ru": "Название коллектива",
+    "en": "Group name",
+    "de": "Gruppenname"
+  },
+  "Второй день спевки": {
+    "ru": "Второй день в неделю",
+    "en": "Second weekday",
+    "de": "Zweiter Wochentag"
+  },
+  "Например, сопрано": {
+    "ru": "Например, волонтёры",
+    "en": "For example, volunteers",
+    "de": "Zum Beispiel Ehrenamtliche"
+  },
+  "Основной состав": {
+    "ru": "Основной состав",
+    "en": "Regular membership",
+    "de": "Feste Mitgliedschaft"
+  },
+  "Связанный репертуар этой встречи тоже будет удалён и исключён из статистики исполнений.": {
+    "ru": "Записи об участии в этой встрече тоже будут удалены из календаря и статистики.",
+    "en": "Activity records for this event will also be removed from the calendar and statistics.",
+    "de": "Die Beteiligungen an diesem Termin werden auch aus dem Kalender und der Statistik entfernt."
+  },
+  "Например, праздничное служение вместо спевки": {
+    "ru": "Например, праздничное мероприятие вместо встречи",
+    "en": "For example, a special event instead of a meeting",
+    "de": "Zum Beispiel ein Sondertermin statt eines Treffens"
+  },
+  "Самые исполняемые": {
+    "ru": "Самые частые",
+    "en": "Most frequent",
+    "de": "Am häufigsten"
+  },
+  "{0} исполнений из максимума {1} за {2} ({3}%)": {
+    "ru": "{0} записей из максимума {1} за {2} ({3}%)",
+    "en": "{0} entries out of a maximum of {1} for {2} ({3}%)",
+    "de": "{0} Einträge bei einem Höchstwert von {1} für {2} ({3} %)"
+  },
+  "Дирижёры": {
+    "ru": "Руководители",
+    "en": "Leaders",
+    "de": "Gruppenleiter"
+  },
+  "Дирижёр:": {
+    "ru": "Руководитель:",
+    "en": "Leader:",
+    "de": "Gruppenleiter:"
+  },
+  "Удалить дирижёра": {
+    "ru": "Удалить руководителя",
+    "en": "Delete leader",
+    "de": "Gruppenleiter entfernen"
+  },
+  "Новое имя дирижёра": {
+    "ru": "Новое имя руководителя",
+    "en": "New name for the leader",
+    "de": "Neuer Name für den Gruppenleiter"
+  },
+  "из списка выбора? Прошлые исполнения и статистика сохранятся.": {
+    "ru": "из списка выбора? Предыдущие записи об участии сохранятся в журнале и статистике.",
+    "en": "from the list? Previous activities will stay in the log and statistics.",
+    "de": "aus der Liste entfernen? Bisherige Beteiligungen bleiben im Kalender und in der Statistik erhalten."
+  },
+  "Дирижёр удалён из списка": {
+    "ru": "Руководитель удалён из списка",
+    "en": "Leader removed from the list",
+    "de": "Gruppenleiter aus der Liste entfernt"
+  },
+  "Дирижёр добавлен": {
+    "ru": "Руководитель добавлен",
+    "en": "Leader added",
+    "de": "Gruppenleiter hinzugefügt"
+  },
+  "Добавить дирижёра": {
+    "ru": "Добавить руководителя",
+    "en": "Add leader",
+    "de": "Gruppenleiter hinzufügen"
+  },
+  "Спевки, состав хора и посещаемость. Просто и по делу.": {
+    "ru": "Встречи, состав коллектива и посещаемость. Просто и по делу.",
+    "en": "Meetings, members and attendance. Simple and practical.",
+    "de": "Treffen, Mitglieder und Anwesenheit. Einfach und übersichtlich."
+  },
+  "Месячный календарь спевок": {
+    "ru": "Месячный календарь встреч",
+    "en": "Monthly meeting calendar",
+    "de": "Monatskalender der Treffen"
+  },
+  "Нажмите на дату, чтобы добавить спевку. На встречу — чтобы отметить посещаемость.": {
+    "ru": "Нажмите на дату, чтобы добавить встречу. На встречу — чтобы отметить посещаемость.",
+    "en": "Tap a date to add a meeting. Tap an event to record attendance.",
+    "de": "Tippen Sie auf ein Datum, um ein Treffen hinzuzufügen. Tippen Sie auf einen Termin, um die Anwesenheit zu erfassen."
+  },
+  "Статистика репертуара": {
+    "ru": "Статистика участий",
+    "en": "Participation statistics",
+    "de": "Beteiligungsstatistik"
+  },
+  "Можно добавлять и редактировать репертуар. Удаление записи репертуара сохраняет посещаемость и её отметки.": {
+    "ru": "Можно добавлять и изменять записи об участии. При их удалении встреча и отметки посещаемости сохраняются.",
+    "en": "You can add and edit activity records. Deleting a record keeps the event and its attendance marks.",
+    "de": "Sie können Beteiligungen hinzufügen und bearbeiten. Wenn Sie einen Eintrag entfernen, bleiben der Termin und die Anwesenheitseinträge erhalten."
+  },
+  "Добавить собрание": {
+    "ru": "Добавить мероприятие",
+    "en": "Add event",
+    "de": "Termin hinzufügen"
+  },
+  "Репертуар на дату": {
+    "ru": "Участия на выбранную дату",
+    "en": "Activities on this date",
+    "de": "Beiträge an diesem Tag"
+  },
+  "произв.": {
+    "ru": "зап.",
+    "en": "entries",
+    "de": "Einträge"
+  },
+  "Выберите встречу, чтобы посмотреть или изменить произведения.": {
+    "ru": "Выберите встречу, чтобы посмотреть или изменить участия.",
+    "en": "Choose an event to view or edit its activities.",
+    "de": "Wählen Sie einen Termin, um die Beiträge anzusehen oder zu ändern."
+  },
+  "Произведение": {
+    "ru": "Участие",
+    "en": "Activity",
+    "de": "Beitrag"
+  },
+  "Произведения пока не добавлены.": {
+    "ru": "Участия пока не добавлены.",
+    "en": "No activities added yet.",
+    "de": "Noch keine Beiträge hinzugefügt."
+  },
+  "Удалить встречу и её репертуар на": {
+    "ru": "Удалить встречу и записи об участии за",
+    "en": "Delete the event and its activities for",
+    "de": "Termin und Beteiligungen löschen für den"
+  },
+  "Удалить только запись репертуара на": {
+    "ru": "Удалить только записи об участии за",
+    "en": "Delete only the activity records for",
+    "de": "Nur die Beteiligungen löschen für den"
+  },
+  "Давно не пели": {
+    "ru": "Давно не участвовали",
+    "en": "Not recorded recently",
+    "de": "Länger nicht erfasst"
+  },
+  "Здесь собраны произведения из календаря спевок и собраний этого коллектива. Нажмите на название, чтобы исправить его во всём календаре или объединить с другим произведением.": {
+    "ru": "Здесь собраны все названия из календаря группы. Выберите название, чтобы исправить его во всех встречах или объединить две записи.",
+    "en": "This list contains all activities in the group calendar. Choose a title to change it across all events or merge two entries.",
+    "de": "Hier stehen alle Beiträge aus dem Gruppenkalender. Wählen Sie einen Titel, um ihn in allen Terminen zu korrigieren oder zwei Einträge zusammenzuführen."
+  },
+  "Название песни": {
+    "ru": "Название участия",
+    "en": "Activity title",
+    "de": "Titel des Beitrags"
+  },
+  "Собрания": {
+    "ru": "Мероприятия",
+    "en": "Events",
+    "de": "Termine"
+  },
+  "Счётчики — за всю историю. Исполнение — запись на собрании; спевки считаются отдельно.": {
+    "ru": "Участия подсчитываются за всё время. Каждая запись на мероприятии учитывается один раз. Для встреч ведётся отдельный счёт.",
+    "en": "Each activity at an event counts once across the full history. Meetings are counted separately.",
+    "de": "Jeder Beitrag bei einer Veranstaltung zählt einmal. Treffen werden getrennt gezählt."
+  },
+  "Популярные произведения": {
+    "ru": "Частые участия",
+    "en": "Frequent activities",
+    "de": "Häufige Beiträge"
+  },
+  "Давно не исполнялись": {
+    "ru": "Давно без участия",
+    "en": "Not recorded recently",
+    "de": "Länger nicht erfasst"
+  },
+  "Собраний": {
+    "ru": "Мероприятий",
+    "en": "Events",
+    "de": "Termine"
+  },
+  "Произведения за {0} год": {
+    "ru": "Участия за {0} год",
+    "en": "Activities in {0}",
+    "de": "Beiträge im Jahr {0}"
+  },
+  "Не пели больше полугода": {
+    "ru": "Без участия более полугода",
+    "en": "Not recorded for over six months",
+    "de": "Seit über sechs Monaten nicht erfasst"
+  },
+  "По внесённым произведениям до": {
+    "ru": "По внесённым участиям до",
+    "en": "Based on activities recorded up to",
+    "de": "Auf Grundlage der eingetragenen Beiträge bis"
+  },
+  "Сначала произведения с наибольшим числом исполнений на собраниях. Спевки считаются отдельно.": {
+    "ru": "Сначала показаны названия, которые чаще всего встречаются на мероприятиях. Для встреч ведётся отдельный счёт.",
+    "en": "Activities recorded most often at events are shown first. Meetings are counted separately.",
+    "de": "Beiträge, die bei Veranstaltungen am häufigsten erfasst wurden, stehen oben. Treffen werden getrennt gezählt."
+  },
+  "Найти дирижёра": {
+    "ru": "Найти руководителя",
+    "en": "Find a leader",
+    "de": "Gruppenleiter suchen"
+  },
+  "Исполняли": {
+    "ru": "Участвовали",
+    "en": "Took part",
+    "de": "Beteiligt"
+  },
+  "На спевке": {
+    "ru": "На встрече",
+    "en": "At a meeting",
+    "de": "Beim Treffen"
+  },
+  "Таких произведений нет.": {
+    "ru": "Таких участий нет.",
+    "en": "No matching activities.",
+    "de": "Keine passenden Beiträge."
+  },
+  "Новое название произведения": {
+    "ru": "Новое название участия",
+    "en": "New activity title",
+    "de": "Neuer Titel des Beitrags"
+  },
+  ". Общий репертуар и статистика обновятся вместе.": {
+    "ru": ". Список участий и статистика обновятся вместе.",
+    "en": ". The activity list and statistics will update together.",
+    "de": ". Das gesamte Programm und die Statistik werden gemeinsam aktualisiert."
+  },
+  "Статистика отражает только внесённые отметки. Паузы, выбытие, отмены и освобождения не считаются опозданиями. Нулевая доля означает отсутствие отмеченных опозданий среди посещений.": {
+    "ru": "Статистика отражает только внесённые отметки. Паузы, выбытие, отмены и освобождения не считаются опозданиями. Нулевая доля означает отсутствие отмеченных опозданий среди посещений.",
+    "en": "Statistics reflect only recorded attendance. Breaks, leaving the group, cancellations and excused absences are not counted as late arrivals. A zero rate means no late arrivals were recorded among attendances.",
+    "de": "Die Statistik berücksichtigt nur erfasste Einträge. Pausen, Austritte, Absagen und entschuldigte Abwesenheiten zählen nicht als Verspätungen. Eine Quote von null bedeutet, dass unter den Anwesenheiten keine Verspätungen erfasst wurden."
+  },
+  "Исполнения на собраниях": {
+    "ru": "Участия в мероприятиях",
+    "en": "Participation at events",
+    "de": "Beteiligung an Veranstaltungen"
+  },
+  "Исполнений на собраниях": {
+    "ru": "Участий в мероприятиях",
+    "en": "Contributions at events",
+    "de": "Beiträge bei Veranstaltungen"
+  },
+  "Служения": {
+    "ru": "Мероприятия",
+    "en": "Events",
+    "de": "Termine"
+  },
+  "Посещаемость по партиям": {
+    "ru": "Посещаемость по подгруппам",
+    "en": "Attendance by subgroup",
+    "de": "Anwesenheit nach Untergruppe"
+  },
+  "Опоздания по партиям": {
+    "ru": "Опоздания по подгруппам",
+    "en": "Late arrivals by subgroup",
+    "de": "Verspätungen nach Untergruppe"
+  },
+  "Репертуар: спели и разучивали": {
+    "ru": "Участия и подготовка",
+    "en": "Participation and preparation",
+    "de": "Beteiligung und Vorbereitung"
+  },
+  "Исполнено на собраниях": {
+    "ru": "Участий в мероприятиях",
+    "en": "Contributions at events",
+    "de": "Beiträge bei Veranstaltungen"
+  },
+  "Разнообразие репертуара": {
+    "ru": "Разнообразие участий",
+    "en": "Variety of activities",
+    "de": "Vielfalt der Beiträge"
+  },
+  "Разных произведений": {
+    "ru": "Разных названий",
+    "en": "Distinct activities",
+    "de": "Verschiedene Beiträge"
+  },
+  "10 произведений с наибольшим числом исполнений на собраниях за выбранный период.": {
+    "ru": "Десять названий, которые чаще всего отмечали на мероприятиях за выбранный период.",
+    "en": "The ten activities recorded most often at events in the selected period.",
+    "de": "Die zehn Beiträge, die im gewählten Zeitraum bei Veranstaltungen am häufigsten erfasst wurden."
+  },
+  "Прошедшие даты с произведениями: видно, насколько регулярно заполняется репертуар.": {
+    "ru": "Прошедшие встречи с записями об участии.",
+    "en": "Past events with recorded activities.",
+    "de": "Vergangene Termine mit erfassten Beiträgen."
+  },
+  "Пустые ячейки ожидаемого состава на завершённых встречах. В старом архиве пустота может означать неполные сведения о составе.": {
+    "ru": "Пустые ячейки ожидаемого состава на завершённых встречах. В старом архиве пустота может означать неполные сведения о составе.",
+    "en": "Empty cells for expected members at completed events. In older archives, empty cells may indicate incomplete membership information.",
+    "de": "Leere Zellen für erwartete Mitglieder bei abgeschlossenen Terminen. In älteren Archiven können leere Zellen auf unvollständige Angaben zum Teambestand hinweisen."
+  },
+  "В репертуаре учитываются записанные произведения до сегодняшнего дня, кроме отмен и «Хор не участвовал». Статус завершения посещаемости для репертуара не требуется. Количество исполнений — по произведениям на встречах; количество разных произведений нельзя складывать между месяцами.": {
+    "ru": "В отчёт входят записи по сегодняшнюю дату включительно. Отменённые встречи и отметки «Коллектив не участвовал» исключены. Завершать посещаемость для этого отчёта необязательно. Каждое название считается один раз за встречу. Месячные числа разных названий нельзя складывать.",
+    "en": "The report includes entries up to today. Cancelled events and events marked “Group did not participate” are excluded. Attendance can still be open. Each activity counts once per event. Monthly totals of distinct activities cannot be added together.",
+    "de": "Der Bericht umfasst Einträge bis einschließlich heute. Abgesagte Termine und Termine mit dem Vermerk „Gruppe hat nicht teilgenommen“ zählen nicht. Die Anwesenheitserfassung kann noch offen sein. Jeder Beitrag zählt einmal pro Termin. Monatszahlen unterschiedlicher Beiträge lassen sich nicht addieren."
+  },
+  "Ещё не в составе": {
+    "ru": "Ещё не в составе",
+    "en": "Not yet in the group",
+    "de": "Noch nicht in der Gruppe"
+  },
+  "Выберите другой год или период. Новая спевка попадёт в отчёт после нажатия «Завершить спевку».": {
+    "ru": "Выберите другой год или период. Новая встреча попадёт в отчёт после нажатия «Завершить встречу».",
+    "en": "Choose another year or period. A new meeting will appear in the report after you click “Finish meeting”.",
+    "de": "Wählen Sie ein anderes Jahr oder einen anderen Zeitraum. Ein neues Treffen erscheint im Bericht, sobald Sie auf „Treffen abschließen“ klicken."
+  },
+  "Отмены, освобождения и периоды вне состава не снижают процент. Опоздавший считается присутствовавшим. «Всего хористов» на встрече не равно количеству уникальных имён за все годы.": {
+    "ru": "Отмены, освобождения и периоды вне состава не снижают процент. Опоздавший считается присутствовавшим. «Всего участников» на встрече не равно количеству уникальных имён за все годы.",
+    "en": "Cancellations, excused absences and periods outside the group do not lower the percentage. Late arrivals count as present. “Total members” at an event is not the same as the number of unique names across all years.",
+    "de": "Absagen, entschuldigte Abwesenheiten und Zeiten außerhalb des Teams senken die Quote nicht. Verspätete Mitglieder gelten als anwesend. „Mitglieder insgesamt“ bei einem Termin entspricht nicht der Anzahl unterschiedlicher Namen über alle Jahre."
+  },
+  "Состав хористов": {
+    "ru": "Участники",
+    "en": "Members",
+    "de": "Mitglieder"
+  },
+  "Данные попадут в хор": {
+    "ru": "Данные попадут в коллектив",
+    "en": "The data will be added to this group",
+    "de": "Die Daten werden diesem Team hinzugefügt"
+  },
+  "Сохраните заголовки, полные имена, названия произведений, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние служения. Для списка хористов укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.": {
+    "ru": "Сохраните заголовки, полные имена, названия участий, даты с годом и названия листов. В пожеланиях объясните значки и цвета, сокращения, виды встреч, сборники песен, утренние и вечерние мероприятия. Для списка участников укажите дату, с которой состав действовал. Если дата неизвестна, агент спросит.",
+    "en": "Keep headers, full names, activity titles, dates including the year and sheet names. In your notes, explain symbols and colours, abbreviations, event types, songbooks, and morning and evening events. For a member list, specify the date from which that membership was valid. If the date is unknown, the agent will ask.",
+    "de": "Behalten Sie Überschriften, vollständige Namen, Titel, Datumsangaben mit Jahr und Blattnamen bei. Erklären Sie in Ihren Hinweisen Symbole und Farben, Abkürzungen, Terminarten, Liederbücher sowie Morgen- und AbendTermine. Geben Sie bei einer Mitgliederliste an, ab welchem Datum diese Zusammensetzung galt. Ist das Datum unbekannt, fragt der Agent nach."
+  },
+  "Добавьте свои пожелания и уточнения для импорта таблиц. Например: «+» — был, «н» — отсутствовал. Все даты — за 2025 год. Лист «Песни» — исполненный репертуар по воскресеньям.": {
+    "ru": "Укажите пожелания к импорту. Например: «+» — был, «н» — отсутствовал. Все даты — за 2025 год. На листе «Программа» записаны участия по воскресеньям.",
+    "en": "Add instructions for the import. For example: “+ means present and A means absent. All dates are in 2025. The Programme sheet lists Sunday activities.”",
+    "de": "Geben Sie Hinweise zum Import an. Zum Beispiel: „+ steht für anwesend, A für abwesend. Alle Daten liegen im Jahr 2025. Im Blatt Programm stehen die Beiträge für die Sonntage.“"
+  },
+  "Состав": {
+    "ru": "Участники",
+    "en": "Members",
+    "de": "Mitglieder"
+  },
+  "Перед выгрузкой сохраните репертуар и синхронизируйте отметки. В архив попадают сохранённые данные.": {
+    "ru": "Перед выгрузкой сохраните журнал участий и синхронизируйте отметки. В архив попадают сохранённые данные.",
+    "en": "Save the activity log and sync attendance records before exporting. The archive includes saved data.",
+    "de": "Speichern Sie vor dem Export das Programm und synchronisieren Sie die Anwesenheitseinträge. Das Archiv enthält die gespeicherten Daten."
+  },
+  "Состав и его история, все встречи и отметки, репертуар, общее пение, отдельные личные словари, расписания и настройки. Включает весь сохранённый архив независимо от периода PDF; статистика рассчитана за выбранный период. Пароли и ссылки доступа не включаются.": {
+    "ru": "Состав и его история, все встречи и отметки, журнал участий, общее пение, отдельные личные словари, расписания и настройки. Включает весь сохранённый архив независимо от периода PDF; статистика рассчитана за выбранный период. Пароли и ссылки доступа не включаются.",
+    "en": "Members and membership history, all events and attendance records, activity log, congregational singing, separate personal song lists, schedules and settings. Includes the entire saved archive regardless of the PDF period; statistics cover the selected period. Passwords and access links are not included.",
+    "de": "Mitglieder und Mitgliedschaftsverlauf, alle Termine und Anwesenheitseinträge, Programm, Gemeindegesang, separate persönliche Liedverzeichnisse, Zeitpläne und Einstellungen. Enthält das gesamte gespeicherte Archiv unabhängig vom PDF-Zeitraum; die Statistik bezieht sich auf den gewählten Zeitraum. Passwörter und Zugangslinks sind nicht enthalten."
+  },
+  "Настройте каждый раздел отдельно. Скачивание доступно для разделов с правом просмотра. Управление доступом и настройками хора остаётся у владельца.": {
+    "ru": "Настройте каждый раздел отдельно. Скачивание доступно для разделов с правом просмотра. Управление доступом и настройками коллектива остаётся у владельца.",
+    "en": "Set up each section separately. Downloads are available for sections with viewing permission. Only the owner can manage access and group settings.",
+    "de": "Legen Sie die Berechtigungen für jeden Bereich einzeln fest. Downloads sind in Bereichen mit Leseberechtigung möglich. Zugriff und Teameinstellungen verwaltet weiterhin der Eigentümer."
+  },
+  "Редактор репертуара может добавлять, менять и удалять записи песен. Без права редактирования посещаемости её встречи и отметки сохраняются при удалении репертуара.": {
+    "ru": "Редактор может добавлять, изменять и удалять записи об участии. Если у него нет права редактировать посещаемость, при удалении записи встреча и отметки сохраняются.",
+    "en": "An editor can add, change and delete activity records. If the editor cannot edit attendance, deleting an activity keeps the event and its attendance marks.",
+    "de": "Wer Beiträge bearbeiten darf, kann Einträge hinzufügen, ändern und löschen. Ohne Bearbeitungsrecht für die Anwesenheit bleiben beim Löschen der Termin und die Anwesenheitseinträge erhalten."
+  },
+  "Спевка": {
+    "ru": "Встреча",
+    "en": "Meeting",
+    "de": "Treffen"
+  },
+  "Выступление": {
+    "ru": "Другое событие",
+    "en": "Other event",
+    "de": "Sonstiger Termin"
+  },
+  "В репертуаре есть несохранённые изменения. Перейти в другой хор без сохранения?": {
+    "ru": "В журнале участий есть несохранённые изменения. Перейти в другой коллектив без сохранения?",
+    "en": "The activity log has unsaved changes. Switch to another group without saving?",
+    "de": "Das Programm enthält ungespeicherte Änderungen. Ohne Speichern zu einem anderen Team wechseln?"
+  },
+  "Доступ к коллективу отозван.": {
+    "ru": "Доступ к коллективу отозван.",
+    "en": "Access to the group has been revoked.",
+    "de": "Der Zugriff auf das Team wurde entzogen."
+  },
+  "Отчёт коллектива": {
+    "ru": "Отчёт коллектива",
+    "en": "Group report",
+    "de": "Teambericht"
+  },
+  "Ваш хор.": {
+    "ru": "Ваш коллектив.",
+    "en": "Your group.",
+    "de": "Ihr Team."
+  },
+  "Расписание спевок, простые отметки и понятная статистика — в одном месте.": {
+    "ru": "Расписание встреч, простые отметки и понятная статистика — в одном месте.",
+    "en": "Meeting schedules, simple attendance tracking and clear statistics — all in one place.",
+    "de": "Terminpläne, einfache Anwesenheitserfassung und übersichtliche Statistiken – alles an einem Ort."
+  },
+  "Коллектив": {
+    "ru": "Коллектив",
+    "en": "Group",
+    "de": "Gruppe"
+  },
+  "Новый коллектив": {
+    "ru": "Новый коллектив",
+    "en": "New group",
+    "de": "Neue Gruppe"
+  },
+  "Создайте коллектив, добавьте участников и выберите день спевок.": {
+    "ru": "Создайте коллектив, добавьте участников и выберите день встреч.",
+    "en": "Create a group, add members and choose a meeting day.",
+    "de": "Erstellen Sie ein Team, fügen Sie Mitglieder hinzu und wählen Sie einen Wochentag."
+  },
+  "Импортировать таблицы может только владелец хора.": {
+    "ru": "Импортировать таблицы может только владелец коллектива.",
+    "en": "Only the group owner can import spreadsheets.",
+    "de": "Nur der Teameigentümer kann Tabellen importieren."
+  },
+  "Расписание и посещаемость вашего хора.": {
+    "ru": "Расписание и посещаемость вашего коллектива.",
+    "en": "Your group’s schedule and attendance.",
+    "de": "Zeitplan und Anwesenheit Ihres Teams."
+  },
+  "Здесь появятся ваши спевки": {
+    "ru": "Здесь появятся ваши встречи",
+    "en": "Your meetings will appear here",
+    "de": "Hier erscheinen Ihre Treffen"
+  },
+  "Восстановить спевку": {
+    "ru": "Восстановить встречу",
+    "en": "Restore meeting",
+    "de": "Treffen wiederherstellen"
+  },
+  "Спевка отменена": {
+    "ru": "Встреча отменена",
+    "en": "Meeting cancelled",
+    "de": "Treffen abgesagt"
+  },
+  "Партии хора": {
+    "ru": "Подгруппы",
+    "en": "Subgroups",
+    "de": "Untergruppen"
+  },
+  "Отметки откроются в день спевки.": {
+    "ru": "Отметки откроются в день встречи.",
+    "en": "Attendance recording opens on the day of the meeting.",
+    "de": "Die Anwesenheitserfassung ist am Tag des Treffens verfügbar."
+  },
+  "Добавьте хористов во вкладке «Состав». Здесь показываются участники, активные сейчас и на дату спевки.": {
+    "ru": "Добавьте участников во вкладке «Участники». Здесь показываются участники, активные сейчас и на дату встречи.",
+    "en": "Add members in the Members tab. This view shows members who are active now and on the meeting date.",
+    "de": "Fügen Sie unter „Mitglieder“ Einträge hinzu. Hier sehen Sie, wer aktuell und am ausgewählten Termin zur Gruppe gehört."
+  },
+  "Состав хора": {
+    "ru": "Участники",
+    "en": "Members",
+    "de": "Mitglieder"
+  },
+  "Фильтр состава по партии": {
+    "ru": "Фильтр состава по подгруппе",
+    "en": "Filter members by subgroup",
+    "de": "Mitglieder nach Untergruppe filtern"
+  },
+  ". Повторное нажатие снимает фильтр партии.": {
+    "ru": ". Повторное нажатие снимает фильтр подгруппы.",
+    "en": ". Tap again to clear the subgroup filter.",
+    "de": ". Erneutes Antippen entfernt den Untergruppenfilter."
+  },
+  "Измените поиск или снимите фильтр партии.": {
+    "ru": "Измените поиск или снимите фильтр подгруппы.",
+    "en": "Change your search or clear the subgroup filter.",
+    "de": "Ändern Sie die Suche oder entfernen Sie den Untergruppenfilter."
+  },
+  "Ваш коллектив — ваши правила": {
+    "ru": "Ваш коллектив — ваши правила",
+    "en": "Your group, your rules",
+    "de": "Ihr Team, Ihre Regeln"
+  },
+  "Настройки хора доступны владельцу. Доступные разделы и действия определяются вашими правами.": {
+    "ru": "Настройки коллектива доступны владельцу. Доступные разделы и действия определяются вашими правами.",
+    "en": "Group settings are available to the owner. Your permissions determine which sections and actions are available.",
+    "de": "Die Teameinstellungen sind dem Eigentümer vorbehalten. Ihre Berechtigungen bestimmen, welche Bereiche und Aktionen verfügbar sind."
+  },
+  "Регулярные спевки": {
+    "ru": "Регулярные встречи",
+    "en": "Regular meetings",
+    "de": "Regelmäßige Treffen"
+  },
+  "Порядок в отметках. Свобода в музыке.": {
+    "ru": "Посещаемость вашей группы.",
+    "en": "Attendance for your group.",
+    "de": "Die Anwesenheit Ihrer Gruppe."
+  },
+  "Расписание спевок": {
+    "ru": "Расписание встреч",
+    "en": "Meeting schedule",
+    "de": "Terminplan"
+  },
+  "Карточка участника": {
+    "ru": "Карточка участника",
+    "en": "Member profile",
+    "de": "Mitgliederkarte"
+  },
+  "Добавить спевку": {
+    "ru": "Добавить встречу",
+    "en": "Add meeting",
+    "de": "Treffen hinzufügen"
+  },
+  "Приглашение в коллектив": {
+    "ru": "Приглашение в коллектив",
+    "en": "Invitation to a group",
+    "de": "Einladung zu einem Team"
+  },
+  "Первый день спевки": {
+    "ru": "Первый день в неделю",
+    "en": "First weekday",
+    "de": "Erster Wochentag"
+  },
+  "Партия": {
+    "ru": "Подгруппа",
+    "en": "Subgroup",
+    "de": "Untergruppe"
+  },
+  "Причина / примечание (только для дирижёра)": {
+    "ru": "Причина / примечание (только для руководителя)",
+    "en": "Reason / note (leader only)",
+    "de": "Grund / Notiz (nur für den Gruppenleiter)"
+  },
+  "Спевка останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.": {
+    "ru": "Встреча останется в календаре. Отмена не снизит посещаемость; отметки сохранятся на случай восстановления.",
+    "en": "The meeting will remain in the calendar. Cancelling it will not lower attendance; records are kept in case you restore it.",
+    "de": "Das Treffen bleibt im Kalender. Eine Absage senkt die Anwesenheitsquote nicht; die Einträge bleiben für eine mögliche Wiederherstellung erhalten."
+  },
+  "Все участники отмечены. Спевка появится в статистике.": {
+    "ru": "Все участники отмечены. Встреча появится в статистике.",
+    "en": "All members have been marked. The meeting will appear in Statistics.",
+    "de": "Alle Mitglieder sind erfasst. Das Treffen erscheint in der Statistik."
+  },
+  "Принять приглашение? Разделы и права доступа назначены владельцем хора.": {
+    "ru": "Принять приглашение? Разделы и права доступа назначены владельцем коллектива.",
+    "en": "Accept invitation? The group owner has assigned the sections and access permissions.",
+    "de": "Einladung annehmen? Die Bereiche und Zugriffsrechte wurden vom Teameigentümer festgelegt."
+  },
+  "Редко исполняемые": {
+    "ru": "Редкие",
+    "en": "Least frequent",
+    "de": "Selten"
+  },
+  "Давно не исполняли": {
+    "ru": "Давно не повторялись",
+    "en": "Not recorded recently",
+    "de": "Länger nicht erfasst"
+  },
+  "Что пели": {
+    "ru": "Что пели",
+    "en": "Song history",
+    "de": "Liedverlauf"
+  },
+  "исполнений": {
+    "ru": "записей",
+    "en": "entries",
+    "de": "Einträge"
+  },
+  "Исполнений": {
+    "ru": "Записей",
+    "en": "Entries",
+    "de": "Einträge"
+  },
+  "Имена у исполнений за этот период не указаны.": {
+    "ru": "Имена у записей за этот период не указаны.",
+    "en": "No names have been recorded for entries in this period.",
+    "de": "Für die Einträge in diesem Zeitraum wurden keine Namen erfasst."
+  },
+  "исп. = 100%": {
+    "ru": "зап. = 100%",
+    "en": "entries = 100%",
+    "de": "Einträge = 100 %"
+  },
+  "Даты исполнения": {
+    "ru": "Даты записи",
+    "en": "Entry dates",
+    "de": "Termine"
+  },
+  "Изменяйте имена и убирайте из списка тех, кто больше не дирижирует.": {
+    "ru": "Здесь можно изменить имена и убрать из списка прежних руководителей.",
+    "en": "Edit names and remove former leaders from the list.",
+    "de": "Hier können Sie Namen bearbeiten und frühere Gruppenleiter aus der Liste entfernen."
+  },
+  "Редактировать дирижёра": {
+    "ru": "Редактировать руководителя",
+    "en": "Edit leader",
+    "de": "Gruppenleiter bearbeiten"
+  },
+  "Имя дирижёра изменено": {
+    "ru": "Имя руководителя изменено",
+    "en": "Leader’s name updated",
+    "de": "Name des Gruppenleiters geändert"
+  },
+  "Имя обновится и в ранее записанном репертуаре.": {
+    "ru": "Имя обновится и в ранее записанном журнале участий.",
+    "en": "The name will also be updated in existing activity records.",
+    "de": "Der Name wird auch im bereits erfassten Programm aktualisiert."
+  },
+  "Имя дирижёра": {
+    "ru": "Имя руководителя",
+    "en": "Leader’s name",
+    "de": "Name des Gruppenleiters"
+  },
+  "Имена доступны при заполнении произведений. Этот список не предоставляет доступ к кабинету.": {
+    "ru": "Имена доступны при заполнении участий. Этот список не предоставляет доступ к кабинету.",
+    "en": "These names are available when entering activities. This list does not grant access to the dashboard.",
+    "de": "Diese Namen stehen bei der Eingabe von Beiträgen zur Auswahl. Die Liste gewährt keinen Zugang zum persönlichen Bereich."
+  },
+  "Справочник дирижёра": {
+    "ru": "Справочник руководителя",
+    "en": "Leader’s guide",
+    "de": "Leitfaden für Gruppenleiter"
+  },
+  "Например, опоздание или название песни": {
+    "ru": "Например, опоздание или название участия",
+    "en": "For example, lateness or an activity title",
+    "de": "Zum Beispiel Verspätung oder Titel eines Beitrags"
+  },
+  "Созвучие — учёт хора": {
+    "ru": "Созвучие — учёт коллектива",
+    "en": "Sozvuchie — group attendance",
+    "de": "Sozvuchie — Gruppenverwaltung"
+  },
+  "Вернулся в состав": {
+    "ru": "Вернулся в состав",
+    "en": "Rejoined",
+    "de": "Wieder im Team"
+  },
+  "Добавьте «Созвучие» на главный экран, чтобы открывать хор одним нажатием.": {
+    "ru": "Добавьте «Созвучие» на главный экран, чтобы открывать коллектив одним нажатием.",
+    "en": "Add Sozvuchie to your home screen to open your group with one tap.",
+    "de": "Fügen Sie Sozvuchie zum Startbildschirm hinzu, um Ihr Team mit einem Fingertipp zu öffnen."
+  },
+  "Добавить спевку: {0}": {
+    "ru": "Добавить встречу: {0}",
+    "en": "Add meeting: {0}",
+    "de": "Treffen hinzufügen: {0}"
+  },
+  "Общий репертуар": {
+    "ru": "Список участий",
+    "en": "Activity list",
+    "de": "Liste der Beiträge"
+  },
+  "Только просмотр репертуара": {
+    "ru": "Только просмотр журнала участий",
+    "en": "View-only activity log",
+    "de": "Programm nur ansehen"
+  },
+  "Разделы репертуара": {
+    "ru": "Разделы журнала участий",
+    "en": "Activity log sections",
+    "de": "Programmbereiche"
+  },
+  "Календарь исполняемого репертуара": {
+    "ru": "Календарь участий",
+    "en": "Participation calendar",
+    "de": "Kalender der Beteiligungen"
+  },
+  ". Произведения не учитываются в статистике.": {
+    "ru": ". Участия не учитываются в статистике.",
+    "en": ". Activities are not included in the statistics.",
+    "de": ". Die Beiträge werden in der Statistik nicht berücksichtigt."
+  },
+  "Дирижер": {
+    "ru": "Руководитель",
+    "en": "Leader",
+    "de": "Gruppenleiter"
+  },
+  "Добавить произведение": {
+    "ru": "Добавить участие",
+    "en": "Add activity",
+    "de": "Beitrag hinzufügen"
+  },
+  "Удалить запись репертуара": {
+    "ru": "Удалить запись журнала участий",
+    "en": "Delete activity log entry",
+    "de": "Programmeintrag löschen"
+  },
+  "Загрузить сохранённый репертуар? Несохранённый ввод будет потерян.": {
+    "ru": "Загрузить сохранённый журнал участий? Несохранённый ввод будет потерян.",
+    "en": "Load saved activity log? Unsaved input will be lost.",
+    "de": "Gespeichertes Programm laden? Ungespeicherte Eingaben gehen verloren."
+  },
+  "Произведения": {
+    "ru": "Участия",
+    "en": "Activities",
+    "de": "Beiträge"
+  },
+  "Все произведения ·": {
+    "ru": "Все участия ·",
+    "en": "All activities ·",
+    "de": "Alle Beiträge ·"
+  },
+  "Найти произведение": {
+    "ru": "Найти участие",
+    "en": "Find an activity",
+    "de": "Beitrag suchen"
+  },
+  "Спевки": {
+    "ru": "Встречи",
+    "en": "Meetings",
+    "de": "Treffen"
+  },
+  "Последнее исполнение": {
+    "ru": "Последнее участие",
+    "en": "Last participation",
+    "de": "Letzte Beteiligung"
+  },
+  "Добавьте первое произведение в календаре.": {
+    "ru": "Добавьте первое участие в календаре.",
+    "en": "Add your first activity in the calendar.",
+    "de": "Fügen Sie Ihren ersten Beitrag im Kalender hinzu."
+  },
+  "Статистика дирижёров": {
+    "ru": "Статистика руководителей",
+    "en": "Leader statistics",
+    "de": "Leitungsstatistik"
+  },
+  "Разделы статистики репертуара": {
+    "ru": "Разделы статистики журнала участий",
+    "en": "Activity log statistics sections",
+    "de": "Bereiche der Programmstatistik"
+  },
+  "Спевок": {
+    "ru": "Встреч",
+    "en": "Meetings",
+    "de": "Treffen"
+  },
+  "Произведений": {
+    "ru": "Участий",
+    "en": "Activities",
+    "de": "Beiträge"
+  },
+  "Дирижёры за {0} год": {
+    "ru": "Руководители за {0} год",
+    "en": "Leaders in {0}",
+    "de": "Gruppenleiter im Jahr {0}"
+  },
+  "Последнее исполнение на собрании — раньше": {
+    "ru": "Сначала самые давние участия",
+    "en": "Oldest participation first",
+    "de": "Älteste Beteiligung zuerst"
+  },
+  ". Будущие и отменённые встречи, а также записи «хор не участвовал» исключены. Повтор песни в одной встрече считается один раз.": {
+    "ru": ". Будущие и отменённые встречи, а также записи «коллектив не участвовал» исключены. Одинаковое название в одной встрече считается один раз.",
+    "en": ". Future events, cancelled events and entries marked “group did not participate” are excluded. A title counts once per event.",
+    "de": ". Zukünftige und abgesagte Termine sowie Einträge mit „Gruppe hat nicht teilgenommen“ sind ausgeschlossen. Jeder Titel zählt einmal pro Termin."
+  },
+  "Считаются песни на каждой встрече и число разных произведений. Если указано несколько дирижёров, песня учитывается у каждого.": {
+    "ru": "Показаны все записи об участии и число разных названий. Если у записи несколько руководителей, она учитывается у каждого.",
+    "en": "The report shows all activity records and the number of distinct titles. An activity with several leaders counts for each of them.",
+    "de": "Die Auswertung zeigt alle Beiträge und die Zahl unterschiedlicher Titel. Bei mehreren Gruppenleiternn zählt ein Beitrag für jeden von ihnen."
+  },
+  "Дирижёр": {
+    "ru": "Руководитель",
+    "en": "Leader",
+    "de": "Gruppenleiter"
+  },
+  "На спевках": {
+    "ru": "На встречах",
+    "en": "At meetings",
+    "de": "Bei Treffen"
+  },
+  "На собраниях": {
+    "ru": "На мероприятиях",
+    "en": "At events",
+    "de": "Bei Terminen"
+  },
+  "За этот год пока нет исполнений.": {
+    "ru": "За этот год пока нет участий.",
+    "en": "No contributions recorded this year yet.",
+    "de": "Für dieses Jahr wurden noch keine Beteiligungen erfasst."
+  },
+  "Название изменится во всём календаре этого хора: встреч —": {
+    "ru": "Название изменится во всём календаре этого коллектива: встреч —",
+    "en": "The title will change throughout this group’s calendar. Events affected:",
+    "de": "Der Titel wird im gesamten Kalender dieses Teams geändert. Betroffene Termine:"
+  },
+  "Произведение «": {
+    "ru": "Участие «",
+    "en": "Activity “",
+    "de": "Beitrag „"
+  },
+  "Даты, дирижёры и все записи исполнений сохранятся.": {
+    "ru": "Даты, руководители и все записи участий сохранятся.",
+    "en": "Dates, leaders and all participation records will be kept.",
+    "de": "Termine, Gruppenleiter und alle Beteiligungseinträge bleiben erhalten."
+  },
+  "Без партии": {
+    "ru": "Без подгруппы",
+    "en": "No subgroup",
+    "de": "Ohne Untergruppe"
+  },
+  "Попробуйте другое имя или партию.": {
+    "ru": "Попробуйте другое имя или подгруппу.",
+    "en": "Try another name or subgroup.",
+    "de": "Versuchen Sie einen anderen Namen oder eine andere Untergruppe."
+  },
+  "Проведено спевок": {
+    "ru": "Проведено встреч",
+    "en": "Meetings held",
+    "de": "Durchgeführte Treffen"
+  },
+  "Ритм коллектива в цифрах": {
+    "ru": "Ритм коллектива в цифрах",
+    "en": "Your group’s rhythm in numbers",
+    "de": "Der Rhythmus Ihres Teams in Zahlen"
+  },
+  "Спевки, служения и выступления со статусом «Завершена». Планы не учитываются.": {
+    "ru": "Встречи, мероприятия и другие события со статусом «Завершена». Планы не учитываются.",
+    "en": "Completed meetings, events and other events. Planned events are excluded.",
+    "de": "Abgeschlossene Treffen, Veranstaltungen und sonstige Termine. Geplante Termine zählen nicht."
+  },
+  "Выступления": {
+    "ru": "Другие события",
+    "en": "Other events",
+    "de": "Sonstige Termine"
+  },
+  "Сравнение долей посещений. Участники учитываются в своей текущей партии.": {
+    "ru": "Сравнение долей посещений. Участники учитываются в своей текущей подгруппе.",
+    "en": "Comparison of attendance rates. Members are counted in their current subgroup.",
+    "de": "Vergleich der Anwesenheitsquoten. Mitglieder werden ihrer aktuellen Untergruppe zugeordnet."
+  },
+  "Доля опозданий среди посещений каждой партии; размер партий не искажает сравнение.": {
+    "ru": "Доля опозданий среди посещений каждой подгруппы; размер подгрупп не искажает сравнение.",
+    "en": "Late arrivals as a share of attendance in each subgroup; differences in section size do not distort the comparison.",
+    "de": "Anteil der Verspätungen an den Teilnahmen jeder Untergruppe; unterschiedliche Gruppengrößen verzerren den Vergleich nicht."
+  },
+  "Число произведений на собраниях и спевках. Одинаковое произведение в одной встрече считается один раз.": {
+    "ru": "Число участий на мероприятиях и встречах. Одинаковое участие в одной встрече считается один раз.",
+    "en": "Number of activities at events and meetings. The same activity is counted once per event.",
+    "de": "Anzahl der Beiträge bei Terminen und Treffen. Derselbe Beitrag wird pro Termin einmal gezählt."
+  },
+  "Разучивали на спевках": {
+    "ru": "Подготовка на встречах",
+    "en": "Prepared at meetings",
+    "de": "Vorbereitung bei Treffen"
+  },
+  "Сколько разных произведений прозвучало на собраниях в каждом периоде.": {
+    "ru": "Число разных названий, отмеченных на мероприятиях в каждом периоде.",
+    "en": "The number of distinct activities recorded at events in each period.",
+    "de": "Anzahl unterschiedlicher Beiträge bei Veranstaltungen in jedem Zeitraum."
+  },
+  "Чаще всего исполняли": {
+    "ru": "Самые частые участия",
+    "en": "Most frequent activities",
+    "de": "Häufigste Beiträge"
+  },
+  "Количество записанных песен общего пения. Этот учёт ведётся отдельно от хорового репертуара.": {
+    "ru": "Количество записанных песен общего пения. Этот учёт ведётся отдельно от журнала участий коллектива.",
+    "en": "Number of recorded congregational songs. These are tracked separately from the activity log.",
+    "de": "Anzahl der erfassten Lieder des Gemeindegesangs. Diese werden getrennt vom Programm erfasst."
+  },
+  "Встречи с записанным репертуаром": {
+    "ru": "Встречи с записями об участии",
+    "en": "Events with recorded activities",
+    "de": "Termine mit erfassten Beiträgen"
+  },
+  "Не участвовал в составе": {
+    "ru": "Вне состава на эту дату",
+    "en": "Outside the group on this date",
+    "de": "An diesem Tag nicht in der Gruppe"
+  },
+  "Испытательный срок · только спевки": {
+    "ru": "Испытательный срок · только встречи",
+    "en": "Probation · meetings only",
+    "de": "Probezeit · nur Treffen"
+  },
+  "Дирижёр открыл общие итоги без имён. Личные даты появятся, если он включит показ имён в настройках ссылки.": {
+    "ru": "Руководитель открыл общие итоги без имён. Личные даты появятся, если он включит показ имён в настройках ссылки.",
+    "en": "The leader has shared overall totals without names. Individual dates will appear if they enable names in the link settings.",
+    "de": "Der Gruppenleiter hat die Gesamtergebnisse ohne Namen freigegeben. Persönliche Termine erscheinen, wenn die Namensanzeige in den Linkeinstellungen aktiviert wird."
+  },
+  "Исполненный репертуар": {
+    "ru": "Участия",
+    "en": "Participation",
+    "de": "Beteiligungen"
+  },
+  "Вы можете перенести историю исполнений, графики посещаемости и общего пения из Google Таблиц или Excel.": {
+    "ru": "Вы можете перенести историю участий, графики посещаемости и общего пения из Google Таблиц или Excel.",
+    "en": "You can transfer participation history, attendance records and congregational singing schedules from Google Sheets or Excel.",
+    "de": "Sie können Beteiligungsverläufe, Anwesenheitsübersichten und Pläne für den Gemeindegesang aus Google Tabellen oder Excel übernehmen."
+  },
+  ". Для другого хора выберите его в меню слева.": {
+    "ru": ". Для другого коллектива выберите его в меню слева.",
+    "en": ". To use another group, select it in the menu on the left.",
+    "de": ". Wählen Sie das gewünschte Team im Menü links aus."
+  },
+  "Выберите только те разделы, которые хотите перенести. Для посещаемости новых хористов отметьте также «Состав хористов». Пустые ячейки останутся неотмеченными. Фотографии, PDF и архивы не принимаются — нужен сам файл таблицы.": {
+    "ru": "Выберите только те разделы, которые хотите перенести. Для посещаемости новых участников отметьте также «Участники». Пустые ячейки останутся неотмеченными. Фотографии, PDF и архивы не принимаются — нужен сам файл таблицы.",
+    "en": "Select only the sections you want to transfer. To import attendance for new members, also select “Members”. Empty cells will remain unmarked. Photos, PDFs and archives are not accepted — upload the spreadsheet file itself.",
+    "de": "Wählen Sie nur die Bereiche aus, die Sie übernehmen möchten. Wählen Sie für die Anwesenheit neuer Mitglieder auch „Mitglieder“ aus. Leere Zellen bleiben ohne Eintrag. Fotos, PDFs und Archive werden nicht angenommen – benötigt wird die Tabellendatei selbst."
+  },
+  "Нажимая «Отправить», вы передаёте содержимое выбранных файлов агенту Codex для разбора и добавления данных в этот хор.": {
+    "ru": "Нажимая «Отправить», вы передаёте содержимое выбранных файлов агенту Codex для разбора и добавления данных в этот коллектив.",
+    "en": "By pressing “Send”, you give the Codex agent the contents of the selected files to analyse and add data to this group.",
+    "de": "Mit „Senden“ übergeben Sie den Inhalt der ausgewählten Dateien an den Codex-Agenten zur Analyse und zum Hinzufügen der Daten zu diesem Team."
+  },
+  "Этот запрос не найден в выбранном хоре. Выберите запрос из истории.": {
+    "ru": "Этот запрос не найден в выбранном коллективе. Выберите запрос из истории.",
+    "en": "This request was not found in the selected group. Select a request from the history.",
+    "de": "Diese Anfrage wurde im gewählten Team nicht gefunden. Wählen Sie eine Anfrage aus dem Verlauf."
+  },
+  "Общий для всего коллектива. Время спевок не пересчитывается.": {
+    "ru": "Общий для всего коллектива. Время встреч не пересчитывается.",
+    "en": "Shared by the whole group. Meeting times are not recalculated.",
+    "de": "Gilt für das gesamte Team. Die Uhrzeiten werden nicht umgerechnet."
+  },
+  "Аккаунт, коллективы и установка приложения": {
+    "ru": "Аккаунт, коллективы и установка приложения",
+    "en": "Account, groups and installing the app",
+    "de": "Konto, Teams und App-Installation"
+  },
+  "Нажмите «Создать коллектив» или «Новый коллектив» в боковой панели. Введите название хора и сохраните.": {
+    "ru": "Нажмите «Создать коллектив» или «Новый коллектив» в боковой панели. Введите название коллектива и сохраните.",
+    "en": "Select “Create a group” or “New group” in the sidebar. Enter the group’s name and save.",
+    "de": "Wählen Sie „Gruppe erstellen“ oder „Neue Gruppe“ in der Seitenleiste. Geben Sie den Namen des Teams ein und speichern Sie ihn."
+  },
+  "В «Составе» добавьте хористов, а в «Настройках» задайте дни и время регулярных спевок. После этого можно вести посещаемость и репертуар.": {
+    "ru": "Откройте раздел «Участники» и добавьте участников. В настройках задайте дни и время встреч, чтобы они появились в календаре.",
+    "en": "Open Members and add the members. In Settings, choose the days and times for your meetings so they appear in the calendar.",
+    "de": "Öffnen Sie „Mitglieder“ und tragen Sie die Mitglieder ein. Legen Sie in den Einstellungen die Wochentage und Uhrzeiten für die Treffen fest. Die Termine erscheinen dann im Kalender."
+  },
+  "Если переносите подготовленный архив, сначала загрузите его в пустой коллектив через «Настройки» → «История и перенос», а затем добавляйте расписание.": {
+    "ru": "Если переносите подготовленный архив, сначала загрузите его в пустой коллектив через «Настройки» → «История и перенос», а затем добавляйте расписание.",
+    "en": "If you are transferring a prepared archive, first upload it into an empty group through “Settings” → “History and transfer”, then add the schedule.",
+    "de": "Wenn Sie ein vorbereitetes Archiv übertragen, laden Sie es zunächst über „Einstellungen“ → „Verlauf und Datenübernahme“ in ein leeres Team und fügen Sie erst danach den Terminplan hinzu."
+  },
+  "Как работать с несколькими коллективами?": {
+    "ru": "Как работать с несколькими коллективами?",
+    "en": "How do I work with several groups?",
+    "de": "Wie arbeite ich mit mehreren Teams?"
+  },
+  "Нажмите «Новый коллектив» и сохраните его название. Для перехода между хорами используйте список «Коллектив» над основным меню.": {
+    "ru": "Нажмите «Новый коллектив» и сохраните его название. Для перехода между коллективами используйте список «Коллектив» над основным меню.",
+    "en": "Select “New group” and save its name. To switch between groups, use the “Group” list above the main menu.",
+    "de": "Wählen Sie „Neue Gruppe“ und speichern Sie seinen Namen. Zum Wechseln zwischen Teams verwenden Sie die Liste „Gruppe“ über dem Hauptmenü."
+  },
+  "Проверяйте название коллектива в верхней полосе перед вводом. Состав, встречи, песни и отчёты относятся к выбранному хору.": {
+    "ru": "Проверяйте название коллектива в верхней полосе перед вводом. Состав, встречи, песни и отчёты относятся к выбранному коллективу.",
+    "en": "Check the group’s name in the top bar before entering data. Members, events, songs and reports belong to the selected group.",
+    "de": "Prüfen Sie vor der Eingabe das Teamnamen in der oberen Leiste. Mitglieder, Termine, Lieder und Berichte gehören zum ausgewählten Team."
+  },
+  "Перед сменой хора дождитесь автоматического сохранения репертуара и общего пения. Если появится предупреждение о несохранённом вводе, вернитесь в редактор.": {
+    "ru": "Перед сменой коллектива дождитесь автоматического сохранения журнала участий и общего пения. Если появится предупреждение о несохранённом вводе, вернитесь в редактор.",
+    "en": "Before switching groups, wait for the activity log and congregational singing to save automatically. If an unsaved-input warning appears, return to the editor.",
+    "de": "Warten Sie vor dem Teamwechsel, bis Programm und Gemeindegesang automatisch gespeichert wurden. Falls eine Warnung vor ungespeicherten Eingaben erscheint, kehren Sie zum Editor zurück."
+  },
+  "Личные подсказки названий доступны в ваших коллективах, но календарные записи между ними не копируются.": {
+    "ru": "Личные подсказки названий доступны в ваших коллективах, но календарные записи между ними не копируются.",
+    "en": "Your personal title suggestions are available in your groups, but calendar entries are not copied between them.",
+    "de": "Ihre persönlichen Titelvorschläge sind in Ihren Teams verfügbar; Kalendereinträge werden jedoch nicht zwischen ihnen kopiert."
+  },
+  "«Посещаемость» — расписание встреч и отметки «Был / Не был». «Состав» — хористы, партии, периоды участия и список дирижёров.": {
+    "ru": "В разделе «Посещаемость» — расписание и отметки. В разделе «Участники» — карточки, подгруппы, история участия и список руководителей.",
+    "en": "Attendance shows the schedule and attendance marks. Under Members, you can find profiles, subgroups, membership history and group leaders.",
+    "de": "Unter „Anwesenheit“ finden Sie den Terminplan und die Anwesenheitseinträge. Unter „Mitglieder“ finden Sie die einzelnen Profile, Untergruppen, den Mitgliedschaftsverlauf und die Gruppenleiter."
+  },
+  "«Исполняемый репертуар» — произведения хора на спевках и собраниях, дирижёры, общий список произведений и их статистика.": {
+    "ru": "В разделе «Участия» можно записать, чем занималась группа на встречах и на мероприятиях, кто отвечал за каждую запись, и посмотреть статистику.",
+    "en": "Open Participation to record activities at meetings and events, name the leader for each activity and view the statistics.",
+    "de": "Unter „Beteiligungen“ können Sie Aktivitäten bei Treffen und Veranstaltungen eintragen, für jede Aktivität eine Leitung angeben und die Statistik ansehen."
+  },
+  "Вкладка «Общее пение» доступна только коллективам типа «Хор». Здесь ведут календарь песен общины и открывают отчёт «Что пели».": {
+    "ru": "Для выбранного типа коллектива вкладка «Общее пение» скрыта.",
+    "en": "The Congregational singing tab is hidden for the selected group type.",
+    "de": "Der Bereich „Gemeindegesang“ ist für den ausgewählten Gruppentyp ausgeblendet."
+  },
+  "«Статистика» в боковой панели показывает посещаемость, опоздания и графики. «Настройки» управляют коллективом, расписанием и доступом; там же находится «Выгрузка и печать». «Инструкции» открывают этот справочник.": {
+    "ru": "«Статистика» в боковой панели показывает посещаемость, опоздания и графики. «Настройки» управляют коллективом, расписанием и доступом; там же находится «Выгрузка и печать». «Инструкции» открывают этот справочник.",
+    "en": "“Statistics” in the sidebar shows attendance, lateness and charts. “Settings” manages the group, schedule and access; it also contains “Export and print”. “Instructions” opens this guide.",
+    "de": "„Statistik“ in der Seitenleiste zeigt Anwesenheit, Verspätungen und Diagramme. In den „Einstellungen“ verwalten Sie das Team, den Terminplan und die Zugriffsrechte; dort finden Sie auch „Exportieren und drucken“. „Anleitungen“ öffnet dieses Handbuch."
+  },
+  "«Импортировать таблицы» переносит состав, посещаемость, репертуар и общее пение с помощью Codex. Колокольчик в верхней полосе показывает ответы по импорту.": {
+    "ru": "«Импортировать таблицы» переносит состав, посещаемость, журнал участий и общее пение с помощью Codex. Колокольчик в верхней полосе показывает ответы по импорту.",
+    "en": "“Import spreadsheets” transfers members, attendance, activity log and congregational singing using Codex. The bell in the top bar shows replies about imports.",
+    "de": "„Tabellen importieren“ überträgt mit Codex Mitglieder, Anwesenheit, Programm und Gemeindegesang. Die Glocke in der oberen Leiste zeigt Antworten zu Importen."
+  },
+  "Выберите хор и откройте «Импортировать таблицы» в левой панели. Нажмите «Загрузить файл таблицы» и выберите файл в «Загрузках» или «Файлах». Подробная инструкция для телефона находится вверху страницы импорта.": {
+    "ru": "Выберите коллектив и откройте «Импортировать таблицы» в левой панели. Нажмите «Загрузить файл таблицы» и выберите файл в «Загрузках» или «Файлах». Подробная инструкция для телефона находится вверху страницы импорта.",
+    "en": "Choose the group and open “Import spreadsheets” in the left sidebar. Select “Upload spreadsheet file” and choose the file in “Downloads” or “Files”. Detailed phone instructions are at the top of the import page.",
+    "de": "Wählen Sie das Team und öffnen Sie „Tabellen importieren“ in der linken Seitenleiste. Tippen Sie auf „Tabellendatei hochladen“ und wählen Sie die Datei unter „Downloads“ oder „Dateien“. Eine ausführliche Anleitung für Smartphones steht oben auf der Importseite."
+  },
+  "Отметьте нужные разделы: посещаемость, исполненный репертуар, общее пение, состав хористов. Для посещаемости новых участников выбирайте и состав.": {
+    "ru": "Отметьте нужные разделы: посещаемость, участия, общее пение, состав участников. Для посещаемости новых участников выбирайте и состав.",
+    "en": "Select the sections you need: attendance, participation, congregational singing and members. To import attendance for new members, select members as well.",
+    "de": "Wählen Sie die gewünschten Bereiche: Anwesenheit, Beteiligungen, Gemeindegesang und Mitglieder. Wählen Sie beim Anwesenheitsimport für neue Mitglieder auch den Mitgliederbereich."
+  },
+  "Импорт доступен владельцу хора с интернетом. Форматы XLSX, CSV, TSV. До 5 файлов, до 10 МБ каждый и до 20 МБ вместе; до 20 000 заполненных ячеек и 300 000 символов данных за запрос.": {
+    "ru": "Импорт доступен владельцу коллектива с интернетом. Форматы XLSX, CSV, TSV. До 5 файлов, до 10 МБ каждый и до 20 МБ вместе; до 20 000 заполненных ячеек и 300 000 символов данных за запрос.",
+    "en": "Import is available to the group owner with an internet connection. Supported formats: XLSX, CSV, TSV. Up to 5 files, up to 10 MB each and 20 MB in total; up to 20,000 filled cells and 300,000 characters of data per request.",
+    "de": "Der Import steht dem Teaminhaber mit Internetverbindung zur Verfügung. Formate: XLSX, CSV, TSV. Bis zu 5 Dateien mit jeweils höchstens 10 MB und insgesamt 20 MB; bis zu 20.000 ausgefüllte Zellen und 300.000 Datenzeichen pro Anfrage."
+  },
+  "Состав и дирижёры": {
+    "ru": "Состав и руководители",
+    "en": "Members and leaders",
+    "de": "Mitglieder und Gruppenleiter"
+  },
+  "Хористы, партии, паузы и история участия": {
+    "ru": "Участники, подгруппы, паузы и история участия",
+    "en": "Members, subgroups, breaks and membership history",
+    "de": "Mitglieder, Untergruppen, Pausen und Mitgliedschaftsverlauf"
+  },
+  "Как добавить хориста и указать его партию?": {
+    "ru": "Как добавить участника и указать его подгруппу?",
+    "en": "How do I add a member and specify their subgroup?",
+    "de": "Wie füge ich ein Mitglied hinzu und gebe seine Untergruppe an?"
+  },
+  "Откройте «Состав» → «Добавить хориста». Введите имя и фамилию.": {
+    "ru": "Откройте «Участники» → «Добавить участника». Введите имя и фамилию.",
+    "en": "Open “Members” → “Add member”. Enter the first name and surname.",
+    "de": "Öffnen Sie „Mitglieder“ → „Mitglied hinzufügen“. Geben Sie Vor- und Nachnamen ein."
+  },
+  "Укажите партию: «Сопрано», «Альт», «Тенор» или «Бас». Можно ввести свою партию или оставить поле пустым.": {
+    "ru": "Укажите подгруппу, выбрав её из списка или введя своё название. Поле можно оставить пустым.",
+    "en": "Choose an existing subgroup or enter a new name. You can also leave the field blank.",
+    "de": "Wählen Sie eine vorhandene Untergruppe oder geben Sie einen neuen Namen ein. Sie können das Feld auch leer lassen."
+  },
+  "После сохранения участник появится в составе. Счётчики сверху показывают активный состав по партиям и всего, а также число людей на паузе и на испытательном сроке.": {
+    "ru": "После сохранения участник появится в составе. Счётчики сверху показывают активный состав по подгруппам и всего, а также число людей на паузе и на испытательном сроке.",
+    "en": "After saving, the member will appear in the roster. The counters at the top show active members by subgroup and in total, as well as the number of people on a break and in a trial period.",
+    "de": "Nach dem Speichern erscheint die Person in der Mitgliederliste. Die Zähler oben zeigen die aktiven Mitglieder nach Untergruppe und insgesamt sowie die Anzahl der Personen in einer Pause oder Probezeit."
+  },
+  "Как найти хориста и отфильтровать состав по партии?": {
+    "ru": "Как найти участника и отфильтровать состав по подгруппе?",
+    "en": "How do I find a member and filter members by subgroup?",
+    "de": "Wie finde ich ein Mitglied und filtere die Mitglieder nach Untergruppe?"
+  },
+  "В «Составе» введите имя или фамилию в поле «Поиск по имени». Рядом нажмите «Сопрано», «Альт», «Тенор» или «Бас». Поиск и фильтр партии работают вместе.": {
+    "ru": "В разделе «Участники» введите имя или фамилию в поле «Поиск по имени». Чтобы сузить список, выберите подгруппу.",
+    "en": "Search by first or last name in the roster. Select a subgroup to narrow the results.",
+    "de": "Suchen Sie in der Liste nach Vor- oder Nachnamen. Wählen Sie eine Untergruppe, um die Ergebnisse einzugrenzen."
+  },
+  "Повторное нажатие выбранной партии снимает фильтр. Чтобы снова увидеть всех, также очистите поиск и при необходимости включите «Показать выбывших».": {
+    "ru": "Повторное нажатие выбранной подгруппы снимает фильтр. Чтобы снова увидеть всех, также очистите поиск и при необходимости включите «Показать выбывших».",
+    "en": "Selecting the same subgroup again removes the filter. To see everyone again, also clear the search and, if needed, enable “Show former members”.",
+    "de": "Erneutes Auswählen der gleichen Untergruppe hebt den Filter auf. Löschen Sie auch die Suche, um wieder alle zu sehen, und aktivieren Sie bei Bedarf „Ausgeschiedene anzeigen“."
+  },
+  "На широком экране карточки расположены в четыре колонки. Участники без партии или с собственной партией видны, когда фильтр партии снят.": {
+    "ru": "Чтобы увидеть все карточки, включая карточки с пустой подгруппой, снимите фильтр подгруппы.",
+    "en": "Clear the subgroup filter to see every profile, including profiles without a subgroup.",
+    "de": "Heben Sie den Untergruppenfilter auf, um alle Profile zu sehen, auch solche ohne Untergruppe."
+  },
+  "Состав хора: поиск, четыре фильтра партий, счётчики и карточки участников": {
+    "ru": "Состав группы: поиск, фильтры подгрупп, счётчики и карточки участников",
+    "en": "Roster with search, subgroup filters, totals and member cards",
+    "de": "Mitgliederliste mit Suche, Untergruppenfiltern, Summen und Mitgliederkarten"
+  },
+  "Поиск и фильтр партии работают вместе. Имена вымышленные.": {
+    "ru": "Поиск и фильтр подгруппы работают вместе. Имена вымышленные.",
+    "en": "Search and the subgroup filter work together. The names are fictional.",
+    "de": "Suche und Untergruppenfilter wirken gemeinsam. Die Namen sind erfunden."
+  },
+  "Как исправить имя или партию участника?": {
+    "ru": "Как исправить имя или подгруппу участника?",
+    "en": "How do I correct a member’s name or subgroup?",
+    "de": "Wie korrigiere ich den Namen oder die Untergruppe eines Mitglieds?"
+  },
+  "В «Составе» найдите участника и нажмите кнопку «⋯» в его карточке.": {
+    "ru": "В разделе «Участники» найдите участника и нажмите кнопку «⋯» в его карточке.",
+    "en": "Find the member in “Members” and select “⋯” on their card.",
+    "de": "Suchen Sie die Person unter „Mitglieder“ und wählen Sie „⋯“ auf ihrer Karte."
+  },
+  "Исправьте имя, фамилию или партию и сохраните. Прежние отметки останутся у этого участника.": {
+    "ru": "Исправьте имя, фамилию или подгруппу и сохраните. Прежние отметки останутся у этого участника.",
+    "en": "Correct the first name, surname or subgroup and save. Previous attendance marks remain with this member.",
+    "de": "Korrigieren Sie Vorname, Nachname oder Untergruppe und speichern Sie. Frühere Anwesenheitsmarkierungen bleiben dieser Person zugeordnet."
+  },
+  "Как оформить паузу, выбытие и возвращение в хор?": {
+    "ru": "Как оформить паузу, выбытие и возвращение в коллектив?",
+    "en": "How do I record a break, departure and return to the group?",
+    "de": "Wie erfasse ich eine Pause, einen Austritt und die Rückkehr in das Team?"
+  },
+  "В «Составе» нажмите на кнопку текущего статуса участника: «Активный», «Пауза» или «Выбыл».": {
+    "ru": "В разделе «Участники» нажмите на кнопку текущего статуса участника: «Активный», «Пауза» или «Выбыл».",
+    "en": "In “Members”, select the member’s current status button: “Active”, “On leave” or “Left the group”.",
+    "de": "Wählen Sie unter „Mitglieder“ die Schaltfläche mit dem aktuellen Status der Person: „Aktiv“, „Pausiert“ oder „Ausgeschieden“."
+  },
+  "Участник на испытательном сроке включается в спевки, но не в служения и выступления. Его кнопка «Активный» выделена жёлтым.": {
+    "ru": "Участник на испытательном сроке участвует во встречах, но не в мероприятия и другие события. Его кнопка «Активный» выделена жёлтым.",
+    "en": "A member in a trial period is included in meetings, but not in events or other events. Their “Active” button is highlighted in yellow.",
+    "de": "Ein Mitglied in der Probezeit wird bei Treffen berücksichtigt, jedoch nicht bei Terminen oder sonstigen Terminen. Seine Schaltfläche „Aktiv“ ist gelb hervorgehoben."
+  },
+  "Если участника нет в посещаемости, проверьте выбранную партию, тип встречи, дату вступления и периоды участия.": {
+    "ru": "Если участника нет в посещаемости, проверьте выбранную подгруппу, тип встречи, дату вступления и периоды участия.",
+    "en": "If a member is missing from attendance, check the selected subgroup, event type, joining date and membership periods.",
+    "de": "Wenn eine Person in der Anwesenheit fehlt, prüfen Sie die ausgewählte Untergruppe, die Terminart, das Eintrittsdatum und die Mitgliedschaftszeiträume."
+  },
+  "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре старой спевки; их прежние отметки смотрите в «Статистике».": {
+    "ru": "Экран отметок показывает тех, кто активен сейчас и участвовал на дату встречи. Участники на текущей паузе и выбывшие скрыты даже при просмотре старой встречи; их прежние отметки смотрите в «Статистике».",
+    "en": "The attendance screen shows people who are active now and were members on the event date. Members currently on a break or who have left are hidden even when viewing an old meeting; see their previous marks in “Statistics”.",
+    "de": "Die Anwesenheitsansicht zeigt Personen, die derzeit aktiv sind und am Datum des Termins zur Besetzung gehörten. Personen, die aktuell pausieren oder ausgeschieden sind, bleiben auch bei einem früheren Treffen ausgeblendet; frühere Markierungen finden Sie unter „Statistik“."
+  },
+  "Как добавить, переименовать или убрать дирижёра?": {
+    "ru": "Как добавить, переименовать или убрать руководителя?",
+    "en": "How do I add, rename or remove a leader?",
+    "de": "Wie füge ich einen Gruppenleiter hinzu, benenne ihn um oder entferne ihn?"
+  },
+  "Откройте «Состав» и прокрутите до блока «Дирижёры». В новом хоре список пуст. Здесь появляются только добавленные вами имена и дирижёры из репертуара этого хора. Введите одно имя и нажмите «Добавить дирижёра».": {
+    "ru": "Откройте «Участники» и прокрутите до блока «Руководители». В новом коллективе список пуст. Здесь появляются только добавленные вами имена и руководители из журнала участий этого коллектива. Введите одно имя и нажмите «Добавить руководителя».",
+    "en": "Open “Members” and scroll to “Leaders”. The list is empty for a new group. It contains only names you have added and leaders from this group’s activity log. Enter one name and select “Add leader”.",
+    "de": "Öffnen Sie „Mitglieder“ und scrollen Sie zu „Gruppenleiter“. Bei einem neuen Team ist die Liste leer. Hier erscheinen nur von Ihnen hinzugefügte Namen und Gruppenleiter aus dem Programm dieses Teams. Geben Sie einen Namen ein und wählen Sie „Gruppenleiter hinzufügen“."
+  },
+  "Имена появятся в подсказках поля «Дирижер» при заполнении хорового репертуара.": {
+    "ru": "Имена появятся в подсказках поля «Руководитель» при заполнении журнала участий коллектива.",
+    "en": "The names will appear as suggestions in the “Leader” field when entering activity log.",
+    "de": "Die Namen erscheinen beim Eintragen des Programms als Vorschläge im Feld „Gruppenleiter“."
+  },
+  "Для исправления нажмите карандаш, измените имя и сохраните. Имя обновится также в ранее внесённом репертуаре.": {
+    "ru": "Для исправления нажмите карандаш, измените имя и сохраните. Имя обновится также в ранее внесённом журнале участий.",
+    "en": "To correct a name, select the pencil, edit the name and save. The name will also update in previously entered activity log.",
+    "de": "Wählen Sie zum Korrigieren den Stift, ändern Sie den Namen und speichern Sie. Der Name wird auch im bereits eingetragenen Programm aktualisiert."
+  },
+  "Корзинка убирает дирижёра из списка выбора после подтверждения. Прошлые исполнения и статистика сохраняются.": {
+    "ru": "Корзинка убирает руководителя из списка выбора после подтверждения. Прошлые участия и статистика сохраняются.",
+    "en": "After confirmation, the bin icon removes the leader from the selection list. Past contributions and statistics are preserved.",
+    "de": "Das Papierkorbsymbol entfernt den Gruppenleiter nach Bestätigung aus der Auswahlliste. Frühere Beteiligungen und Statistiken bleiben erhalten."
+  },
+  "Список дирижёров не даёт доступа к кабинету. Помощников приглашают отдельно в настройках. Чтобы помощник управлял дирижёрами, ему нужны просмотр «Состава» и редактирование «Исполняемого репертуара». Регенты и пианисты общего пения имеют свои списки.": {
+    "ru": "Чтобы помощник мог управлять списком руководителей, дайте ему доступ на просмотр раздела «Участники» и редактирование раздела «Участия». Помощников приглашают в настройках. Регенты и пианисты общего пения ведутся отдельно.",
+    "en": "To let an assistant manage leaders, grant view access to Members and edit access to Participation. Invite assistants in Settings. Congregational singing has separate lists of song leaders and pianists.",
+    "de": "Damit Assistenten die Liste der Gruppenleiter pflegen können, brauchen sie Leserechte für „Mitglieder“ und Bearbeitungsrechte für „Beteiligungen“. Assistenten werden in den Einstellungen eingeladen. Vorsänger und Pianisten werden im Gemeindegesang separat geführt."
+  },
+  "Расписание и посещаемость": {
+    "ru": "Расписание и посещаемость",
+    "en": "Schedule and attendance",
+    "de": "Terminplan und Anwesenheit"
+  },
+  "Как настроить регулярные спевки один или два раза в неделю?": {
+    "ru": "Как настроить регулярные встречи один или два раза в неделю?",
+    "en": "How do I schedule regular meetings once or twice a week?",
+    "de": "Wie plane ich regelmäßige Treffen einmal oder zweimal pro Woche?"
+  },
+  "Владелец коллектива открывает «Настройки» → «Регулярные спевки» → «Выбрать дни недели» или «Изменить расписание».": {
+    "ru": "Владелец коллектива открывает «Настройки» → «Регулярные встречи» → «Выбрать дни недели» или «Изменить расписание».",
+    "en": "The group owner opens “Settings” → “Regular meetings” → “Choose weekdays” or “Edit schedule”.",
+    "de": "Der Teaminhaber öffnet „Einstellungen“ → „Regelmäßige Treffen“ → „Wochentage auswählen“ oder „Zeitplan ändern“."
+  },
+  "Выберите первый день и, если нужно, второй. Для одной спевки оставьте «Один раз в неделю» во втором поле.": {
+    "ru": "Выберите первый день и, если нужно, второй. Для одной встречи оставьте «Один раз в неделю» во втором поле.",
+    "en": "Choose the first day and, if needed, a second. For one meeting, leave “Once a week” in the second field.",
+    "de": "Wählen Sie den ersten Tag und bei Bedarf einen zweiten. Lassen Sie für ein Treffen im zweiten Feld „Einmal pro Woche“ ausgewählt."
+  },
+  "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Спевки появятся автоматически.": {
+    "ru": "Задайте общее время и дату начала действия — сегодня или позже — и сохраните. Встречи появятся автоматически.",
+    "en": "Set the shared time and a start date of today or later, then save. Meetings will appear automatically.",
+    "de": "Legen Sie die gemeinsame Uhrzeit und ein Startdatum ab heute fest und speichern Sie. Die Treffen erscheinen automatisch."
+  },
+  "При смене дней задайте новое расписание с нужной даты. Ранее действовавшие правила и внесённые отметки сохраняются.": {
+    "ru": "При смене дней задайте новое расписание с нужной даты. Ранее действовавшие правила и внесённые отметки сохраняются.",
+    "en": "When changing weekdays, set a new schedule starting on the required date. Previous rules and recorded attendance marks are preserved.",
+    "de": "Legen Sie bei einem Wechsel der Wochentage einen neuen Terminplan ab dem gewünschten Datum fest. Frühere Regeln und eingetragene Anwesenheitsmarkierungen bleiben erhalten."
+  },
+  "Для разовых встреч и прошлых дат используйте добавление встречи. Часовой пояс коллектива задаётся в блоке «Коллектив» и определяет, какой день приложение считает сегодняшним.": {
+    "ru": "Для разовых встреч и прошлых дат используйте добавление встречи. Часовой пояс коллектива задаётся в блоке «Коллектив» и определяет, какой день приложение считает сегодняшним.",
+    "en": "For one-off events and past dates, use Add event. The group’s time zone is set in the “Group” section and determines which day the app treats as today.",
+    "de": "Verwenden Sie für einmalige Termine und vergangene Daten die Funktion zum Hinzufügen eines Termins. Die Zeitzone des Teams wird im Bereich „Gruppe“ festgelegt und bestimmt, welchen Tag die App als heute betrachtet."
+  },
+  "Как добавить разовую спевку, собрание или выступление?": {
+    "ru": "Как добавить разовую встречу, мероприятие или другое событие?",
+    "en": "How do I add a one-off meeting, event or other event?",
+    "de": "Wie füge ich ein einmaliges Treffen, einen Termin oder einen sonstigen Termin hinzu?"
+  },
+  "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Спевка» или «Собрание». Нажатие на число или свободное место календарной ячейки также открывает форму спевки с этой датой.": {
+    "ru": "В «Посещаемости» нажмите плюс рядом с месяцем и выберите «Встреча» или «Мероприятие». Нажатие на число или свободное место календарной ячейки также открывает форму встречи с этой датой.",
+    "en": "In “Attendance”, select the plus next to the month and choose “Meeting” or “Event”. Selecting a day number or an empty area of a calendar cell also opens the meeting form with that date.",
+    "de": "Wählen Sie unter „Anwesenheit“ das Plus neben dem Monat und anschließend „Treffen“ oder „Termin“. Ein Tippen auf die Tageszahl oder einen freien Bereich des Kalenderfelds öffnet ebenfalls das Terminformular mit diesem Datum."
+  },
+  "Проверьте название, дату и время. При необходимости раскройте «Тип встречи» и выберите «Выступление». Нажмите «Добавить».": {
+    "ru": "Проверьте название, дату и время. При необходимости раскройте «Тип встречи» и выберите «Другое событие». Нажмите «Добавить».",
+    "en": "Check the name, date and time. If needed, expand “Event type” and choose “Other event”. Select “Add”.",
+    "de": "Prüfen Sie Name, Datum und Uhrzeit. Öffnen Sie bei Bedarf „Terminart“ und wählen Sie „Sonstiger Termin“. Tippen Sie auf „Hinzufügen“."
+  },
+  "Спевку или собрание можно добавить и из «Исполняемого репертуара»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись репертуара, не меняя отметки посещаемости.": {
+    "ru": "Встречу или мероприятие можно добавить и из раздела «Участия»: кнопками над календарём либо плюсом у выбранной даты. У владельца и помощника с правом редактировать посещаемость создаётся общая встреча; помощник без этого права добавляет запись журнала участий, не меняя отметки посещаемости.",
+    "en": "You can also add a meeting or event from “Participation”, using the buttons above the calendar or the plus beside the selected date. For owners and assistants allowed to edit attendance, this creates a shared event; an assistant without that permission adds an activity log entry without changing attendance marks.",
+    "de": "Sie können ein Treffen oder einen Termin auch unter „Beteiligungen“ hinzufügen: mit den Schaltflächen über dem Kalender oder dem Plus am ausgewählten Datum. Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit entsteht ein gemeinsamer Termin; Assistenten ohne dieses Recht fügen einen Programmeintrag hinzu, ohne Anwesenheitsmarkierungen zu ändern."
+  },
+  "Кнопки партий показывают только выбранную партию. Повторное нажатие той же партии возвращает всех участников.": {
+    "ru": "Кнопки подгрупп показывают только выбранную подгруппу. Повторное нажатие той же подгруппы возвращает всех участников.",
+    "en": "Subgroup buttons show only the selected part. Selecting the same part again brings back all members.",
+    "de": "Die Untergruppentasten zeigen nur die gewählte Untergruppe. Erneutes Auswählen derselben Untergruppe zeigt wieder alle Mitglieder."
+  },
+  "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами партий и завершением спевки": {
+    "ru": "Пример карточек посещаемости с кнопками «Был», «Не был», фильтрами подгрупп и завершением встречи",
+    "en": "Example attendance cards with “Present” and “Absent” buttons, subgroup filters and meeting completion",
+    "de": "Beispiel für Anwesenheitskarten mit „Anwesend“ und „Abwesend“, Untergruppenfiltern und Terminabschluss"
+  },
+  "Кнопка относится ко всему ожидаемому составу встречи, даже если сейчас выбран фильтр одной партии. Уже поставленные отметки сохраняются.": {
+    "ru": "Кнопка относится ко всему ожидаемому составу встречи, даже если сейчас выбран фильтр одной подгруппы. Уже поставленные отметки сохраняются.",
+    "en": "The button applies to everyone expected at the event, even if a single subgroup is currently selected. Existing marks are preserved.",
+    "de": "Die Schaltfläche gilt für die gesamte erwartete Besetzung des Termins, auch wenn gerade nur eine Untergruppe gefiltert ist. Bereits gesetzte Markierungen bleiben erhalten."
+  },
+  "Владелец включает «Учитывать опоздания» в «Настройках» → «Коллектив» и сохраняет настройку.": {
+    "ru": "Владелец включает «Учитывать опоздания» в «Настройках» → «Коллектив» и сохраняет настройку.",
+    "en": "The owner enables “Track late arrivals” in “Settings” → “Group” and saves the setting.",
+    "de": "Der Inhaber aktiviert „Verspätungen erfassen“ unter „Einstellungen“ → „Gruppe“ und speichert die Einstellung."
+  },
+  "Зачем завершать спевку и можно ли исправлять её позже?": {
+    "ru": "Зачем завершать встречу и можно ли исправлять её позже?",
+    "en": "Why complete a meeting, and can I correct it later?",
+    "de": "Warum sollte ich ein Treffen abschließen und kann ich es später korrigieren?"
+  },
+  "После проверки отметок нажмите «Завершить спевку» в карточке встречи.": {
+    "ru": "После проверки отметок нажмите «Завершить встречу» в карточке встречи.",
+    "en": "After checking the marks, select “Finish meeting” on the event card.",
+    "de": "Wählen Sie nach Prüfung der Markierungen „Treffen abschließen“ auf der Terminkarte."
+  },
+  "Введите обязательную причину и подтвердите. Встреча останется в календаре, но не снизит посещаемость; её хоровой репертуар также исключится из статистики исполнений.": {
+    "ru": "Укажите причину и подтвердите отмену. Встреча останется в календаре. Отмена не повлияет на процент посещаемости, а записи этой встречи будут исключены из статистики участий.",
+    "en": "Enter the reason and confirm the cancellation. The event stays in the calendar. The cancellation does not affect the attendance rate, and its entries are excluded from participation statistics.",
+    "de": "Geben Sie einen Grund an und bestätigen Sie die Absage. Der Termin bleibt im Kalender. Die Absage wirkt sich nicht auf die Anwesenheitsquote aus. Die Einträge des Termins zählen nicht zur Beteiligungsstatistik."
+  },
+  "Для восстановления откройте ту же встречу → «⋯» → «Восстановить спевку». Старые отметки сохранятся.": {
+    "ru": "Для восстановления откройте ту же встречу → «⋯» → «Восстановить встречу». Старые отметки сохранятся.",
+    "en": "To restore it, open the same event → “⋯” → “Restore meeting”. Previous marks are preserved.",
+    "de": "Öffnen Sie zur Wiederherstellung denselben Termin → „⋯“ → „Treffen wiederherstellen“. Frühere Markierungen bleiben erhalten."
+  },
+  "Исполняемый репертуар хора": {
+    "ru": "Участия коллектива",
+    "en": "Participation",
+    "de": "Beteiligungen"
+  },
+  "Произведения, подсказки, исправления и отчёты": {
+    "ru": "Участия, подсказки, исправления и отчёты",
+    "en": "Activities, suggestions, corrections and reports",
+    "de": "Beiträge, Vorschläge, Korrekturen und Berichte"
+  },
+  "Как пользоваться календарём хорового репертуара?": {
+    "ru": "Как пользоваться календарём журнала участий коллектива?",
+    "en": "How do I use the activity log calendar?",
+    "de": "Wie verwende ich den Kalender des Programms?"
+  },
+  "Откройте «Исполняемый репертуар». На телефоне показан один месяц, на компьютере — два последовательных месяца.": {
+    "ru": "Откройте «Участия». На телефоне показан один месяц, на компьютере — два последовательных месяца.",
+    "en": "Open “Participation”. A phone shows one month; a computer shows two consecutive months.",
+    "de": "Öffnen Sie „Beteiligungen“. Auf dem Smartphone wird ein Monat angezeigt, am Computer zwei aufeinanderfolgende Monate."
+  },
+  "В календаре показаны воскресенья, дни спевок и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.": {
+    "ru": "В календаре показаны воскресенья, дни встреч и сохранённые встречи вне расписания. Нажмите дату, чтобы открыть редактор под календарём.",
+    "en": "The calendar shows Sundays, meeting days and saved events outside the schedule. Select a date to open the editor below the calendar.",
+    "de": "Der Kalender zeigt Sonntage, Wochentage und gespeicherte Termine außerhalb des Terminplans. Wählen Sie ein Datum, um den Editor unter dem Kalender zu öffnen."
+  },
+  "Если в этот день несколько встреч, выберите нужную над списком произведений. Значки проведения и отмены соответствуют посещаемости.": {
+    "ru": "Если в этот день несколько встреч, выберите нужную над списком участий. Значки проведения и отмены соответствуют посещаемости.",
+    "en": "If there are several events that day, choose the right one above the list of activities. Completion and cancellation icons match attendance.",
+    "de": "Falls es an diesem Tag mehrere Termine gibt, wählen Sie den passenden über der Liste der Beiträge. Die Symbole für Durchführung und Absage entsprechen der Anwesenheit."
+  },
+  "Как записать произведения, дирижёра и примечание с автосохранением?": {
+    "ru": "Как записать участия, руководителя и примечание с автосохранением?",
+    "en": "How do I enter activities, a leader and a note with automatic saving?",
+    "de": "Wie trage ich Beiträge, Gruppenleiter und eine Notiz mit automatischer Speicherung ein?"
+  },
+  "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить спевку» / «Добавить собрание» над календарём.": {
+    "ru": "Выберите дату и встречу. Если встречи ещё нет, нажмите плюс у даты либо «Добавить встречу» / «Добавить мероприятие» над календарём.",
+    "en": "Choose a date and event. If the event does not exist yet, select the plus beside the date or “Add meeting” / “Add event” above the calendar.",
+    "de": "Wählen Sie Datum und Termin. Falls es den Termin noch nicht gibt, wählen Sie das Plus am Datum oder „Treffen hinzufügen“ / „Termin hinzufügen“ über dem Kalender."
+  },
+  "Нажмите «Добавить произведение», введите название или выберите подсказку. В поле «Дирижер» укажите имя для этой строки.": {
+    "ru": "Нажмите «Добавить участие», введите название или выберите подсказку. В поле «Руководитель» укажите имя для этой строки.",
+    "en": "Select “Add activity”, enter a title or choose a suggestion. In the “Leader” field, enter the name for that row.",
+    "de": "Wählen Sie „Beitrag hinzufügen“, geben Sie einen Titel ein oder wählen Sie einen Vorschlag. Tragen Sie im Feld „Gruppenleiter“ den Namen für diese Zeile ein."
+  },
+  "Добавьте остальные произведения в нужной последовательности. Общее примечание к встрече можно написать под таблицей.": {
+    "ru": "Добавьте остальные участия в нужной последовательности. Общее примечание к встрече можно написать под таблицей.",
+    "en": "Add the remaining activities in the desired order. You can write a general note for the event below the table.",
+    "de": "Fügen Sie die übrigen Beiträge in der gewünschten Reihenfolge hinzu. Unter der Tabelle können Sie eine allgemeine Notiz zum Termin eintragen."
+  },
+  "Изменения сохраняются автоматически после короткой паузы ввода или выхода из поля. Дождитесь надписи «Сохранено автоматически». Чтобы убрать произведение, очистите его название.": {
+    "ru": "Изменения сохраняются автоматически после короткой паузы ввода или выхода из поля. Дождитесь надписи «Сохранено автоматически». Чтобы убрать участие, очистите его название.",
+    "en": "Changes save automatically after a short pause in typing or when you leave the field. Wait for “Saved automatically”. To remove an activity, clear its title.",
+    "de": "Änderungen werden nach einer kurzen Eingabepause oder beim Verlassen des Felds automatisch gespeichert. Warten Sie auf „Automatisch gespeichert“. Löschen Sie zum Entfernen eines Beitrags seinen Titel."
+  },
+  "Кнопка «Сохранить репертуар» больше не нужна. Проверяйте статус под примечанием: надпись «Сохранено» в верхней полосе не подтверждает сохранение черновика. Перед переходом к другой дате приложение завершает сохранение. При ошибке ввод остаётся на экране: проверьте связь и нажмите «Повторить».": {
+    "ru": "Кнопка «Сохранить журнал участий» больше не нужна. Проверяйте статус под примечанием: надпись «Сохранено» в верхней полосе не подтверждает сохранение черновика. Перед переходом к другой дате приложение завершает сохранение. При ошибке ввод остаётся на экране: проверьте связь и нажмите «Повторить».",
+    "en": "The “Save activity log” button is no longer needed. Check the status below the note: “Saved” in the top bar does not confirm that the draft has been saved. The app finishes saving before moving to another date. If an error occurs, your input stays on screen: check the connection and select “Retry”.",
+    "de": "Die Schaltfläche „Programm speichern“ wird nicht mehr benötigt. Prüfen Sie den Status unter der Notiz: „Gespeichert“ in der oberen Leiste bestätigt nicht die Speicherung des Entwurfs. Vor dem Wechsel zu einem anderen Datum schließt die App das Speichern ab. Bei einem Fehler bleiben die Eingaben sichtbar: Prüfen Sie die Verbindung und wählen Sie „Erneut versuchen“."
+  },
+  "Редактор хорового репертуара с произведениями, дирижёрами, примечанием и статусом «Сохранено автоматически»": {
+    "ru": "Редактор журнала участий коллектива с участиями, руководителями, примечанием и статусом «Сохранено автоматически»",
+    "en": "Activity log editor with activities, leaders, a note and the “Saved automatically” status",
+    "de": "Editor des Programms mit Beiträgen, Gruppenleitern, Notiz und dem Status „Automatisch gespeichert“"
+  },
+  "Произведения, дирижёры и примечание сохраняются автоматически. Имена вымышленные.": {
+    "ru": "Участия, руководители и примечание сохраняются автоматически. Имена вымышленные.",
+    "en": "Activities, leaders and the note save automatically. The names are fictional.",
+    "de": "Beiträge, Gruppenleiter und Notiz werden automatisch gespeichert. Die Namen sind erfunden."
+  },
+  "Откуда берутся подсказки названий хоровых произведений?": {
+    "ru": "Откуда берутся подсказки названий участий коллектива?",
+    "en": "Where do group activity title suggestions come from?",
+    "de": "Woher stammen die Titelvorschläge für Beiträge?"
+  },
+  "Начните вводить первые слова названия. Подсказки используют общий справочник сборников, личный словарь вашего аккаунта и названия выбранного хора.": {
+    "ru": "Начните вводить первые слова названия. Подсказки используют общий справочник сборников, личный словарь вашего аккаунта и названия выбранного коллектива.",
+    "en": "Start typing the first words of the title. Suggestions use the shared songbook catalogue, your account’s personal dictionary and titles from the selected group.",
+    "de": "Geben Sie die ersten Wörter des Titels ein. Die Vorschläge stammen aus dem gemeinsamen Liederbuchverzeichnis, dem persönlichen Wörterbuch Ihres Kontos und den Titeln des ausgewählten Teams."
+  },
+  "В справочнике есть тома 1–3 и произведения А. М. Гантовника. При выборе номера сборника сохраняется название с обозначением тома и номера.": {
+    "ru": "В справочнике есть тома 1–3 и участия А. М. Гантовника. При выборе номера сборника сохраняется название с обозначением тома и номера.",
+    "en": "The catalogue includes volumes 1–3 and works by A. M. Gantovnik. When you select a songbook number, the title is saved with its volume and number.",
+    "de": "Das Verzeichnis enthält die Bände 1–3 und Beiträge von A. M. Gantovnik. Bei Auswahl einer Liederbuchnummer wird der Titel mit Band und Nummer gespeichert."
+  },
+  "Если подходящего произведения нет, введите своё название и дождитесь автоматического сохранения. Оно будет предлагаться в дальнейшем, в том числе в других ваших коллективах.": {
+    "ru": "Если подходящего участия нет, введите своё название и дождитесь автоматического сохранения. Оно будет предлагаться в дальнейшем, в том числе в других ваших коллективах.",
+    "en": "If the activity is not listed, enter your own title and wait for automatic saving. It will be suggested in future, including in your other groups.",
+    "de": "Falls der passende Beitrag fehlt, geben Sie einen eigenen Titel ein und warten Sie auf die automatische Speicherung. Er wird künftig auch in Ihren anderen Teams vorgeschlagen."
+  },
+  "В «Исполняемом репертуаре» откройте вкладку «Общий репертуар» и найдите произведение.": {
+    "ru": "В разделе «Участия» откройте вкладку «Список участий» и найдите участие.",
+    "en": "In “Participation”, open the “Activity list” tab and find the activity.",
+    "de": "Öffnen Sie unter „Beteiligungen“ den Reiter „Aktivitätenliste“ und suchen Sie den Beitrag."
+  },
+  "Нажмите «Сохранить во всём календаре». Название изменится во всех годах выбранного хора, включая будущие записи; даты, дирижёры и примечания сохранятся.": {
+    "ru": "Нажмите «Сохранить во всём календаре». Название изменится во всех годах выбранного коллектива, включая будущие записи; даты, руководители и примечания сохранятся.",
+    "en": "Select “Save throughout calendar”. The title changes in every year for the selected group, including future entries; dates, leaders and notes are preserved.",
+    "de": "Wählen Sie „Im gesamten Kalender speichern“. Der Titel ändert sich für alle Jahre des ausgewählten Teams, einschließlich zukünftiger Einträge; Daten, Gruppenleiter und Notizen bleiben erhalten."
+  },
+  "Если выбрано название уже существующего произведения, появится предупреждение и кнопка «Объединить и сохранить». Подтверждайте только если это действительно одно произведение.": {
+    "ru": "Если выбрано название уже существующего участия, появится предупреждение и кнопка «Объединить и сохранить». Подтверждайте только если это действительно одно участие.",
+    "en": "If you choose the title of an existing activity, a warning and “Merge and save” appear. Confirm only if they really are the same activity.",
+    "de": "Wenn Sie den Titel eines bereits vorhandenen Beitrags wählen, erscheinen eine Warnung und „Zusammenführen und speichern“. Bestätigen Sie nur, wenn es tatsächlich derselbe Beitrag ist."
+  },
+  "После объединения повтор в одной встрече считается один раз. Изменение не переименовывает произведения других хоров или общий справочник сборников.": {
+    "ru": "После объединения повтор в одной встрече считается один раз. Изменение не переименовывает участия других коллективов или общий справочник сборников.",
+    "en": "After merging, repeated entries within one event count once. This change does not rename activities in other groups or in the shared songbook catalogue.",
+    "de": "Nach dem Zusammenführen zählt eine Wiederholung innerhalb eines Termins nur einmal. Die Änderung benennt keine Beiträge in anderen Teams oder im gemeinsamen Liederbuchverzeichnis um."
+  },
+  "Чем удаление произведения отличается от удаления встречи?": {
+    "ru": "Чем удаление участия отличается от удаления встречи?",
+    "en": "How does removing an activity differ from deleting an event?",
+    "de": "Wie unterscheidet sich das Entfernen eines Beitrags vom Löschen eines Termins?"
+  },
+  "Чтобы убрать только одну песню, очистите её название в редакторе и дождитесь автоматического сохранения. Остальные произведения и встреча сохранятся.": {
+    "ru": "Чтобы убрать одну запись, очистите её название и дождитесь автоматического сохранения. Другие записи этой встречи сохранятся.",
+    "en": "To remove one entry, clear its title and wait for autosave. The other entries for this event are kept.",
+    "de": "Um einen einzelnen Eintrag zu entfernen, löschen Sie seinen Titel und warten Sie auf die automatische Speicherung. Die übrigen Einträge für diesen Termin bleiben erhalten."
+  },
+  "У владельца и помощника с правом редактировать посещаемость кнопка «Удалить встречу» под редактором удаляет встречу и её репертуар из обоих связанных календарей. Прочитайте предупреждение и подтвердите удаление. Прежние отметки сохраняются в архиве и исключаются из статистики.": {
+    "ru": "У владельца и помощника с правом редактировать посещаемость кнопка «Удалить встречу» под редактором удаляет встречу и её журнал участий из обоих связанных календарей. Прочитайте предупреждение и подтвердите удаление. Прежние отметки сохраняются в архиве и исключаются из статистики.",
+    "en": "For owners and assistants allowed to edit attendance, “Delete event” below the editor deletes the event and its activity log from both linked calendars. Read the warning and confirm deletion. Previous attendance marks are kept in the archive and excluded from statistics.",
+    "de": "Für Inhaber und Assistenten mit Bearbeitungsrechten für die Anwesenheit löscht „Termin löschen“ unter dem Editor den Termin und sein Programm aus beiden verknüpften Kalendern. Lesen Sie die Warnung und bestätigen Sie das Löschen. Frühere Anwesenheitsmarkierungen bleiben im Archiv erhalten und werden aus der Statistik ausgeschlossen."
+  },
+  "У редактора репертуара без права редактировать посещаемость кнопка называется «Удалить запись репертуара». Она удаляет только репертуар; встреча посещаемости и её отметки сохраняются.": {
+    "ru": "У редактора журнала участий без права редактировать посещаемость кнопка называется «Удалить запись журнала участий». Она удаляет только журнал участий; встреча посещаемости и её отметки сохраняются.",
+    "en": "For an activity log editor without permission to edit attendance, the button is called “Delete activity log entry”. It deletes only the activity log; the attendance event and its marks are preserved.",
+    "de": "Für Programmbearbeiter ohne Bearbeitungsrecht für die Anwesenheit heißt die Schaltfläche „Programmeintrag löschen“. Sie löscht nur das Programm; der Anwesenheitstermin und seine Markierungen bleiben erhalten."
+  },
+  "Название исчезает из общего репертуара, когда вы удаляете его из последней встречи.": {
+    "ru": "Название исчезает из общего журнала участий, когда вы удаляете его из последней встречи.",
+    "en": "A title disappears from the activity log when you remove it from its last event.",
+    "de": "Ein Titel verschwindet aus dem GesamtProgramm, sobald Sie ihn aus seinem letzten Termin entfernen."
+  },
+  "Как смотреть статистику произведений и дирижёров?": {
+    "ru": "Как посмотреть статистику по названиям и руководителям?",
+    "en": "How do I view statistics by activity and group leader?",
+    "de": "Wie sehe ich die Statistik nach Aktivität und Gruppenleitung?"
+  },
+  "Откройте «Исполняемый репертуар» → «Статистика». Выберите «Произведения» или «Дирижёры», затем год.": {
+    "ru": "Откройте «Участия» → «Статистика». Выберите «Участия» или «Руководители», затем год.",
+    "en": "Open “Participation” → “Statistics”. Choose “Activities” or “Leaders”, then the year.",
+    "de": "Öffnen Sie „Beteiligungen“ → „Statistik“. Wählen Sie „Beiträge“ oder „Gruppenleiter“ und danach das Jahr."
+  },
+  "«Произведения» показывает число собраний и спевок по каждой песне. Встречи считаются отдельно, а повтор песни внутри одной встречи — один раз.": {
+    "ru": "Для каждого названия видно, сколько раз оно встречалось на встречах и на мероприятиях. Повтор названия в одной встрече учитывается один раз.",
+    "en": "For each activity, you can see how often it was recorded at meetings and events. Repeated entries for the same activity in one event count once.",
+    "de": "Für jede Aktivität sehen Sie, wie oft sie bei Treffen und Veranstaltungen eingetragen wurde. Mehrfache Einträge derselben Aktivität an einem Termin zählen einmal."
+  },
+  "«Дирижёры» показывает количество песен и разных произведений на спевках и собраниях. Если в записи указано несколько дирижёров, песня учитывается у каждого.": {
+    "ru": "В отчёте по руководителям видны общее число записей и число разных названий. Если за запись отвечали несколько человек, она учитывается у каждого.",
+    "en": "The leaders report shows the total number of entries and the number of distinct activities. If several leaders are listed for an entry, each gets credit for it.",
+    "de": "Der Bericht zu den Gruppenleitern zeigt die Zahl der Einträge sowie die Zahl der unterschiedlichen Aktivitäten. Sind für einen Eintrag mehrere Personen verantwortlich, wird er jeder von ihnen zugerechnet."
+  },
+  "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «хор не участвовал» исключаются. Спевки и исполнения на собраниях показаны раздельно.": {
+    "ru": "Учитываются записи до сегодняшнего дня включительно. Будущие и отменённые встречи, а также архивные записи «коллектив не участвовал» исключаются. Встречи и участия на мероприятиях показаны раздельно.",
+    "en": "Entries up to and including today are counted. Future and cancelled events, as well as archived “group did not participate” entries, are excluded. Meetings and contributions at events are shown separately.",
+    "de": "Einträge bis einschließlich heute werden berücksichtigt. Zukünftige und abgesagte Termine sowie Archiveinträge „Gruppe hat nicht teilgenommen“ sind ausgeschlossen. Treffen und Beteiligungen in Terminen werden getrennt angezeigt."
+  },
+  "Как найти давно не исполнявшиеся произведения и всю историю?": {
+    "ru": "Как посмотреть историю и найти участия, которые давно не повторялись?",
+    "en": "How do I view the full history and find activities that have not been repeated recently?",
+    "de": "Wie sehe ich frühere Beiträge und finde heraus, welche länger nicht wiederholt wurden?"
+  },
+  "В статистике репертуара выберите «Давно не пели». Здесь показаны произведения, последнее исполнение которых на собрании было больше полугода назад.": {
+    "ru": "В статистике откройте список редких участий. В нём собраны названия, у которых последняя дата участия на мероприятиях была больше полугода назад.",
+    "en": "Open the list of activities with no recent entries. It shows activities last recorded at events more than six months ago.",
+    "de": "Die Liste der länger zurückliegenden Aktivitäten in der Statistik zeigt Titel, die vor mehr als sechs Monaten zum letzten Mal bei Veranstaltungen eingetragen wurden."
+  },
+  "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее исполнение и последняя спевка.": {
+    "ru": "Этот список использует всю историю, а не выбранный год. В нём рядом указаны последнее участие и последняя встреча.",
+    "en": "This list uses the entire history, not the selected year. It shows the last participation and last meeting side by side.",
+    "de": "Diese Liste verwendet den gesamten Verlauf statt des ausgewählten Jahres. Sie zeigt die letzte Beteiligung und das letzte Treffen nebeneinander."
+  },
+  "Для полного перечня перейдите в «Общий репертуар»: он показывает все внесённые названия, счётчики спевок и собраний за всю историю и последнее исполнение.": {
+    "ru": "В общем списке участий видны все названия, число записей за всю историю и дата последнего участия.",
+    "en": "The activity list shows every title, counts across the full history and the date of the most recent contribution.",
+    "de": "Die Aktivitätenliste zeigt alle Titel, die Anzahl der Einträge über den gesamten Zeitraum und das Datum der letzten Beteiligung."
+  },
+  "Служения, номера песен, регенты и пианисты": {
+    "ru": "Мероприятия, номера песен, регенты и пианисты",
+    "en": "Events, song numbers, song leaders and pianists",
+    "de": "Termine, Liednummern, Vorsänger und Pianisten"
+  },
+  "Это самостоятельный календарь общего пения. Он не меняет посещаемость и репертуар хора. Воскресные числа выделены красным.": {
+    "ru": "Это самостоятельный календарь общего пения. Он не меняет посещаемость и журнал участий коллектива. Воскресные числа выделены красным.",
+    "en": "This is an independent congregational singing calendar. It does not change group attendance or activity log. Sunday dates are highlighted in red.",
+    "de": "Dies ist ein eigenständiger Kalender für den Gemeindegesang. Er verändert weder die Anwesenheit noch das Programm des Teams. Sonntagszahlen sind rot hervorgehoben."
+  },
+  "Дождитесь «Сохранено автоматически». Сохранённое свободное название запомнится в личном словаре общего пения и будет доступно после перезагрузки и в других ваших коллективах.": {
+    "ru": "Дождитесь «Сохранено автоматически». Сохранённое свободное название запомнится в личном словаре общего пения и будет доступно после перезагрузки и в других ваших коллективах.",
+    "en": "Wait for “Saved automatically”. A saved custom title is remembered in your personal congregational singing dictionary and remains available after reloading and in your other groups.",
+    "de": "Warten Sie auf „Automatisch gespeichert“. Ein gespeicherter frei eingegebener Titel wird in Ihrem persönlichen Wörterbuch für Gemeindegesang hinterlegt und bleibt nach dem Neuladen sowie in Ihren anderen Teams verfügbar."
+  },
+  "Номера продолжают обращаться к «1 Тому». Подсказки хорового репертуара и других сборников не подмешиваются в список названий общего пения.": {
+    "ru": "Номера продолжают обращаться к «1 Тому». Подсказки журнала участий коллектива и других сборников не подмешиваются в список названий общего пения.",
+    "en": "Numbers still refer to “Volume 1”. Suggestions from activity log and other songbooks are not mixed into the congregational singing title list.",
+    "de": "Nummern beziehen sich weiterhin auf „Band 1“. Vorschläge aus dem Programm und anderen Liederbüchern werden nicht in die Titelliste des Gemeindegesangs aufgenommen."
+  },
+  "Перед закрытием страницы или сменой коллектива дождитесь «Сохранено автоматически». Переход к другому служению сначала завершает сохранение.": {
+    "ru": "Перед закрытием страницы или сменой коллектива дождитесь «Сохранено автоматически». Переход к другому служению сначала завершает сохранение.",
+    "en": "Before closing the page or switching groups, wait for “Saved automatically”. Moving to another service first completes the save.",
+    "de": "Warten Sie vor dem Schließen der Seite oder dem Teamwechsel auf „Automatisch gespeichert“. Beim Wechsel zu einem anderen Gottesdienst wird zunächst das Speichern abgeschlossen."
+  },
+  "Общее пение: «Что пели»": {
+    "ru": "Общее пение: «Что пели»",
+    "en": "Congregational singing: “Songs performed”",
+    "de": "Gemeindegesang: „Liedverlauf“"
+  },
+  "Как найти песню, которую пели редко или давно?": {
+    "ru": "Как найти песню, которую исполняли редко или давно?",
+    "en": "How do I find a song performed rarely or a long time ago?",
+    "de": "Wie finde ich ein selten oder Länger nicht erfasstes Lied?"
+  },
+  "Откройте «Общее пение» → «Что пели». Выберите период: всё время, текущий месяц или год с записями.": {
+    "ru": "Откройте «Общее пение» → «Что пели». Выберите период: всё время, текущий месяц или год с записями.",
+    "en": "Open “Congregational singing” → “Songs performed”. Choose a period: all time, the current month or a year with records.",
+    "de": "Öffnen Sie „Gemeindegesang“ → „Liedverlauf“. Wählen Sie einen Zeitraum: gesamter Zeitraum, aktueller Monat oder ein Jahr mit Einträgen."
+  },
+  "Введите номер или начало названия в строке поиска. Нажмите кнопку «Самые исполняемые», «Редко исполняемые», «Недавние» или «Давно не исполняли». На узком экране ряд кнопок можно прокрутить вбок.": {
+    "ru": "Введите номер или начало названия в строке поиска. Нажмите кнопку «Самые частые», «Редкие», «Недавние» или «Давно не повторялись». На узком экране ряд кнопок можно прокрутить вбок.",
+    "en": "Enter a number or the start of a title in the search field. Select “Most frequent”, “Least frequent”, “Recent” or “Not recorded recently”. On a narrow screen, you can scroll the button row sideways.",
+    "de": "Geben Sie eine Nummer oder den Titelanfang in die Suche ein. Wählen Sie „Am häufigsten“, „Selten“, „Zuletzt aufgeführt“ oder „Länger nicht erfasst“. Auf schmalen Bildschirmen lässt sich die Schaltflächenreihe seitlich verschieben."
+  },
+  "В карточке видны количество исполнений и последняя дата. Для периода, отличного от всей истории, дополнительно показано общее число исполнений.": {
+    "ru": "В карточке видны количество записей и последняя дата. Для периода, отличного от всей истории, дополнительно показано общее число записей.",
+    "en": "Each card shows the entry count and most recent date. For periods other than all time, the all-time entry count is also shown.",
+    "de": "Jede Karte zeigt die Anzahl der Einträge und das letzte Datum. Bei anderen Zeiträumen als dem gesamten Verlauf wird zusätzlich die Gesamtzahl aller Einträge angezeigt."
+  },
+  "Цвет и заполнение индикатора показывают частоту: 0 исполнений — 0%, самое большое число исполнений за выбранный период — 100%. Поиск не меняет эту шкалу.": {
+    "ru": "Цвет и заполнение индикатора показывают частоту: 0 записей — 0%, самое большое число записей за выбранный период — 100%. Поиск не меняет эту шкалу.",
+    "en": "The indicator’s colour and fill show frequency: 0 entries means 0%, and the highest entry count in the selected period means 100%. Searching does not change this scale.",
+    "de": "Farbe und Füllstand des Indikators zeigen die Häufigkeit: 0 Einträge entsprechen 0 %, die höchste Eintragszahl im gewählten Zeitraum entspricht 100 %. Die Suche verändert diese Skala nicht."
+  },
+  "Раскройте «Даты исполнения» и нажмите дату с номером служения — откроется именно эта запись в календаре.": {
+    "ru": "Раскройте «Даты записи» и нажмите дату с номером служения — откроется именно эта запись в календаре.",
+    "en": "Expand “Entry dates” and select a date with its service number to open that exact entry in the calendar.",
+    "de": "Öffnen Sie „Termine“ und wählen Sie ein Datum mit Gottesdienstnummer, um genau diesen Eintrag im Kalender zu öffnen."
+  },
+  "«Разных песен» — количество различных песен за период. «Исполнений» — сумма их исполнений на служениях.": {
+    "ru": "«Разных песен» — количество различных песен за период. «Записей» — сумма их записей на служениях.",
+    "en": "“Distinct songs” is the number of different songs in the period. “Entries” is the sum of their entries at services.",
+    "de": "„Verschiedene Lieder“ ist die Anzahl unterschiedlicher Lieder im Zeitraum. „Einträge“ ist die Summe ihrer Einträge in Gottesdiensten."
+  },
+  "Хоровой репертуар и общее пение имеют разные правила отчётов: будущие встречи хора исключаются из его статистики, а внесённые песни общего пения учитываются сразу.": {
+    "ru": "Журнал участий коллектива и общее пение имеют разные правила отчётов: будущие встречи коллектива исключаются из его статистики, а внесённые песни общего пения учитываются сразу.",
+    "en": "Activity log and congregational singing use different reporting rules: future group events are excluded from its statistics, while entered congregational songs count immediately.",
+    "de": "Programm und Gemeindegesang haben unterschiedliche Berichtsregeln: Zukünftige Teamtermine werden aus dessen Statistik ausgeschlossen, während eingetragene Lieder des Gemeindegesangs sofort zählen."
+  },
+  "В «Что пели» выберите нужный период.": {
+    "ru": "В «Что пели» выберите нужный период.",
+    "en": "In “Songs performed”, choose the period you need.",
+    "de": "Wählen Sie unter „Liedverlauf“ den gewünschten Zeitraum."
+  },
+  "Под итоговыми числами раскройте «Регенты», «Пианисты» или «По месяцам». Таблицы покажут число служений и исполнений.": {
+    "ru": "Под итоговыми числами раскройте «Регенты», «Пианисты» или «По месяцам». Таблицы покажут число служений и записей.",
+    "en": "Below the totals, expand “Song leaders”, “Pianists” or “By month”. The tables show the number of services and entries.",
+    "de": "Öffnen Sie unter den Summen „Vorsänger“, „Pianisten“ oder „Nach Monat“. Die Tabellen zeigen die Anzahl der Gottesdienste und Einträge."
+  },
+  "Если встреч не видно, проверьте период и завершение спевок. Запланированная встреча не войдёт в посещаемость до «Завершить спевку».": {
+    "ru": "Если встреч не видно, проверьте период и завершение встреч. Запланированная встреча не войдёт в посещаемость до «Завершить встречу».",
+    "en": "If events are missing, check the period and whether meetings are complete. A planned event is not included in attendance statistics until you select “Finish meeting”.",
+    "de": "Falls Termine fehlen, prüfen Sie den Zeitraum und den Abschluss der Treffen. Ein geplanter Termin zählt erst nach „Treffen abschließen“ zur Anwesenheitsstatistik."
+  },
+  "Используйте поиск имени или партии. «На весь экран» разворачивает таблицу; закрыть её можно кнопкой в окне или Escape. Поиск не меняет общие итоги периода.": {
+    "ru": "Используйте поиск имени или подгруппы. «На весь экран» разворачивает таблицу; закрыть её можно кнопкой в окне или Escape. Поиск не меняет общие итоги периода.",
+    "en": "Search by name or subgroup. “Full screen” expands the table; close it using the button in the window or Escape. Search does not change overall totals for the period.",
+    "de": "Suchen Sie nach Namen oder Untergruppe. „Vollbild“ vergrößert die Tabelle; schließen können Sie sie mit der Schaltfläche im Fenster oder Escape. Die Suche verändert die Gesamtsummen des Zeitraums nicht."
+  },
+  "Список можно искать по имени или партии и сортировать по числу, доле опозданий или улучшению доли. Раскройте «Даты» для подробностей. Исчезновение посещений не считается улучшением: вместо доли будет прочерк.": {
+    "ru": "Список можно искать по имени или подгруппы и сортировать по числу, доле опозданий или улучшению доли. Раскройте «Даты» для подробностей. Исчезновение посещений не считается улучшением: вместо доли будет прочерк.",
+    "en": "Search the list by name or subgroup and sort by count, lateness rate or improvement in that rate. Expand “Dates” for details. No longer attending is not considered an improvement: a dash appears instead of a rate.",
+    "de": "Sie können die Liste nach Namen oder Untergruppe durchsuchen und nach Anzahl, Verspätungsquote oder deren Verbesserung sortieren. Öffnen Sie „Termine“ für Details. Ausbleibende Anwesenheit gilt nicht als Verbesserung: Statt einer Quote erscheint ein Strich."
+  },
+  "Доступны динамика посещаемости и опозданий, среднее число пришедших, посещения и пропуски, проведённые и отменённые встречи, сравнения партий и отдельные встречи. Пустые отметки показаны отдельно.": {
+    "ru": "Доступны динамика посещаемости и опозданий, среднее число пришедших, посещения и пропуски, проведённые и отменённые встречи, сравнения подгрупп и отдельные встречи. Пустые отметки показаны отдельно.",
+    "en": "Available charts include attendance and lateness trends, average attendees, attendances and absences, completed and cancelled events, subgroup comparisons and individual events. Unfilled marks are shown separately.",
+    "de": "Verfügbar sind Entwicklungen von Anwesenheit und Verspätungen, durchschnittliche Teilnehmerzahlen, Anwesenheiten und Fehlzeiten, durchgeführte und abgesagte Termine, Untergruppenvergleiche und einzelne Termine. Fehlende Markierungen werden separat gezeigt."
+  },
+  "При доступе к соответствующим разделам в кабинете дополнительно видны исполнения на собраниях, произведения на спевках, разнообразие и самые частые произведения, встречи с записанным репертуаром и отдельный график общего пения. Повтор одного хорового произведения в одной встрече считается один раз. Запись на спевке показывает, что произведение разучивали, а не подтверждает, что его уже выучили.": {
+    "ru": "При доступе к журналу участий графики показывают, что группа готовила на встречах, с чем участвовала на мероприятиях и какие названия повторялись чаще. Одно название учитывается один раз за встречу. Для общего пения есть отдельный график.",
+    "en": "With access to the activity log, you can see activities prepared at meetings, contributions at events and the activities recorded most often. Each title counts once per event. Congregational singing has its own chart.",
+    "de": "Mit Zugriff auf das Aktivitätenprotokoll sehen Sie, was bei Treffen vorbereitet wurde, welche Beiträge es bei Veranstaltungen gab und welche Aktivitäten am häufigsten eingetragen wurden. Jeder Titel zählt pro Termin einmal. Für den Gemeindegesang gibt es ein eigenes Diagramm."
+  },
+  "Наведите указатель на график для значений или нажмите «Показать значения» для таблицы. Разрывы линии означают отсутствие данных, а не нулевую посещаемость. По публичной ссылке доступна аналитика посещаемости; отдельные архивы репертуара не открываются.": {
+    "ru": "Наведите указатель на график для значений или нажмите «Показать значения» для таблицы. Разрывы линии означают отсутствие данных, а не нулевую посещаемость. По публичной ссылке доступна аналитика посещаемости; отдельные архивы журнала участий не открываются.",
+    "en": "Hover over a chart to see values, or select “Show values” for a table. Gaps in a line mean missing data, not zero attendance. The public link provides attendance analytics; separate activity log archives are not accessible.",
+    "de": "Bewegen Sie den Zeiger über ein Diagramm, um Werte zu sehen, oder wählen Sie „Werte anzeigen“ für eine Tabelle. Linienlücken bedeuten fehlende Daten, nicht null Anwesenheit. Der öffentliche Link bietet Anwesenheitsanalysen; separate Programmarchive sind darüber nicht zugänglich."
+  },
+  "Как изменить название коллектива и часовой пояс?": {
+    "ru": "Как изменить название коллектива и часовой пояс?",
+    "en": "How do I change the group’s name and time zone?",
+    "de": "Wie ändere ich Teamnamen und Zeitzone?"
+  },
+  "Владелец открывает «Настройки» → «Коллектив».": {
+    "ru": "Владелец открывает «Настройки» → «Коллектив».",
+    "en": "The owner opens “Settings” → “Group”.",
+    "de": "Der Inhaber öffnet „Einstellungen“ → „Gruppe“."
+  },
+  "При создании коллектива часовой пояс определяется по браузеру или телефону. Его можно изменить в списке.": {
+    "ru": "При создании коллектива часовой пояс определяется по браузеру или телефону. Его можно изменить в списке.",
+    "en": "When a group is created, the time zone is detected from the browser or phone. You can change it in the list.",
+    "de": "Beim Erstellen eines Teams wird die Zeitzone anhand des Browsers oder Smartphones erkannt. Sie können sie in der Liste ändern."
+  },
+  "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время спевок остаётся указанным при создании.": {
+    "ru": "Часовой пояс общий для коллектива. После сохранения он не меняется от поездок и устройств помощников; время встреч остаётся указанным при создании.",
+    "en": "The time zone is shared by the group. Once saved, it does not change when people travel or use assistants’ devices; meeting times remain as entered when created.",
+    "de": "Die Zeitzone gilt für das gesamte Team. Nach dem Speichern ändert sie sich weder durch Reisen noch durch Geräte der Assistenten; Uhrzeiten bleiben wie bei der Erstellung angegeben."
+  },
+  "Откройте управление ссылкой через «Поделиться» в статистике или настройки коллектива.": {
+    "ru": "Откройте управление ссылкой через «Поделиться» в статистике или настройки коллектива.",
+    "en": "Open link management through “Share” in statistics or the group settings.",
+    "de": "Öffnen Sie die Linkverwaltung über „Teilen“ in der Statistik oder die Teameinstellungen."
+  },
+  "В «Настройках» откройте «Помощники дирижёра» → «Новое приглашение». Укажите имя помощника.": {
+    "ru": "В «Настройках» откройте «Помощники руководителя» → «Новое приглашение». Укажите имя помощника.",
+    "en": "In “Settings”, open “Leader's assistants” → “New invitation”. Enter the assistant’s name.",
+    "de": "Öffnen Sie in den „Einstellungen“ „Assistenten des Gruppenleiters“ → „Neue Einladung“. Geben Sie den Namen des Assistenten ein."
+  },
+  "Настройки хора, публикация статистики и управление помощниками доступны владельцу. Редактор репертуара может добавлять и удалять его записи. Если посещаемость ему не разрешена для редактирования, удаляется только репертуар: встреча посещаемости и отметки сохраняются. Помощнику нужен интернет для проверки прав.": {
+    "ru": "Настройки коллектива, публикация статистики и управление помощниками доступны владельцу. Редактор журнала участий может добавлять и удалять его записи. Если посещаемость ему не разрешена для редактирования, удаляется только журнал участий: встреча посещаемости и отметки сохраняются. Помощнику нужен интернет для проверки прав.",
+    "en": "Group settings, publishing statistics and managing assistants are available to the owner. An activity log editor can add and delete activity log entries. If they cannot edit attendance, only the activity log is deleted: the attendance event and its marks are preserved. Assistants need an internet connection to verify permissions.",
+    "de": "Teameinstellungen, Veröffentlichung der Statistik und Verwaltung der Assistenten stehen dem Inhaber zur Verfügung. Programmbearbeiter können Programmeinträge hinzufügen und löschen. Wenn sie die Anwesenheit nicht bearbeiten dürfen, wird nur das Programm gelöscht: Der Anwesenheitstermin und seine Markierungen bleiben erhalten. Assistenten benötigen Internet zur Rechteprüfung."
+  },
+  "Владелец задаёт права отдельно для посещаемости, состава, репертуара, общего пения и статистики. «Нет доступа» скрывает раздел, «Только просмотр» позволяет читать и скачивать его данные, «Просмотр и редактирование» разрешает изменения.": {
+    "ru": "Владелец задаёт права отдельно для посещаемости, состава, журнала участий, общего пения и статистики. «Нет доступа» скрывает раздел, «Только просмотр» позволяет читать и скачивать его данные, «Просмотр и редактирование» разрешает изменения.",
+    "en": "The owner sets separate permissions for attendance, members, activity log, congregational singing and statistics. “No access” hides the section, “View only” allows reading and downloading its data, and “View and edit” allows changes.",
+    "de": "Der Inhaber legt die Rechte für Anwesenheit, Mitglieder, Programm, Gemeindegesang und Statistik einzeln fest. „Kein Zugriff“ blendet den Bereich aus, „Nur ansehen“ erlaubt das Lesen und Herunterladen seiner Daten, „Ansehen und bearbeiten“ erlaubt Änderungen."
+  },
+  "Если нужного раздела или действия нет, попросите владельца изменить права в «Настройках» → «Помощники дирижёра». После изменения обновите страницу, предварительно дождавшись сохранения ввода.": {
+    "ru": "Если нужного раздела или действия нет, попросите владельца изменить права в «Настройках» → «Помощники руководителя». После изменения обновите страницу, предварительно дождавшись сохранения ввода.",
+    "en": "If a section or action is missing, ask the owner to change permissions in “Settings” → “Leader's assistants”. After the change, wait for your input to save, then reload the page.",
+    "de": "Falls ein benötigter Bereich oder eine Aktion fehlt, bitten Sie den Inhaber, die Rechte unter „Einstellungen“ → „Assistenten des Gruppenleiters“ zu ändern. Warten Sie nach der Änderung auf die Speicherung Ihrer Eingaben und laden Sie dann die Seite neu."
+  },
+  "«Инструкции» и «Настройки» доступны и помощнику. В настройках он может открыть Telegram и «Выгрузка и печать» для разрешённых разделов. Изменение названия хора, расписания, публичной ссылки, импорт и управление помощниками остаются у владельца.": {
+    "ru": "«Инструкции» и «Настройки» доступны и помощнику. В настройках он может открыть Telegram и «Выгрузка и печать» для разрешённых разделов. Изменение названия коллектива, расписания, публичной ссылки, импорт и управление помощниками остаются у владельца.",
+    "en": "Assistants can also access “Instructions” and “Settings”. In settings, they can open Telegram and “Export and print” for permitted sections. Changing the group’s name, schedule or public link, importing data and managing assistants remain owner-only actions.",
+    "de": "Assistenten haben ebenfalls Zugriff auf „Anleitungen“ und „Einstellungen“. In den Einstellungen können sie Telegram und „Exportieren und drucken“ für erlaubte Bereiche öffnen. Änderungen am Teamnamen, Terminplan und öffentlichen Link sowie Import und Assistentenverwaltung bleiben dem Inhaber vorbehalten."
+  },
+  "JSON включает всю сохранённую историю независимо от периода PDF: состав, отметки, встречи, репертуар, общее пение, отдельные личные словари, расписания и настройки. Статистика внутри файла рассчитана за выбранный период.": {
+    "ru": "JSON включает всю сохранённую историю независимо от периода PDF: состав, отметки, встречи, журнал участий, общее пение, отдельные личные словари, расписания и настройки. Статистика внутри файла рассчитана за выбранный период.",
+    "en": "JSON includes the entire saved history regardless of the PDF period: members, attendance marks, events, activity log, congregational singing, separate personal dictionaries, schedules and settings. Statistics within the file are calculated for the selected period.",
+    "de": "JSON enthält unabhängig vom PDF-Zeitraum den gesamten gespeicherten Verlauf: Mitglieder, Anwesenheitsmarkierungen, Termine, Programm, Gemeindegesang, separate persönliche Wörterbücher, Terminpläne und Einstellungen. Die Statistik in der Datei wird für den ausgewählten Zeitraum berechnet."
+  },
+  "У помощника выгружаются только доступные ему разделы. Перед скачиванием дождитесь «Сохранено автоматически» в репертуаре и общем пении, а также отправки очереди отметок. Пока есть несохранённый ввод или очередь, кнопки скачивания недоступны.": {
+    "ru": "У помощника выгружаются только доступные ему разделы. Перед скачиванием дождитесь «Сохранено автоматически» в журнале участий и общем пении, а также отправки очереди отметок. Пока есть несохранённый ввод или очередь, кнопки скачивания недоступны.",
+    "en": "Assistants can export only the sections they can access. Before downloading, wait for “Saved automatically” in activity log and congregational singing, and for the attendance queue to be sent. Download buttons are unavailable while there is unsaved input or a pending queue.",
+    "de": "Assistenten können nur die für sie zugänglichen Bereiche exportieren. Warten Sie vor dem Herunterladen auf „Automatisch gespeichert“ im Programm und Gemeindegesang sowie auf das Senden der Anwesenheitswarteschlange. Solange ungespeicherte Eingaben oder eine Warteschlange bestehen, sind die Downloadschaltflächen nicht verfügbar."
+  },
+  "Пароли и действующие ссылки доступа не выгружаются. Импорт переносит состав, встречи, отметки, репертуар и общее пение; расписание, права и другие настройки после переноса проверяйте отдельно.": {
+    "ru": "Пароли и действующие ссылки доступа не выгружаются. Импорт переносит состав, встречи, отметки, журнал участий и общее пение; расписание, права и другие настройки после переноса проверяйте отдельно.",
+    "en": "Passwords and active access links are not exported. Import transfers members, events, attendance marks, activity log and congregational singing; check the schedule, permissions and other settings separately after transfer.",
+    "de": "Passwörter und aktive Zugriffslinks werden nicht exportiert. Der Import überträgt Mitglieder, Termine, Anwesenheitsmarkierungen, Programm und Gemeindegesang; prüfen Sie Terminplan, Rechte und andere Einstellungen nach der Übertragung separat."
+  },
+  "Нажмите «Скачать PDF» у нужного раздела: посещаемость, исполняемый репертуар, общее пение, состав, статистика или настройки. Каждый раздел скачивается отдельным цветным файлом. Помощнику доступны только разрешённые разделы; PDF настроек — владельцу.": {
+    "ru": "Нажмите «Скачать PDF» у нужного раздела: посещаемость, участия, общее пение, состав, статистика или настройки. Каждый раздел скачивается отдельным цветным файлом. Помощнику доступны только разрешённые разделы; PDF настроек — владельцу.",
+    "en": "Select “Download PDF” for the section you need: attendance, participation, congregational singing, members, statistics or settings. Each section downloads as a separate colour file. Assistants can access only permitted sections; the settings PDF is owner-only.",
+    "de": "Wählen Sie „PDF herunterladen“ beim gewünschten Bereich: Anwesenheit, Beteiligungen, Gemeindegesang, Mitglieder, Statistik oder Einstellungen. Jeder Bereich wird als separate Farbdatei heruntergeladen. Assistenten haben nur Zugriff auf erlaubte Bereiche; das Einstellungs-PDF ist dem Inhaber vorbehalten."
+  },
+  "Репертуар печатается горизонтально по сетке Google-таблицы: три месяца, дни недели, дата рядом с первой песней. Названия, дирижёры и ваши примечания остаются в таблице.": {
+    "ru": "В PDF журнал участий разбит по кварталам. Рядом с первой записью встречи указана дата. В таблице видны названия, руководители и ваши примечания.",
+    "en": "The PDF shows the activity log by quarter. The date appears beside the first entry for each event. The table includes activity titles, group leaders and your notes.",
+    "de": "Das PDF zeigt das Aktivitätenprotokoll quartalsweise. Das Datum steht neben dem ersten Eintrag jedes Termins. Die Tabelle enthält die Titel der Aktivitäten, die Gruppenleiter und Ihre Notizen."
+  },
+  "Создайте новый пустой коллектив. До импорта не добавляйте участников, расписание, встречи, репертуар или списки общего пения.": {
+    "ru": "Создайте новый пустой коллектив. До импорта не добавляйте участников, расписание, встречи, журнал участий или списки общего пения.",
+    "en": "Create a new empty group. Before importing, do not add members, a schedule, events, activity log or congregational singing lists.",
+    "de": "Erstellen Sie ein neues leeres Team. Fügen Sie vor dem Import keine Mitglieder, Terminpläne, Termine, Programmeinträge oder Gemeindegesangslisten hinzu."
+  },
+  "После загрузки проверьте актуальный состав, даты пауз и выбытия, историю посещений и песен. Затем настройте расписание.": {
+    "ru": "После загрузки проверьте актуальный состав, даты пауз и выбытия, историю посещений и песен. Затем настройте расписание.",
+    "en": "After uploading, check the current roster, break and departure dates, attendance history and songs. Then set up the schedule.",
+    "de": "Prüfen Sie nach dem Hochladen die aktuelle Besetzung, Pausen- und Austrittsdaten sowie den Anwesenheits- und Liedverlauf. Richten Sie anschließend den Terminplan ein."
+  },
+  "Восстановление JSON-архива доступно только в пустой коллектив. Раздел «Импортировать таблицы» работает и с заполненным хором: он добавляет новые записи, сохраняя существующие.": {
+    "ru": "Восстановление JSON-архива доступно только в пустой коллектив. Раздел «Импортировать таблицы» работает и с заполненным коллективом: он добавляет новые записи, сохраняя существующие.",
+    "en": "Restoring a JSON archive is available only for an empty group. “Import spreadsheets” also works with a group that already contains data: it adds new records while preserving existing ones.",
+    "de": "Ein JSON-Archiv kann nur in ein leeres Team wiederhergestellt werden. „Tabellen importieren“ funktioniert auch bei einem bereits gefüllten Team: Neue Einträge werden hinzugefügt und bestehende bleiben erhalten."
+  },
+  "Заранее откройте нужный коллектив с интернетом на том устройстве и в том браузере, где будете работать.": {
+    "ru": "Заранее откройте нужный коллектив с интернетом на том устройстве и в том браузере, где будете работать.",
+    "en": "While online, open the group in advance on the device and in the browser you will use.",
+    "de": "Öffnen Sie das gewünschte Team im Voraus mit Internetverbindung auf dem Gerät und in dem Browser, mit denen Sie arbeiten werden."
+  },
+  "Добавление участников и встреч, настройки, импорт, выгрузка, сохранение репертуара и общего пения требуют интернета. При ошибке автосохранения ввод остаётся в открытом редакторе, но отдельной офлайн-очереди песен нет.": {
+    "ru": "Добавление участников и встреч, настройки, импорт, выгрузка, сохранение журнала участий и общего пения требуют интернета. При ошибке автосохранения ввод остаётся в открытом редакторе, но отдельной офлайн-очереди песен нет.",
+    "en": "Adding members and events, changing settings, importing, exporting, and saving activity log or congregational singing require internet. If automatic saving fails, your input remains in the open editor, but there is no separate offline song queue.",
+    "de": "Das Hinzufügen von Mitgliedern und Terminen, Einstellungen, Import, Export sowie das Speichern von Programm und Gemeindegesang erfordern Internet. Bei einem Fehler beim automatischen Speichern bleiben die Eingaben im geöffneten Editor erhalten; eine separate Offline-Warteschlange für Lieder gibt es nicht."
+  },
+  "В хоровом репертуаре также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.": {
+    "ru": "В журнале участий коллектива также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.",
+    "en": "Activity log also offers “Retry” and “Load saved data”. On an error, moving to another date is stopped to prevent losing your input.",
+    "de": "Auch im Programm gibt es „Erneut versuchen“ und „Gespeicherte Daten laden“. Bei einem Fehler wird der Wechsel zu einem anderen Datum angehalten, damit Ihre Eingaben erhalten bleiben."
+  },
+  "Сначала дождитесь «Сохранено автоматически» в хоровом репертуаре и общем пении, а также отправки офлайн-очереди.": {
+    "ru": "Сначала дождитесь «Сохранено автоматически» в журнале участий коллектива и общем пении, а также отправки офлайн-очереди.",
+    "en": "First wait for “Saved automatically” in activity log and congregational singing, and for the offline queue to be sent.",
+    "de": "Warten Sie zunächst auf „Automatisch gespeichert“ im Programm und Gemeindegesang sowie auf das Senden der Offline-Warteschlange."
+  },
+  "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.": {
+    "ru": "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.",
+    "en": "If an entry is missing, check the account, selected group, month or period, and filters.",
+    "de": "Falls ein Eintrag fehlt, prüfen Sie das Konto, das ausgewählte Team, Monat oder Zeitraum sowie die Filter."
+  },
+  "Раскройте имя помощника. Чтобы скрыть один коллектив, выберите для него «Нет доступа» и нажмите «Сохранить права». Кнопка «Убрать доступ везде» удаляет помощника из всех ваших коллективов.": {
+    "ru": "Раскройте имя помощника. Чтобы скрыть один коллектив, выберите для него «Нет доступа» и нажмите «Сохранить права». Кнопка «Убрать доступ везде» удаляет помощника из всех ваших коллективов.",
+    "en": "Open the assistant’s name. To hide one group, select “No access” for it and save the permissions. “Remove access everywhere” removes the assistant from all your groups.",
+    "de": "Öffnen Sie den Namen des Assistenten. Um ein Team auszublenden, wählen Sie „Kein Zugriff“ und speichern Sie die Berechtigungen. „Zugriff überall entziehen“ entfernt den Assistenten aus allen Ihren Teams."
+  },
+  "В каждом коллективе задайте права на посещаемость, состав, репертуар, общее пение и статистику. Переключатель «Доступ к коллективу» позволяет скрыть коллектив и позднее восстановить те же права.": {
+    "ru": "В каждом коллективе задайте права на посещаемость, состав, журнал участий, общее пение и статистику. Переключатель «Доступ к коллективу» позволяет скрыть коллектив и позднее восстановить те же права.",
+    "en": "Set access to attendance, members, activity log, congregational singing and statistics for each group. Use the group access switch to hide a group and later restore the same permissions.",
+    "de": "Legen Sie für jedes Team die Rechte für Anwesenheit, Mitglieder, Programm, Gemeindegesang und Statistik fest. Mit dem Schalter für den Teamzugriff können Sie ein Team ausblenden und später dieselben Rechte wiederherstellen."
+  },
+  "Войдите в кабинет дирижёра": {
+    "ru": "Войдите в кабинет руководителя",
+    "en": "Sign in to the leader's workspace",
+    "de": "Melden Sie sich im Arbeitsbereich des Gruppenleiters an"
+  },
+  "Лимит: 30 коллективов на дирижёра": {
+    "ru": "Лимит: 30 коллективов на руководителя",
+    "en": "Limit: 30 groups per leader",
+    "de": "Limit: 30 Gruppen pro Gruppenleiter"
+  },
+  "Нет права редактирования этого раздела. Обратитесь к владельцу хора.": {
+    "ru": "Нет права редактирования этого раздела. Обратитесь к владельцу коллектива.",
+    "en": "You do not have permission to edit this section. Contact the group owner.",
+    "de": "Sie haben keine Berechtigung, diesen Bereich zu bearbeiten. Wenden Sie sich an den Inhaber des Teams."
+  },
+  "Участник / партия": {
+    "ru": "Участник / подгруппа",
+    "en": "Member / subgroup",
+    "de": "Mitglied / Untergruppe"
+  },
+  "Итоги по партиям": {
+    "ru": "Итоги по подгруппам",
+    "en": "Totals by subgroup",
+    "de": "Auswertung nach Untergruppe"
+  },
+  "+ был · Н нет · О опоздал · ? нет отметки · — вне состава · ОСВ освобождён · ОТМ отмена · * вне итогов": {
+    "ru": "+ был · Н нет · О опоздал · ? нет отметки · — вне состава · ОСВ освобождён · ОТМ отмена · * вне итогов",
+    "en": "+ present · A absent · L late · ? no record · — not a member · EXC excused · CANC cancelled · * excluded from totals",
+    "de": "+ anwesend · F fehlt · V verspätet · ? kein Eintrag · — nicht im Team · ENT entschuldigt · ABG abgesagt · * nicht in Gesamtwerten"
+  },
+  "Основной": {
+    "ru": "Основной",
+    "en": "Regular member",
+    "de": "Festes Mitglied"
+  },
+  "Репертуар": {
+    "ru": "Журнал участий",
+    "en": "Activity log",
+    "de": "Beteiligungsprotokoll"
+  },
+  "Разучивал": {
+    "ru": "Готовил",
+    "en": "Prepared",
+    "de": "Vorbereitet"
+  },
+  "Дирижировал": {
+    "ru": "Руководил",
+    "en": "Conducted",
+    "de": "Geleitet von"
+  },
+  "Исполнено": {
+    "ru": "Участие",
+    "en": "Participation",
+    "de": "Beteiligung"
+  },
+  "Сохранённые названия и дирижёры": {
+    "ru": "Сохранённые названия и руководители",
+    "en": "Saved titles and leaders",
+    "de": "Gespeicherte Titel und Gruppenleiter"
+  },
+  "Название произведения": {
+    "ru": "Название участия",
+    "en": "Activity title",
+    "de": "Titel"
+  },
+  "Личный словарь репертуара": {
+    "ru": "Личный словарь журнала участий",
+    "en": "Personal activity log dictionary",
+    "de": "Persönliches Programmverzeichnis"
+  },
+  "Расписание действует с": {
+    "ru": "Расписание действует с",
+    "en": "Schedule effective from",
+    "de": "Terminplan gültig ab"
+  },
+  "Хор не пел": {
+    "ru": "Коллектив не участвовал",
+    "en": "Group did not participate",
+    "de": "Gruppe hat nicht teilgenommen"
+  },
+  "Дирижёр уже изменён или удалён. Обновите список.": {
+    "ru": "Руководитель уже изменён или удалён. Обновите список.",
+    "en": "This leader has already been changed or removed. Refresh the list.",
+    "de": "Dieser Gruppenleiter wurde bereits geändert oder entfernt. Aktualisieren Sie die Liste."
+  },
+  "Добавляйте одного дирижёра, не более 500 имён": {
+    "ru": "Добавляйте одного руководителя, не более 500 имён",
+    "en": "Add one leader at a time, up to 500 names",
+    "de": "Fügen Sie jeweils einen Gruppenleiter hinzu, insgesamt höchstens 500 Namen"
+  },
+  "Этот дирижёр уже есть в списке": {
+    "ru": "Этот руководитель уже есть в списке",
+    "en": "This leader is already in the list",
+    "de": "Dieser Gruppenleiter steht bereits in der Liste"
+  },
+  "Сократите имя: список дирижёров у произведения превысит 200 символов.": {
+    "ru": "Сократите имя: список руководителей у участия превысит 200 символов.",
+    "en": "Shorten the name: the leader list for this activity would exceed 200 characters.",
+    "de": "Kürzen Sie den Namen: Die Leitungsliste für dieser Beitrag würde 200 Zeichen überschreiten."
+  },
+  "Выберите один или два дня спевок": {
+    "ru": "Выберите один или два дня встреч",
+    "en": "Select one or two meeting days",
+    "de": "Wählen Sie einen oder zwei Wochentage"
+  },
+  "Расписание меняется с сегодняшнего дня или будущей даты": {
+    "ru": "Расписание меняется с сегодняшнего дня или будущей даты",
+    "en": "Schedule changes must start today or on a future date",
+    "de": "Änderungen des Terminplans müssen ab heute oder einem zukünftigen Datum gelten"
+  },
+  "Будущую спевку пока нельзя завершить": {
+    "ru": "Будущую встречу пока нельзя завершить",
+    "en": "A future meeting cannot be completed yet",
+    "de": "Ein zukünftiges Treffen kann noch nicht abgeschlossen werden"
+  },
+  "У встречи есть репертуар. Для удаления нужно право редактирования репертуара.": {
+    "ru": "У встречи есть журнал участий. Для удаления нужно право редактирования журнала участий.",
+    "en": "This event has activity log. You need permission to edit activity log to delete it.",
+    "de": "Dieser Termin hat Programmeinträge. Zum Löschen benötigen Sie die Berechtigung, das Programm zu bearbeiten."
+  },
+  "Спевка отменена. Сначала восстановите её.": {
+    "ru": "Встреча отменена. Сначала восстановите её.",
+    "en": "This meeting is cancelled. Restore it first.",
+    "de": "Dieses Treffen ist abgesagt. Stellen Sie es zuerst wieder her."
+  },
+  "Отмечать посещаемость можно в день спевки или позже": {
+    "ru": "Отмечать посещаемость можно в день встречи или позже",
+    "en": "Attendance can be recorded on the meeting day or later",
+    "de": "Anwesenheit kann am Wochentag oder später erfasst werden"
+  },
+  "Участник на паузе или выбыл. Верните его через «Состав» с датой возвращения.": {
+    "ru": "Участник на паузе или выбыл. Верните его через «Участники» с датой возвращения.",
+    "en": "This member is on a break or has left. Reinstate them under “Members” with their return date.",
+    "de": "Dieses Mitglied pausiert oder ist ausgeschieden. Nehmen Sie es unter „Mitglieder“ mit dem Rückkehrdatum wieder auf."
+  },
+  "Участник не входит в состав на эту дату. Проверьте историю статусов.": {
+    "ru": "Участник не входит в состав на эту дату. Проверьте историю статусов.",
+    "en": "This person is not a member on this date. Check their status history.",
+    "de": "Diese Person gehört an diesem Datum nicht zum Team. Prüfen Sie den Statusverlauf."
+  },
+  "Импорт возможен только в пустой коллектив. Создайте отдельный хор.": {
+    "ru": "Импорт возможен только в пустой коллектив. Создайте отдельный коллектив.",
+    "en": "Import is only available for an empty group. Create a separate group.",
+    "de": "Ein Import ist nur in eine leere Gruppe möglich. Erstellen Sie ein separates Team."
+  },
+  "Некорректный список дирижёров": {
+    "ru": "Некорректный список руководителей",
+    "en": "Invalid leader list",
+    "de": "Ungültige Leitungsliste"
+  },
+  "Партии различаются: требуется ручная проверка": {
+    "ru": "Подгруппы различаются: требуется ручная проверка",
+    "en": "Subgroups differ: manual review required",
+    "de": "Die Untergruppen unterscheiden sich: manuelle Prüfung erforderlich"
+  },
+  "По истории отметок: {0} спевок без отметок, {1} дней с последней отметки.": {
+    "ru": "По истории отметок: {0} встреч без отметок, {1} дней с последней отметки.",
+    "en": "Based on attendance history: {0} meetings without records, {1} days since the last record.",
+    "de": "Laut Anwesenheitsverlauf: {0} Treffen ohne Eintrag, {1} Tage seit dem letzten Eintrag."
+  },
+  "Названия уже изменены на другом устройстве. Закройте форму и выберите произведение заново.": {
+    "ru": "Названия уже изменены на другом устройстве. Закройте форму и выберите участие заново.",
+    "en": "Titles have already been changed on another device. Close the form and select the activity again.",
+    "de": "Die Titel wurden bereits auf einem anderen Gerät geändert. Schließen Sie das Formular und wählen Sie den Beitrag erneut."
+  },
+  "Произведение уже переименовано. Закройте форму и обновите список.": {
+    "ru": "Участие уже переименовано. Закройте форму и обновите список.",
+    "en": "This activity has already been renamed. Close the form and refresh the list.",
+    "de": "Dieser Beitrag wurde bereits umbenannt. Schließen Sie das Formular und aktualisieren Sie die Liste."
+  },
+  "Выберите собрание или спевку": {
+    "ru": "Выберите мероприятие или встречу",
+    "en": "Select an event or meeting",
+    "de": "Wählen Sie einen Termin oder ein Treffen"
+  },
+  "Укажите участие хора": {
+    "ru": "Укажите участие коллектива",
+    "en": "Specify whether the group participated",
+    "de": "Geben Sie an, ob das Team teilgenommen hat"
+  },
+  "Не более 100 произведений на встречу": {
+    "ru": "Не более 100 участий на встречу",
+    "en": "No more than 100 activities per event",
+    "de": "Höchstens 100 Beiträge pro Termin"
+  },
+  "Некорректное произведение": {
+    "ru": "Некорректное участие",
+    "en": "Invalid activity",
+    "de": "Ungültiger Beitrag"
+  },
+  "Повторное произведение": {
+    "ru": "Повторное участие",
+    "en": "Duplicate activity",
+    "de": "Doppelter Beitrag"
+  },
+  "Репертуар этой встречи изменён на другом устройстве. Откройте встречу заново.": {
+    "ru": "Журнал участий этой встречи изменён на другом устройстве. Откройте встречу заново.",
+    "en": "This event's activity log was changed on another device. Open the event again.",
+    "de": "Das Programm dieses Termins wurde auf einem anderen Gerät geändert. Öffnen Sie den Termin erneut."
+  },
+  "Встреча уже связана с другим репертуаром": {
+    "ru": "Встреча уже связана с другим журналом участий",
+    "en": "This event is already linked to other activity log",
+    "de": "Dieser Termin ist bereits mit anderem Programm verknüpft"
+  },
+  "Достигнут лимит встреч репертуара": {
+    "ru": "Достигнут лимит встреч журнала участий",
+    "en": "Activity log event limit reached",
+    "de": "Maximale Anzahl an Programmterminen erreicht"
+  },
+  "Формула меняет дату каждый день. Напишите фактическую дату исполнения в формате ДД.ММ.ГГГГ.": {
+    "ru": "Формула меняет дату каждый день. Напишите фактическую дату участия в формате ДД.ММ.ГГГГ.",
+    "en": "The formula changes the date every day. Enter the actual participation date in DD.MM.YYYY format.",
+    "de": "Die Formel ändert das Datum täglich. Geben Sie das tatsächliche Beteiligungsdatum im Format TT.MM.JJJJ an."
+  },
+  "Имя совпадает с существующим хористом, но партия или личность неоднозначна. Уточните полное имя.": {
+    "ru": "Имя совпадает с существующим участником, но подгруппа или личность неоднозначна. Уточните полное имя.",
+    "en": "The name matches an existing member, but the subgroup or identity is unclear. Please clarify the full name.",
+    "de": "Der Name stimmt mit einem bestehenden Mitglied überein, aber Untergruppe oder Identität sind unklar. Bitte präzisieren Sie den vollständigen Namen."
+  },
+  "Есть однофамильцы. Уточните имя и партию.": {
+    "ru": "Есть однофамильцы. Уточните имя и подгруппу.",
+    "en": "There are members with the same surname. Clarify the name and subgroup.",
+    "de": "Es gibt Mitglieder mit gleichem Nachnamen. Präzisieren Sie den Namen und die Untergruppe."
+  },
+  "«{0}» не входит в состав на эту дату. Уточните историю участия в разделе «Состав», затем ответьте здесь.": {
+    "ru": "«{0}» не входит в состав на эту дату. Уточните историю участия в разделе «Участники», затем ответьте здесь.",
+    "en": "“{0}” is not a member on this date. Clarify their membership history under “Members”, then reply here.",
+    "de": "„{0}“ gehört an diesem Datum nicht zum Team. Präzisieren Sie den Mitgliedschaftsverlauf unter „Mitglieder“ und antworten Sie dann hier."
+  },
+  "Произведение уже записано на эту дату с другими данными дирижёра. Существующая запись сохранена.": {
+    "ru": "Участие уже записано на эту дату с другими данными руководителя. Существующая запись сохранена.",
+    "en": "This activity is already recorded on this date with different leader details. The existing record was preserved.",
+    "de": "Dieser Beitrag ist an diesem Datum bereits mit anderen Leitungsangaben eingetragen. Der bestehende Eintrag wurde beibehalten."
+  },
+  "Достигнут лимит встреч репертуара.": {
+    "ru": "Достигнут лимит встреч журнала участий.",
+    "en": "Activity log event limit reached.",
+    "de": "Die maximale Anzahl an Programmterminen wurde erreicht."
+  },
+  "Достигнут размер архива хора. Данные этого ответа не записаны.": {
+    "ru": "Достигнут размер архива коллектива. Данные этого ответа не записаны.",
+    "en": "The group's archive size limit has been reached. Data from this response was not saved.",
+    "de": "Das Größenlimit des Teamarchivs wurde erreicht. Die Daten dieser Antwort wurden nicht gespeichert."
+  },
+  "Импорт доступен только владельцу этого хора.": {
+    "ru": "Импорт доступен только владельцу этого коллектива.",
+    "en": "Import is only available to this group's owner.",
+    "de": "Der Import steht nur dem Inhaber dieses Teams zur Verfügung."
+  },
+  "Запрос относится к другому хору.": {
+    "ru": "Запрос относится к другому коллективу.",
+    "en": "This request belongs to another group.",
+    "de": "Diese Anfrage gehört zu einem anderen Team."
+  },
+  "Созвучие — помощник для входа в кабинет дирижёра.\nДля привязки войдите на сайт по почте и паролю, откройте «Настройки → Telegram» и нажмите «Привязать Telegram». После подтверждения здесь будут приходить одноразовые коды входа и сброса пароля.": {
+    "ru": "Созвучие — помощник для входа в кабинет руководителя.\nДля привязки войдите на сайт по почте и паролю, откройте «Настройки → Telegram» и нажмите «Привязать Telegram». После подтверждения здесь будут приходить одноразовые коды входа и сброса пароля.",
+    "en": "Sozvuchie — your sign-in assistant for the leader's workspace.\nTo link your account, sign in to the website with your email and password, open “Settings → Telegram” and click “Link Telegram”. Once confirmed, one-time sign-in and password reset codes will arrive here.",
+    "de": "Sozvuchie — Ihr Anmeldehelfer für den Arbeitsbereich des Gruppenleiters.\nMelden Sie sich zum Verknüpfen auf der Website mit E-Mail-Adresse und Passwort an, öffnen Sie „Einstellungen → Telegram“ und klicken Sie auf „Telegram verknüpfen“. Nach der Bestätigung erhalten Sie hier Einmalcodes zur Anmeldung und zum Zurücksetzen des Passworts."
+  },
+  "Для нового аккаунта придумайте пароль от 10 символов. Каждый дирижёр видит только свои коллективы. Восстановление доступа — через заранее привязанный Telegram или администратора.": {
+    "ru": "Для нового аккаунта придумайте пароль от 10 символов. Каждый руководитель видит только свои коллективы. Восстановление доступа — через заранее привязанный Telegram или администратора.",
+    "en": "For a new account, choose a password of at least 10 characters. Each leader sees only their own groups. Recover access through Telegram if previously linked, or contact the administrator.",
+    "de": "Wählen Sie für ein neues Konto ein Passwort mit mindestens 10 Zeichen. Jeder Gruppenleiter sieht nur seine eigenen Teams. Der Zugang kann über ein zuvor verknüpftes Telegram-Konto oder den Administrator wiederhergestellt werden."
+  },
+  "Тип коллектива": {
+    "ru": "Тип коллектива",
+    "en": "Group type",
+    "de": "Gruppentyp"
+  },
+  "Название коллектива": {
+    "ru": "Название коллектива",
+    "en": "Group name",
+    "de": "Name des Teams"
+  },
+  "Выберите тип коллектива": {
+    "ru": "Выберите тип коллектива",
+    "en": "Choose a group type",
+    "de": "Gruppentyp auswählen"
+  },
+  "Выберите доступ к каждому коллективу. Режим «По разделам» позволяет отдельно настроить посещаемость, состав, репертуар, общее пение и статистику.": {
+    "ru": "Выберите доступ к каждому коллективу. Режим «По разделам» позволяет отдельно настроить посещаемость, состав, журнал участий, общее пение и статистику.",
+    "en": "Choose access for each group. Select “By section” to set separate permissions for attendance, members, activity log, group singing and statistics.",
+    "de": "Wählen Sie den Zugriff für jedes Team. Mit „Nach Bereich“ können Sie Anwesenheit, Mitglieder, Programm, Gemeindegesang und Statistik einzeln einstellen."
+  },
+  "Убрать доступ помощника ко всем вашим коллективам?": {
+    "ru": "Убрать доступ помощника ко всем вашим коллективам?",
+    "en": "Remove this assistant’s access to all your groups?",
+    "de": "Diesem Assistenten den Zugriff auf alle Ihre Teams entziehen?"
+  },
+  "Проверьте коллективы и права разделов": {
+    "ru": "Проверьте коллективы и права разделов",
+    "en": "Check the groups and section permissions",
+    "de": "Prüfen Sie die Teams und Bereichsberechtigungen"
+  },
+  "Выберите хотя бы один коллектив": {
+    "ru": "Выберите хотя бы один коллектив",
+    "en": "Select at least one group",
+    "de": "Wählen Sie mindestens ein Team aus"
+  },
+  "Доступ к коллективу": {
+    "ru": "Доступ к коллективу",
+    "en": "Group access",
+    "de": "Zugriff auf das Team"
+  }
+}

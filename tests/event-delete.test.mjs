@@ -36,11 +36,11 @@ test('A regular date stays deleted after repeated reads and archive roundtrip; l
  assert.deepEqual(events({...s,...imported}),[]);
  assert.equal(calendar(s,'2026-01-11','2026-01-11')[0].id,'regular:2026-01-11');
 });
-test('Linked and legacy repertoire are deleted together, names retained, stale autosave rejected',()=>{
+test('Linked and legacy repertoire are deleted together, catalog pruned, stale autosave rejected',()=>{
  for(const legacy of [false,true]){
   let s=repertoire(fixture());if(legacy)delete s.repertoire.meetings[0].eventId;
   const saved=structuredClone(s.repertoire.meetings[0]);s=cmd(s,'eventDelete',deletion(s,'first'));
-  assert.equal(s.repertoire.meetings.length,0);assert.deepEqual(s.repertoire.titles,['Песня']);
+  assert.equal(s.repertoire.meetings.length,0);assert.deepEqual(s.repertoire.titles,[]);
   assert.deepEqual(events(s).map(e=>e.id),['second']);assert.equal(repertoireStatistics(s,'2026','2026-11-24').top.length,0);
   assert.throws(()=>cmd(s,'repertoireSave',{meeting:saved,beforeVersion:saved.version}),e=>e.status===409);
  }

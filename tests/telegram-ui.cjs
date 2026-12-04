@@ -13,7 +13,7 @@ const base='http://choir-telegram-test:18610',mock='http://choir-telegram-test:1
    page.setDefaultTimeout(15000);page.on('pageerror',e=>errors.push(e.message));
    const email=`telegram-${type.name()}-${purpose}-${Date.now()}@example.test`,password='test-password-2026',id=update+10000;
    const register=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email,password,action:'register'},maxRedirects:0});assert.equal(register.status(),303);
-   const create=await context.request.post(base+'/api/choirs',{headers:{Origin:base},data:{name:'Проверка Telegram'}});assert.equal(create.ok(),true);
+   const create=await context.request.post(base+'/api/choirs',{headers:{Origin:base},data:{collectiveType:'choir',name:'Проверка Telegram'}});assert.equal(create.ok(),true);
    await page.goto(base);const close=page.getByRole('button',{name:'Закрыть уведомление об установке'});await close.waitFor();await close.click();
    if(i===0)await page.getByRole('button',{name:'Открыть меню'}).click();
    await page.getByRole('button',{name:'Настройки',exact:true}).click();await page.getByRole('link',{name:'Настроить Telegram'}).click();

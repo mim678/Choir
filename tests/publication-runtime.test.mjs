@@ -50,7 +50,7 @@ test('fresh installation has no private data and creates an empty choir with ref
   assert.deepEqual(await (await fetch(origin + '/api/choirs', {headers})).json(), {choirs: []});
   const created = await fetch(origin + '/api/choirs', {
     method: 'POST', headers: {...headers, 'Content-Type': 'application/json'},
-    body: JSON.stringify({name: 'Example choir', timezone: 'Europe/Berlin'}),
+    body: JSON.stringify({name: 'Example choir', collectiveType: 'choir', timezone: 'Europe/Berlin'}),
   });
   assert.equal(created.status, 201);
   const {id} = await created.json();

@@ -11,7 +11,7 @@ assert.ok(live||new URL(base).hostname==='127.0.0.1');
   try{
    const context=await browser.newContext({viewport:{width:390,height:850},hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'}),page=await context.newPage(),errors=[];
    page.setDefaultTimeout(15000);page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
-   let id='qa',otherId='other',dictionary=[],productionWrites=0;
+   let id='qa',dictionary=[],productionWrites=0;
    const state=initial('Подсказки'),docs={};
    state.repertoire={meetings:[],imports:[],titles:['Ёлочка хоровая']};
    state.singing={regents:[],pianists:[],days:[{id:'historical',date:'2026-11-01',version:1,regent:'',pianist:'',items:[{id:'a',value:'Ёлочка историческая',regent:'',pianist:''}]}]};
@@ -30,12 +30,21 @@ assert.ok(live||new URL(base).hostname==='127.0.0.1');
     page.on('request',r=>{if(r.method()!=='GET'&&!r.url().includes('/api/'))productionWrites++});
    }else{
     const r=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:`suggestions-${engine.name()}-${Date.now()}@example.test`,password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(r.status(),303);
-    ({id}=await api('choirs',{name:state.name}));otherId=(await api('choirs',{name:'Второй хор'})).id;
+    ({id}=await api('choirs',{collectiveType:'choir',name:state.name}));await api('choirs',{collectiveType:'choir',name:'Второй хор'});
     await api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:0,type:'import',payload:{data:{format:'choir-import-v1',...state}}});
    }
    const editor=page.getByRole('region',{name:'Песни выбранного служения'}),input=n=>editor.getByRole('combobox',{name:'Песня '+n,exact:true});
    async function nav(){if(page.viewportSize().width<=760&&!await page.locator('.sidebar').evaluate(e=>e.classList.contains('open')))await page.getByRole('button',{name:'Открыть меню',exact:true}).click();await page.locator('.sidebar').getByRole('button',{name:'Общее пение',exact:true}).click();await page.waitForFunction(()=>innerWidth>760||document.querySelector('.sidebar').getBoundingClientRect().right<=0)}
-   async function open(){await page.goto(base);await page.getByRole('button',{name:'Закрыть уведомление об установке'}).click();await page.locator('#choir').selectOption(id);await nav();await page.getByLabel('Месяц общего пения').fill('2026-11')}
+   async function open(){
+    await page.goto(base);
+    await page.getByRole('button',{name:'Закрыть уведомление об установке'}).click();
+    const mobile=await page.locator('.mobile-menu').isVisible();
+    if(mobile)await page.getByRole('button',{name:'Открыть меню'}).click();
+    await page.locator('.choir-list').getByRole('button',{name:state.name,exact:true}).click();
+    if(mobile)await page.waitForFunction(()=>!document.querySelector('.sidebar').classList.contains('open'));
+    await nav();
+    await page.getByLabel('Месяц общего пения').fill('2026-11');
+   }
  const day=async date=>{await page.locator(`.singing-day[data-date="${date}"]`).click();await page.locator(`.singing-day[data-date="${date}"][aria-pressed="true"]`).waitFor();await editor.locator('.singing-fields:not([disabled])').waitFor()};
  const saved=async()=>{try{await page.waitForFunction(()=>document.querySelector('.singing-save')?.textContent==='Сохранено автоматически')}catch(e){console.error('SAVE DEBUG',engine.name(),page.viewportSize(),await editor.innerText(),errors);await page.screenshot({path:`outputs/dictionaries-1726-${stage}-${engine.name()}-failure.png`,fullPage:true});throw e}};
    await open();
@@ -65,7 +74,7 @@ assert.ok(live||new URL(base).hostname==='127.0.0.1');
     results.push({engine:engine.name(),width,numericHint:true,personalSuggestion:true,touch:true,keyboard:true,reload:true,nextDate:true});
    }
    // A new choir of the same account has the learned names, without copying calendar services.
-   await page.setViewportSize({width:1440,height:900});await page.locator('#choir').selectOption(otherId);await page.getByLabel('Месяц общего пения').fill('2026-11');await day('2026-11-25');
+   await page.setViewportSize({width:1440,height:900});await page.locator('.choir-list').getByRole('button',{name:'Второй хор',exact:true}).click();await page.getByLabel('Месяц общего пения').fill('2026-11');await day('2026-11-25');
    assert.equal(await input(1).inputValue(),'');await editor.getByRole('button',{name:'Названия',exact:true}).click();await input(1).fill('особенная');
    await editor.getByRole('option',{name:'Особенная мелодия 320',exact:true}).waitFor();await editor.getByRole('option',{name:'Особенная мелодия 320',exact:true}).click();await saved();
    // Choir titles remain available only in the repertoire; singing names never appear there.

@@ -1,10 +1,88 @@
-const CACHE='choir-shell-v3';
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(['/','/icon.svg','/manifest.webmanifest','/icon-192.png','/icon-512.png'])).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('choir-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/')||u.pathname.startsWith('/auth/')||['/signin-with-chatgpt','/signout-with-chatgpt','/callback'].includes(u.pathname))return;
- if(r.mode==='navigate'){if(u.searchParams.has('share')||u.searchParams.has('invite'))return;event.respondWith(fetch(r).then(res=>{if(res.ok&&!res.redirected){const copy=res.clone();caches.open(CACHE).then(c=>c.put('/',copy));}return res;}).catch(()=>caches.match('/')));return;}
- if(/\.(js|css|png|svg|woff2)$/.test(u.pathname))event.respondWith(caches.match(r).then(hit=>hit||fetch(r).then(res=>{if(res.ok){const clone=res.clone();caches.open(CACHE).then(c=>c.put(r,clone));}return res;})));
-});
+// The production build embeds its static, account-independent HTML and asset digests here.
+// Development uses the notification handlers without storing dev-server responses.
+const release = null /* OFFLINE_RELEASE */;
+const cacheName = release && 'choir-shell-' + release.version;
+
+if (release) {
+  self.addEventListener('install', event => {
+    event.waitUntil((async () => {
+      const cache = await caches.open(cacheName);
+      // addAll is atomic. A missing chunk or a fallback HTML response fails integrity
+      // verification and leaves the previous complete release in control.
+      await cache.addAll(Object.keys(release.assets).map(assetRequest));
+    })());
+  });
+
+  self.addEventListener('activate', event => {
+    event.waitUntil((async () => {
+      for (const key of await caches.keys()) {
+        if (key.startsWith('choir-shell-') && key !== cacheName) await caches.delete(key);
+      }
+      await self.clients.claim();
+    })());
+  });
+
+  self.addEventListener('message', event => {
+    const reply = event.ports[0];
+    if (!reply || (event.data?.type ?? event.data) !== 'CHOIR_OFFLINE_READY') return;
+    event.waitUntil((async () => {
+      try {
+        const cache = await caches.open(cacheName);
+        const stored = new Set((await cache.keys()).map(request => new URL(request.url).pathname));
+        const missing = Object.keys(release.assets).filter(path => !stored.has(path));
+        if (missing.length) await cache.addAll(missing.map(assetRequest));
+        reply.postMessage(true);
+      } catch {
+        reply.postMessage(false);
+      }
+    })());
+  });
+
+  self.addEventListener('fetch', event => {
+    const request = event.request;
+    const url = new URL(request.url);
+    if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+
+    if (request.mode === 'navigate') {
+      // Only a private app launch may use the static offline shell. Auth callbacks,
+      // invitation and public report URLs must always check the server.
+      if (url.pathname !== '/' || [...url.searchParams.keys()].some(key =>
+        !['choir', 'tab', 'import', 'support'].includes(key))) return;
+      event.respondWith(networkOrFallback(request, () => new Response(release.html, {
+        headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'}
+      })));
+    } else if (url.pathname === '/manifest.webmanifest') {
+      event.respondWith(networkOrFallback(request, () => new Response(release.manifest, {
+        headers: {'Content-Type': 'application/manifest+json'}
+      })));
+    } else if (!url.search && Object.hasOwn(release.assets, url.pathname)) {
+      event.respondWith((async () => {
+        const cache = await caches.open(cacheName);
+        return (await cache.match(url.pathname)) || fetch(request);
+      })());
+    }
+  });
+}
+
+function assetRequest(path) {
+  return new Request(path, {integrity: release.assets[path], cache: 'reload', credentials: 'omit', redirect: 'error'});
+}
+
+async function networkOrFallback(request, fallback) {
+  let timeout;
+  try {
+    const response = await Promise.race([
+      fetch(request),
+      new Promise(resolve => {timeout = setTimeout(() => resolve(null), 4500);})
+    ]);
+    if (!response || response.status >= 500 && response.status < 600) return fallback();
+    return response;
+  } catch {
+    return fallback();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
 
 self.addEventListener('push',event=>{
  // No message text or attachments are exposed on a shared device's lock screen.

@@ -11,7 +11,7 @@ WORKDIR /app
 ENV NODE_ENV=production PORT=18610 DATA_DIR=/data COOKIE_SECURE=true
 COPY --from=build /app/dist-local ./dist-local
 COPY standalone ./standalone
-COPY lib/i18n.mjs ./lib/
+COPY lib/i18n.mjs lib/collective-type.mjs ./lib/
 COPY lib/locales ./lib/locales
 RUN mkdir /data /backups /monitor && chown node:node /data /backups /monitor
 USER node

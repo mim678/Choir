@@ -14,11 +14,11 @@ test('Dates, types, duplicate item IDs and oversized names are validated atomica
 test('Malformed import and duplicate imported meetings fail without partial changes',()=>{for(const data of [{...bundle(),meetings:[meeting(),meeting()]},{...bundle(),meetings:[{...meeting(),source:{}}]}])assert.throws(()=>cmd(initial('Хор'),'repertoireImport',{data}));});
 test('Full archive import cannot overwrite a choir containing only repertoire',()=>{const s=cmd(initial('Хор'),'repertoireSave',{meeting:meeting()});assert.throws(()=>cmd(s,'import',{data:{format:'choir-import-v1',members:[],events:[],marks:{},repertoire:{meetings:[],imports:[]}}}));assert.equal(s.repertoire.meetings.length,1)});
 
-test('Saved titles survive renaming, deletion and archive export/import',()=>{
+test('Catalog follows edits and deletion across archive export/import',()=>{
  let s=cmd(initial('Хор'),'repertoireSave',{meeting:meeting()});
  s=cmd(s,'repertoireSave',{meeting:{...meeting(),items:[{...meeting().items[0],title:'Другая песня'}]},beforeVersion:1});
  s=cmd(s,'repertoireDelete',{meetingId:'one',beforeVersion:2});
- assert.deepEqual(s.repertoire.titles,['Другая песня','Песня']);
+ assert.deepEqual(s.repertoire.titles,[]);
  const data=validateImport({format:'choir-import-v1',members:[],events:[],marks:{},repertoire:s.repertoire});
  assert.deepEqual(cmd(initial('Второй хор'),'import',{data:{format:'choir-import-v1',...data}}).repertoire.titles,s.repertoire.titles);
 });
@@ -27,7 +27,7 @@ test('Legacy/imported titles seed suggestions and names are deduplicated without
  const s=cmd(initial('Хор'),'repertoireImport',{data:bundle(m)});
  assert.deepEqual(s.repertoire.titles,['Песня']);assert.equal(s.repertoire.meetings[0].items.length,2);
  const legacy={...s,repertoire:{meetings:s.repertoire.meetings,imports:[]}};
- assert.deepEqual(cmd(legacy,'repertoireDelete',{meetingId:'one',beforeVersion:1}).repertoire.titles,['Песня']);
+ assert.deepEqual(cmd(legacy,'repertoireDelete',{meetingId:'one',beforeVersion:1}).repertoire.titles,[]);
 });
 test('Archived title dictionary is validated and cannot inject non-strings',()=>{
  for(const titles of [42,'bad',[null],[''],['x'.repeat(501)],Array(10001).fill('Песня')])assert.throws(()=>validateImport({format:'choir-import-v1',members:[],events:[],marks:{},repertoire:{meetings:[],imports:[],titles}}));

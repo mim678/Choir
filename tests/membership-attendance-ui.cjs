@@ -8,7 +8,7 @@ assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname),'Disposable
  const context=await browser.newContext({viewport:{width:390,height:1000},serviceWorkers:'block'}),page=await context.newPage();page.setDefaultTimeout(12000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const signup=await context.request.post(base+'/auth/login',{headers:{Origin:base},form:{email:'membership-'+engine.name()+Date.now()+'@example.test',password:'test-password-2026',action:'register'},maxRedirects:0});assert.equal(signup.status(),303);
  async function api(path,data){const r=await context.request.fetch(base+'/api/'+path,{method:data?'POST':'GET',headers:{Origin:base},data});assert.ok(r.ok(),await r.text());return r.json()}
- const {id}=await api('choirs',{name:'История состава'}),doc=()=>api('choirs/'+id);
+ const {id}=await api('choirs',{collectiveType:'choir',name:'История состава'}),doc=()=>api('choirs/'+id);
  async function cmd(type,payload){const d=await doc();return api('choirs/'+id+'/command',{id:crypto.randomUUID(),revision:d.revision,type,payload})}
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Moscow'}),prev=new Date(today.slice(0,7)+'-15T12:00:00Z');prev.setUTCMonth(prev.getUTCMonth()-1);const month=prev.toISOString().slice(0,7),d=n=>month+'-'+String(n).padStart(2,'0');
  const phase=(from,status)=>({from,status,level:'main',scope:'all',reason:'ЛИЧНАЯ ПРИЧИНА'});

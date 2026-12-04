@@ -88,7 +88,7 @@ test('Both dictionaries stay separate through a full import, saves and repertoir
   const singing=f.db.prepare('SELECT * FROM singing_dictionaries').all();
   const singingState=JSON.parse(f.db.prepare('SELECT state FROM choirs WHERE id=?').get('a').state).singing;
   assert.equal((await f.command('alice','a','repertoireSave',{meeting:f.meeting('Новая хоровая'),beforeVersion:1})).status,200);
-  assert.equal((await f.command('alice','a','repertoireTitleRename',{before:'Общее название',title:'Переименовано для хора',beforeTitleVersion:0})).status,200);
+  assert.equal((await f.command('alice','a','repertoireTitleRename',{before:'Новая хоровая',title:'Переименовано для хора',beforeTitleVersion:0})).status,200);
   assert.deepEqual(f.db.prepare('SELECT * FROM singing_dictionaries').all(),singing);
   assert.deepEqual(JSON.parse(f.db.prepare('SELECT state FROM choirs WHERE id=?').get('a').state).singing,singingState);
   const repertoire=f.db.prepare('SELECT * FROM song_dictionaries').all();

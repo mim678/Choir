@@ -31,7 +31,7 @@ test('Delete suppresses scheduled regeneration in both calendars, keeps marks, e
  const marks=structuredClone(s.marks),saved=s.repertoire.meetings[0];s=cmd(s,'repertoireDelete',{meetingId:saved.id,beforeVersion:1});
  assert.deepEqual(day(s),[]);assert.equal(repertoirePeriod(s,'2026-01').dates.includes('2026-01-04'),true);assert.equal(repertoirePeriod(s,'2026-01').events.some(e=>e.date==='2026-01-04'),false);assert.deepEqual(s.marks,marks);assert.equal(statistics(s,'2026-01-01','2026-12-31').held,0);
  assert.throws(()=>cmd(s,'repertoireSave',{meeting:saved,beforeVersion:1}),e=>e.status===409);assert.throws(()=>cmd(s,'eventStatus',{eventId:virtual.eventId,status:'planned'}),e=>e.status===409);
- assert.deepEqual(s.repertoire.titles,['Песня']);
+ assert.deepEqual(s.repertoire.titles,[]);
  const restored=validateImport({format:'choir-import-v1',members:s.members,events:s.events,marks:s.marks,repertoire:s.repertoire});assert.deepEqual(day({...s,...restored}),[]);
 });
 test('Attendance cancellation remains visible and restorable with repertoire and exact marks intact',()=>{
@@ -67,4 +67,32 @@ test('API commits linked meetings atomically; access and revision guards protect
  assert.equal(await call('other','conductorAdd',{name:'Павел'},0),403);assert.equal(await call('owner','repertoireSave',{meeting:meeting('api')},0),200);const row=db.prepare('SELECT * FROM choirs').get(),s=JSON.parse(row.state);assert.equal(day(s).length,1);assert.equal(s.repertoire.meetings[0].eventId,s.events[0].id);
  assert.equal(await call('owner','repertoireDelete',{meetingId:'api',beforeVersion:1},0),409);assert.equal(await call('owner','repertoireDelete',{meetingId:'api',beforeVersion:1},1),200);assert.deepEqual(day(JSON.parse(db.prepare('SELECT state FROM choirs').get().state)),[]);
  }finally{db.close()}
+});
+
+test('Successive autosaves and old archive indexes only list titles still present in this calendar',()=>{
+ const partial='В рука',full='В руках Творца Пр.Удел №4';
+ const m=meeting('first','2026-01-04','service',[piece(partial)]);
+ let s=cmd(initial('Хор'),'repertoireSave',{meeting:m});
+ const report=()=>repertoireStatistics(s,'2026','2026-11-28').songs.map(song=>song.title);
+ // Another date can legitimately contain the shorter title.
+ s=cmd(s,'repertoireSave',{meeting:{...m,id:'second',date:'2025-01-05'}});
+ s=cmd(s,'repertoireSave',{meeting:{...m,items:[{...m.items[0],title:full}]},beforeVersion:1});
+ assert.deepEqual(report().sort(),[partial,full].sort());
+ s=cmd(s,'repertoireDelete',{meetingId:'second',beforeVersion:1});
+ assert.deepEqual(s.repertoire.titles,[full]);
+ s.repertoire.titles.push(partial); // An older client or backup may still have the sticky index.
+ assert.deepEqual(report(),[full]);
+ const imported=validateImport({format:'choir-import-v1',members:[],events:s.events,marks:{},repertoire:s.repertoire});
+ assert.deepEqual(imported.repertoire.titles,[full]);
+ s=cmd(s,'repertoireSave',{meeting:{...m,items:[]},beforeVersion:2});
+ assert.deepEqual(report(),[]);assert.deepEqual(s.repertoire.titles,[]);
+});
+
+test('Legacy entries linked to hidden events are excluded for owners and repertoire-only helpers',async()=>{
+ const {visibleState,permissionsAt}=await import('../lib/permissions.mjs');
+ const s=initial('Хор'),m=meeting('hidden','2026-01-04','service',[piece('Лишнее')]);
+ s.events=[{id:'removed',date:m.date,time:'10:00',title:'Собрание',kind:'service',status:'planned',deleted:true}];
+ s.repertoire={meetings:[{...m,eventId:'removed'},meeting('visible','2026-01-11')],titles:['Лишнее'],imports:[]};
+ const helper=visibleState(s,{...permissionsAt('none'),repertoire:'view'});
+ for(const state of [s,helper])assert.deepEqual(repertoireStatistics(state,'2026','2026-11-28').songs.map(x=>x.title),['Песня']);
 });
