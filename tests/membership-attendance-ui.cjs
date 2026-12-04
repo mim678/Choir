@@ -15,13 +15,14 @@ assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname),'Disposable
  const members=[{id:'a',name:'Анна Активная',voice:'Сопрано',history:[phase(d(1),'active')]},{id:'p',name:'Полина Пауза',voice:'Альт',history:[phase(d(1),'active'),phase(d(3),'paused')]},{id:'l',name:'Виктор Выбыл',voice:'Бас',history:[phase(d(1),'active'),phase(d(4),'left')]},{id:'r',name:'Роман Вернулся',voice:'Тенор',history:[phase(d(1),'active'),phase(d(3),'paused'),phase(d(5),'active')]}];
  const events=[['before',d(2)],['pause',d(4)],['return',d(6)],['current',today]].map(([id,date])=>({id,date,kind:'rehearsal',title:'Спевка',time:'19:00',source:'extra',status:'held',reason:''}));
  await cmd('import',{data:{format:'choir-import-v1',members,events,marks:{before:Object.fromEntries(members.map(m=>[m.id,['present',false,null]]))}}});
+ const journalCount=n=>page.waitForFunction(count=>Object.keys(localStorage).filter(key=>key.startsWith('choir:outbox:')).length===count,n);
  const modal=page.locator('.modal[role=dialog]'),attendance=page.locator('.attendance');
  async function open(){await page.goto(base);await page.getByRole('button',{name:'Закрыть уведомление об установке'}).click();await attendance.waitFor()}
  async function nav(name){if(await page.getByRole('button',{name:'Открыть меню',exact:true}).isVisible())await page.getByRole('button',{name:'Открыть меню',exact:true}).click();await page.locator('.sidebar nav').getByRole('button',{name,exact:true}).click()}
- async function status(name,value,from=today){await page.getByRole('button',{name:'Статус: '+name,exact:true}).click();await modal.locator('select[name=status]').selectOption(value);await modal.getByLabel('Статус действует с',{exact:true}).fill(from);await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'})}
+ async function status(name,value,from=today){await page.getByRole('button',{name:'Статус: '+name,exact:true}).click();await modal.locator('select[name=status]').selectOption(value);await modal.getByLabel('Статус действует с',{exact:true}).fill(from);await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'});await journalCount(0)}
  await open();
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert.equal(await attendance.locator('.singer').count(),2);for(const name of ['Полина Пауза','Виктор Выбыл'])assert.equal(await attendance.getByText(name,{exact:true}).count(),0);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false)}
- await page.setViewportSize({width:390,height:1000});await page.getByRole('button',{name:'Отметить остальных',exact:true}).click();await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'});assert.deepEqual(Object.keys((await doc()).state.marks.current).sort(),['a','r']);
+ await page.setViewportSize({width:390,height:1000});await page.getByRole('button',{name:'Отметить остальных',exact:true}).click();await modal.getByRole('button',{name:'Сохранить',exact:true}).click();await modal.waitFor({state:'hidden'});await journalCount(0);assert.deepEqual(Object.keys((await doc()).state.marks.current).sort(),['a','r']);
  // Old dates also show only the current active roster; original marks stay stored.
  await page.getByRole('button',{name:'Предыдущий месяц',exact:true}).click();await page.locator('.calendar-day[data-date="'+d(2)+'"] .calendar-meeting').click();assert.equal(await attendance.locator('.singer').count(),2);assert.equal(Object.keys((await doc()).state.marks.before).length,4);
  // Footer opens all roster entries, including former members. Return is explicitly dated.
@@ -41,9 +42,15 @@ assert.ok(['localhost','127.0.0.1'].includes(new URL(base).hostname),'Disposable
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.screenshot({path:'/work/outputs/departure-card-'+engine.name()+'-'+width+'.png',fullPage:true})}
  await page.setViewportSize({width:390,height:1000});
  // Offline mark is rejected on reconnect if another device paused the member in the meantime.
- await nav('Посещаемость');await context.setOffline(true);await attendance.getByRole('button',{name:'Отсутствует: Полина Пауза',exact:true}).click();await page.locator('.queue-banner').waitFor();
+ await nav('Посещаемость');await context.setOffline(true);await attendance.getByRole('button',{name:'Отсутствует: Полина Пауза',exact:true}).click();await journalCount(1);
  await cmd('phase',{memberId:'p',from:today,status:'paused',level:'main'});
- await context.setOffline(false);await page.getByRole('alert').filter({hasText:'Верните его через «Состав»'}).waitFor();assert.equal((await doc()).state.marks.current.p[0],'present');assert.equal(await attendance.getByText('Полина Пауза',{exact:true}).count(),0);assert.equal(await page.locator('.queue-banner').count(),1);
+ await context.setOffline(false);
+ await page.getByRole('alert').filter({hasText:'Верните его через «Состав»'}).waitFor();
+ await journalCount(0);
+ assert.equal((await doc()).state.marks.current.p[0],'present');
+ assert.equal(await attendance.getByText('Полина Пауза',{exact:true}).count(),0);
+ assert.equal(await page.getByRole('dialog',{name:'Какую версию сохранить?'}).count(),0);
+ assert.equal(await page.evaluate(()=>Object.keys(localStorage).filter(key=>key.startsWith('choir:undelivered:')).length),1);
  assert.deepEqual(errors,[]);fs.writeFileSync('/work/outputs/membership-attendance-'+engine.name()+'.json',JSON.stringify({passed:true,widths:[320,390,1440],currentRoster:true,oldDatesHidden:true,bulk:true,datedReturn:true,sameDayHistory:true,reload:true,statsPauseExit:true,exactHistoryDates:true,offlineStaleRejected:true,productionWrites:0}));
  console.log('PASS '+engine.name()+': current roster, old dates, bulk, dated return, complete history, report cells/timeline, offline rejection');
  }finally{await browser.close()}

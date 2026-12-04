@@ -1,5 +1,5 @@
 import {tr,translated,uiLocale} from '@/lib/i18n.mjs';
-import React,{useMemo,useRef,useState} from 'react';
+import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {ChevronLeft,ChevronRight,Plus,Search,Trash2,X} from 'lucide-react';
 import {scrollBehavior,useViewTransition} from './view-motion';
 import {singingSong,singingKey,singingReport,singingSummary,searchSinging,singingServices} from '@/lib/common-singing.mjs';
@@ -7,6 +7,7 @@ import {SongTitleInput} from './song-title-input';
 import {singingFrequency} from '@/lib/singing-frequency.mjs';
 import './singing-report.css';
 
+import type {EditorScope} from './editor-draft';
 import {useSingingAutosave,type SingingItem as Item,type SingingDay as Day} from './singing-autosave';
 type Singing={days:Day[];regents:string[];pianists:string[];settingsVersion?:number};
 type Command=(type:string,payload:any)=>Promise<boolean>;
@@ -19,7 +20,7 @@ const short=(value:string)=>new Date(value+'T12:00:00').toLocaleDateString(uiLoc
 const label=(song:any)=>song.number?`№ ${song.value}${song.title?' · '+song.title:''}`:song.title;
 const sortOptions=translated([['popular','Самые исполняемые'],['rare','Редко исполняемые'],['recent','Недавние'],['oldest','Давно не исполняли']] as const);
 
-export function CommonSinging({readOnly=false,state,personalTitles=[],today,busy,error,command,onDirtyChange}:{readOnly?:boolean;state:{singing?:Singing};personalTitles?:string[];today:string;busy:boolean;error:string;command:Command;onDirtyChange:(dirty:boolean)=>void}){
+export function CommonSinging({editorScope,readOnly=false,state,personalTitles=[],today,busy,error,command,onDirtyChange}:{editorScope?:EditorScope;readOnly?:boolean;state:{singing?:Singing};personalTitles?:string[];today:string;busy:boolean;error:string;command:Command;onDirtyChange:(dirty:boolean)=>void}){
  const singing=state.singing||empty;
  const services:Day[]=useMemo(()=>singingServices(singing),[singing]);
  const [period,setPeriod]=useState('all');
@@ -34,8 +35,18 @@ export function CommonSinging({readOnly=false,state,personalTitles=[],today,busy
  const summary=useMemo(()=>singingSummary(singing,today,range),[singing,today,range]);
  const totals=useMemo(()=>new Map(report.map((s:any)=>[s.key,s.count])),[report]);
  const filtered=useMemo(()=>searchSinging(periodReport,query).sort((a:any,b:any)=>(sort==='popular'?b.count-a.count:sort==='rare'?a.count-b.count:sort==='recent'?(b.last||'').localeCompare(a.last||''):(a.last||'').localeCompare(b.last||''))||label(a).localeCompare(label(b),'ru')),[periodReport,query,sort]);
- const {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit,flush,remove}=useSingingAutosave(command,busy,onDirtyChange);
+ const {draft,current,dirty,saving,failed,deleting,deleteFailed,replace,edit,flush,remove}=useSingingAutosave(command,busy,onDirtyChange,editorScope,
+  value=>singing.days.find(d=>(d.id||d.date)===value.id&&d.version===value.version)||null,
+  value=>setMonth(value.date.slice(0,7)));
  const latestServices=useRef(services);latestServices.current=services;
+ useEffect(()=>{
+  if(!editorScope||dirty||saving||!draft||draft.version===undefined)return;
+  const saved=services.find(d=>d.id===draft.id);
+  if(!saved){replace(null);return;}
+  const fields=(d:Day)=>[d.regent,d.pianist,d.items.filter(i=>i.value.trim()).map(i=>[i.id,singingSong(i.value).value,i.regent,i.pianist])];
+  if(JSON.stringify(fields(draft))!==JSON.stringify(fields(saved)))replace(padded(structuredClone(saved)));
+  else if(saved.version!==draft.version)replace({...draft,version:saved.version});
+ },[services,draft,dirty,saving]);
  const navigating=useRef(false);
  async function open(date:string,id?:string,add=false){
   if(navigating.current||deleting||readOnly&&add)return false;

@@ -1,8 +1,18 @@
 {
+  "Для проверки прав помощника нужен интернет. Коллективы владельца автоматически сохраняются на его устройстве после входа.": {"en": "Assistants need an internet connection to verify their permissions. After sign-in, an owner’s groups are automatically saved on their device.", "de": "Für die Prüfung der Zugriffsrechte einer Assistenz ist Internet nötig. Nach der Anmeldung werden die eigenen Gruppen automatisch auf dem Gerät gespeichert."},
+  "Работа без интернета и выбор версии записи": {"en": "Working offline and choosing between versions", "de": "Offline arbeiten und eine Version auswählen"},
+  "После входа с интернетом приложение автоматически сохраняет на устройстве данные ваших коллективов.": {"en": "When you sign in online, the app automatically saves your groups on this device.", "de": "Sobald Sie sich mit Internetverbindung anmelden, speichert die App Ihre Gruppen automatisch auf diesem Gerät."},
+  "Когда связь вернётся, приложение автоматически отправит сохранённые правки. Если браузер приостановил приложение, отправка продолжится при следующем открытии.": {"en": "The app sends saved edits automatically when connectivity returns. If the browser suspends the app, syncing resumes the next time you open it.", "de": "Wenn wieder eine Verbindung besteht, sendet die App gespeicherte Änderungen automatisch. Falls der Browser die App angehalten hat, wird die Übertragung beim nächsten Öffnen fortgesetzt."},
+  "Локальные копии хранятся в этом браузере или установленном приложении. При очистке данных сайта удаляются и правки, которые ещё хранятся только на устройстве.": {"en": "Local copies are stored in this browser or installed app. Clearing site data also removes edits that are still only on this device.", "de": "Lokale Kopien bleiben in diesem Browser oder in der installierten App. Wenn Sie die Websitedaten löschen, werden auch Änderungen entfernt, die bisher nur auf diesem Gerät gespeichert sind."},
+  "Сохранятся ли мои правки, если я закрою приложение без интернета?": {"en": "Will my edits be saved if I close the app while offline?", "de": "Bleiben meine Änderungen erhalten, wenn ich die App offline schließe?"},
+  "Да. Можно закрыть вкладку или установленное приложение. Сохранённые изменения останутся в этом браузере и будут видны при следующем открытии.": {"en": "Yes. You can close the tab or the installed app. Saved edits stay in this browser and will be visible when you reopen it.", "de": "Ja. Sie können den Tab oder die installierte App schließen. Gespeicherte Änderungen bleiben in diesem Browser und sind beim nächsten Öffnen wieder sichtbar."},
+  "На другом устройстве правки появятся после отправки на сервер. Приложение возобновит отправку автоматически, даже если в этот момент открыт другой ваш коллектив.": {"en": "Edits appear on your other devices once they reach the server. Uploads resume automatically, even if you are viewing another one of your groups.", "de": "Auf Ihren anderen Geräten erscheinen Änderungen, sobald sie den Server erreicht haben. Die Übertragung wird automatisch fortgesetzt, auch wenn gerade eine andere Ihrer Gruppen geöffnet ist."},
+  "Как выбрать версию записи, которую одновременно изменил помощник?": {"en": "Which version should I keep if an assistant edited the same record?", "de": "Welche Version soll ich behalten, wenn eine Assistenz denselben Eintrag bearbeitet hat?"},
+  "Если вы изменили разные данные, обе правки сохранятся автоматически. Когда одно значение изменилось по-разному, приложение покажет варианты «На устройстве» и «На сервере».": {"en": "Changes to different details are saved automatically. When the same value was changed in different ways, the app shows both versions under “On this device” and “On the server”.", "de": "Änderungen an unterschiedlichen Angaben werden automatisch gespeichert. Wurde derselbe Wert unterschiedlich geändert, zeigt die App beide Versionen unter „Auf diesem Gerät“ und „Auf dem Server“."},
+  "Сравните значения и выберите «Сохранить мою версию» или «Оставить версию с сервера». После выбора отправка продолжится автоматически.": {"en": "Compare the values and choose “Save my version” or “Keep the server version”. Uploads then continue automatically.", "de": "Vergleichen Sie die Werte und wählen Sie „Meine Version speichern“ oder „Serverversion behalten“. Die Übertragung wird danach automatisch fortgesetzt."},
+  "Закрытие окна сохраняет вход в ваш аккаунт и оставляет правки на устройстве.": {"en": "Closing the window keeps you signed in and retains your edits on the device.", "de": "Wenn Sie das Fenster schließen, bleiben Sie angemeldet und Ihre Änderungen bleiben auf dem Gerät."},
+  "Для смены аккаунта нажмите «Выйти» в боковом меню. Если остались неотправленные правки, приложение продолжит их отправку при следующем входе в тот же аккаунт.": {"en": "To switch accounts, choose “Sign out” in the sidebar. If there are unsent edits, uploads resume the next time you sign in to the same account.", "de": "Um das Konto zu wechseln, wählen Sie in der Seitenleiste „Abmelden“. Ausstehende Änderungen werden bei der nächsten Anmeldung mit demselben Konto weiter übertragen."},
   "Для первого открытия коллектива или проверки прав помощника нужен интернет.": {"en":"Connect to the internet to open a group for the first time or verify assistant access.","de":"Stellen Sie eine Internetverbindung her, um eine Gruppe erstmals zu öffnen oder die Zugriffsrechte einer Assistenz zu prüfen."},
-  "Защитить данные от автоматической очистки": {"en":"Protect data from automatic removal","de":"Daten vor automatischem Löschen schützen"},
-  "Браузер включил постоянное хранение данных сайта.": {"en":"Your browser has enabled persistent storage for this site.","de":"Ihr Browser hat die dauerhafte Speicherung für diese Website aktiviert."},
-  "Браузер использует обычное хранилище. При нехватке места он может очистить данные сайта.": {"en":"Your browser is using standard storage. It may clear site data if space runs low.","de":"Ihr Browser verwendet den normalen Speicher. Bei Platzmangel kann er Websitedaten löschen."},
   "В чате поддержки можно набрать вопрос без интернета. Текст восстановится после перезапуска на этом устройстве. Для отправки подключитесь к сети, при необходимости прикрепите файлы заново и нажмите «Отправить».": {"en": "You can type a support question offline. The text will be restored when you reopen the app on this device. To send it, go online, reattach any files if needed and press “Send”.", "de": "Sie können Ihre Frage im Support-Chat offline eingeben. Wenn Sie die App auf diesem Gerät erneut öffnen, wird der Text wiederhergestellt. Stellen Sie zum Senden eine Internetverbindung her, hängen Sie bei Bedarf Dateien erneut an und tippen Sie auf „Senden“."},
   "Коллектив недоступен. Скачайте очередь, чтобы сохранить свои изменения.": {"en":"This group is unavailable. Download the queue to keep your changes.","de":"Diese Gruppe ist nicht verfügbar. Laden Sie die Warteschlange herunter, um Ihre Änderungen zu behalten."},
   "Общее пение": {
@@ -1377,10 +1387,6 @@
     "en": "Check the internet connection and select “Sync”. If a mark has already been changed on another device, the app reports a conflict.",
     "de": "Prüfen Sie die Internetverbindung und wählen Sie „Synchronisieren“. Falls eine Markierung bereits auf einem anderen Gerät geändert wurde, meldet die App einen Konflikt."
   },
-  "Нажмите «Разобрать очередь». При необходимости сначала используйте «Скачать очередь», чтобы сохранить копию неотправленных операций.": {
-    "en": "Select “Review queue”. If needed, first use “Download queue” to keep a copy of unsent operations.",
-    "de": "Wählen Sie „Warteschlange prüfen“. Verwenden Sie bei Bedarf zunächst „Warteschlange herunterladen“, um eine Kopie der nicht gesendeten Vorgänge zu sichern."
-  },
   "Сверьте спорную встречу с актуальными данными. «Удалить» убирает только выбранную неотправленную операцию из очереди; серверные отметки от этого не меняются.": {
     "en": "Compare the disputed event with the current data. “Delete” removes only the selected unsent operation from the queue; it does not change marks on the server.",
     "de": "Vergleichen Sie den strittigen Termin mit den aktuellen Daten. „Löschen“ entfernt nur den ausgewählten nicht gesendeten Vorgang aus der Warteschlange; die Markierungen auf dem Server werden dadurch nicht geändert."
@@ -1389,33 +1395,9 @@
     "en": "After resolving the queue, set the required mark again and wait for it to save. Signing out is blocked until the queue is sent or resolved.",
     "de": "Setzen Sie nach dem Bereinigen die gewünschte Markierung erneut und warten Sie auf die Speicherung. Solange die Warteschlange nicht gesendet oder bereinigt ist, ist die Abmeldung gesperrt."
   },
-  "Что делать при ошибке сохранения или одновременном редактировании?": {
-    "en": "What should I do after a save error or simultaneous editing?",
-    "de": "Was tun bei einem Speicherfehler oder gleichzeitiger Bearbeitung?"
-  },
-  "Прочитайте сообщение об ошибке и проверьте связь. Если запись изменили на другом устройстве, старый редактор может отказаться сохранять поверх новых данных.": {
-    "en": "Read the error message and check the connection. If a record was changed on another device, an older editor may refuse to save over newer data.",
-    "de": "Lesen Sie die Fehlermeldung und prüfen Sie die Verbindung. Falls ein Eintrag auf einem anderen Gerät geändert wurde, kann ein älterer Editor das Überschreiben der neueren Daten verweigern."
-  },
-  "Сначала сохраните нужный несохранённый текст отдельно. Затем откройте актуальную запись и внесите изменения повторно.": {
-    "en": "First copy any unsaved text you need somewhere safe. Then open the current record and make your changes again.",
-    "de": "Sichern Sie zunächst benötigte ungespeicherte Texte separat. Öffnen Sie danach den aktuellen Eintrag und nehmen Sie die Änderungen erneut vor."
-  },
-  "В общем пении используйте «Повторить» после восстановления связи. Если нужно принять серверный вариант, нажмите «Загрузить сохранённое» и подтвердите потерю локального ввода.": {
-    "en": "In congregational singing, use “Retry” once the connection returns. To accept the server version, select “Load saved data” and confirm discarding local input.",
-    "de": "Verwenden Sie im Gemeindegesang nach Wiederherstellung der Verbindung „Erneut versuchen“. Wählen Sie zum Übernehmen der Serverversion „Gespeicherte Daten laden“ und bestätigen Sie das Verwerfen lokaler Eingaben."
-  },
-  "В хоровом репертуаре также есть «Повторить» и «Загрузить сохранённое». При ошибке переход к другой дате останавливается, чтобы не потерять ввод.": {
-    "en": "Choir repertoire also offers “Retry” and “Load saved data”. On an error, moving to another date is stopped to prevent losing your input.",
-    "de": "Auch im Chorrepertoire gibt es „Erneut versuchen“ und „Gespeicherte Daten laden“. Bei einem Fehler wird der Wechsel zu einem anderen Datum angehalten, damit Ihre Eingaben erhalten bleiben."
-  },
   "Как получить обновление приложения и безопасно выйти?": {
     "en": "How do I update the app and sign out safely?",
     "de": "Wie aktualisiere ich die App und melde mich sicher ab?"
-  },
-  "Сначала дождитесь «Сохранено автоматически» в хоровом репертуаре и общем пении, а также отправки офлайн-очереди.": {
-    "en": "First wait for “Saved automatically” in choir repertoire and congregational singing, and for the offline queue to be sent.",
-    "de": "Warten Sie zunächst auf „Automatisch gespeichert“ im Chorrepertoire und Gemeindegesang sowie auf das Senden der Offline-Warteschlange."
   },
   "При подключённом интернете обновите страницу. В установленном приложении можно закрыть его и открыть снова.": {
     "en": "With an internet connection, reload the page. For the installed app, you can close it and open it again.",
@@ -1424,10 +1406,6 @@
   "Если нужной записи не видно, проверьте аккаунт, выбранный коллектив, месяц или период и фильтры.": {
     "en": "If an entry is missing, check the account, selected choir, month or period, and filters.",
     "de": "Falls ein Eintrag fehlt, prüfen Sie das Konto, den ausgewählten Chor, Monat oder Zeitraum sowie die Filter."
-  },
-  "Для смены аккаунта нажмите «Выйти» в боковой панели. Серверная история останется в аккаунте; локальные данные текущего входа будут очищены.": {
-    "en": "To switch accounts, select “Sign out” in the sidebar. Server history remains in the account; local data for the current sign-in will be cleared.",
-    "de": "Wählen Sie zum Kontowechsel „Abmelden“ in der Seitenleiste. Der Verlauf auf dem Server bleibt im Konto erhalten; lokale Daten der aktuellen Anmeldung werden gelöscht."
   },
   "е": {
     "en": "е",
@@ -1477,53 +1455,17 @@
     "en": "Open Settings → Group. The owner can choose a different type and select Save. The labels will update and the roster and history will be preserved.",
     "de": "Öffnen Sie Einstellungen → Gruppe. Als Eigentümer können Sie einen anderen Typ wählen und speichern. Die Bezeichnungen ändern sich, die Mitgliederliste und der Verlauf bleiben erhalten."
   },
-  "Помощнику нужен интернет для проверки прав. Владелец может работать со своими коллективами на подготовленном устройстве.": {
-    "en": "Assistants need a connection so their permissions can be checked. Owners can work with their own groups on a prepared device.",
-    "de": "Für die Prüfung der Zugriffsrechte benötigen Assistenzen Internet. Eigentümer können auf einem vorbereiteten Gerät mit ihren eigenen Gruppen arbeiten."
-  },
   "Дождитесь сохранения ввода. Без интернета владелец может скачать JSON и PDF из копии на устройстве, включая изменения в очереди. Помощник скачивает разрешённые разделы при подключении к серверу.": {
     "en": "Wait for the editor to finish saving. Offline, owners can download JSON and PDF files from the device copy, including queued changes. Assistants download the sections they can access while connected to the server.",
     "de": "Warten Sie, bis die Eingabe gespeichert ist. Offline können Eigentümer JSON und PDF aus der Gerätekopie samt ausstehenden Änderungen herunterladen. Assistenzen laden freigegebene Bereiche bei bestehender Serververbindung herunter."
-  },
-  "Работа без сети, очередь изменений и конфликты": {
-    "en": "Working offline, pending changes and conflicts",
-    "de": "Offline arbeiten, ausstehende Änderungen und Konflikte"
-  },
-  "Войдите с интернетом на своём устройстве. В «Настройках» откройте блок «Работа без интернета» и дождитесь готовности приложения и копий всех своих коллективов.": {
-    "en": "Sign in on your device while online. In Settings, check Working offline and wait until the app and copies of all your groups are ready.",
-    "de": "Melden Sie sich auf Ihrem Gerät mit Internet an. Prüfen Sie in den Einstellungen unter „Offline arbeiten“, ob die App und Kopien aller eigenen Gruppen bereit sind."
   },
   "Без сети владелец может менять состав, встречи, отметки, расписание, репертуар и общее пение. Сохранённые правки остаются на этом устройстве после закрытия приложения. Статистика учитывает их сразу.": {
     "en": "Offline, owners can edit members, events, attendance, schedules, repertoire and congregational singing. Saved edits stay on this device when the app closes and appear in statistics immediately.",
     "de": "Offline können Eigentümer Mitglieder, Termine, Anwesenheit, Zeitpläne, Repertoire und Gemeindegesang bearbeiten. Gespeicherte Änderungen bleiben beim Schließen auf diesem Gerät und fließen sofort in die Statistik ein."
   },
-  "Когда связь вернётся, оставьте приложение открытым или запустите его снова. Изменения отправятся автоматически. Дождитесь исчезновения очереди перед переходом на другое устройство.": {
-    "en": "When the connection returns, leave the app open or reopen it. Changes will be sent automatically. Wait for the queue to clear before switching devices.",
-    "de": "Lassen Sie die App nach der Wiederverbindung geöffnet oder öffnen Sie sie erneut. Änderungen werden automatisch gesendet. Warten Sie vor einem Gerätewechsel, bis die Warteschlange leer ist."
-  },
   "Подключение нужно для входа, смены языка аккаунта, создания и удаления коллектива, проверки прав помощника, приглашений, публичных ссылок, импорта и поддержки.": {
     "en": "Signing in, changing the account language, creating or deleting a group, checking assistant permissions, invitations, public links, imports and support require a connection.",
     "de": "Für Anmeldung, Änderung der Kontosprache, Erstellen und Löschen von Gruppen, Rechteprüfung, Einladungen, öffentliche Links, Import und Support ist eine Verbindung erforderlich."
-  },
-  "Работайте в обычном окне браузера или установленном приложении. Очистка данных сайта удаляет локальные копии и неотправленные правки. Перед закрытием редактора дождитесь окончания автосохранения.": {
-    "en": "Use a regular browser window or the installed app. Clearing site data removes local copies and unsent edits. Wait for autosave to finish before closing an editor.",
-    "de": "Verwenden Sie ein normales Browserfenster oder die installierte App. Beim Löschen der Websitedaten gehen lokale Kopien und ungesendete Änderungen verloren. Warten Sie vor dem Schließen eines Editors auf die automatische Speicherung."
-  },
-  "Что делать, если изменения остались в очереди?": {
-    "en": "What if changes are still in the queue?",
-    "de": "Was tun, wenn Änderungen in der Warteschlange bleiben?"
-  },
-  "Проверьте связь и нажмите «Синхронизировать». Если сервер обнаружил несовместимое изменение, в приложении появится сообщение об ошибке.": {
-    "en": "Check your connection and select Sync. If the server detects a conflicting change, the app displays an error.",
-    "de": "Prüfen Sie die Verbindung und wählen Sie „Synchronisieren“. Bei einem Konflikt zeigt die App eine Fehlermeldung an."
-  },
-  "Сохраните копию очереди перед разбором. В окне очереди можно убрать неотправленную правку. Если следующие правки зависят от неё, проверьте и их.": {
-    "en": "Download a copy of the queue before resolving it. You can remove an unsent edit from the queue. Check later edits that depend on it.",
-    "de": "Laden Sie vor der Bearbeitung eine Kopie der Warteschlange herunter. Ungesendete Änderungen lassen sich aus der Warteschlange entfernen. Prüfen Sie auch spätere, davon abhängige Änderungen."
-  },
-  "Откройте актуальные данные, внесите нужную правку и проверьте отправку. Для выхода из аккаунта сначала отправьте или разберите очередь.": {
-    "en": "Open the latest data, make the edit again and check it was sent. Send or resolve the queue before signing out.",
-    "de": "Öffnen Sie die aktuellen Daten, bearbeiten Sie den Eintrag erneut und prüfen Sie den Versand. Senden oder klären Sie ausstehende Änderungen vor der Abmeldung."
   },
   "Чтобы применить загруженное обновление, закройте все окна приложения и откройте его снова. Переходы и диалоги учитывают системную настройку уменьшения движения.": {
     "en": "To apply a downloaded update, close all app windows and reopen the app. Transitions and dialogs respect your system’s reduced motion setting.",
@@ -1536,14 +1478,6 @@
   "Работа без интернета": {
     "en": "Working offline",
     "de": "Offline arbeiten"
-  },
-  "Приложение готово к работе без сети.": {
-    "en": "The app is ready to use offline.",
-    "de": "Die App ist für die Offline-Nutzung bereit."
-  },
-  "Для подготовки откройте приложение с интернетом.": {
-    "en": "Keep the app open while connected to prepare it for offline use.",
-    "de": "Lassen Sie die App zur Vorbereitung mit Internetverbindung geöffnet."
   },
   "Коллективов на устройстве: {0} из {1}.": {
     "en": "Groups on this device: {0} of {1}.",

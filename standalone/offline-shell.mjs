@@ -1,6 +1,8 @@
 import {createHash} from 'node:crypto';
 import {readFile, readdir, writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {build} from 'esbuild';
 
 async function publicFiles(root, directory) {
   const files = [];
@@ -15,7 +17,12 @@ async function publicFiles(root, directory) {
 // Ship only the files needed by this build. No API responses, server-rendered
 // documents, import artifacts or user-dependent URLs can enter this inventory.
 export async function writeOfflineWorker(root, html, bundleDirectories) {
-  const template = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
+  const background = await build({
+    entryPoints:[fileURLToPath(new URL('./background-sync.mjs', import.meta.url))],
+    bundle:true, write:false, format:'iife', platform:'browser', minify:true, target:'es2022'
+  });
+  const shell = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
+  const template = shell + '\n' + background.outputFiles[0].text;
   const manifest = await readFile(join(root, 'manifest.webmanifest'), 'utf8');
   const assets = {};
   const paths = ['icon-192.png', 'icon-512.png', 'icon.svg', 'favicon.svg'];
